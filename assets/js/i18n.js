@@ -40,9 +40,9 @@ window.I18N_STRINGS = {
     "ar": "التطبيقات"
   },
   "apps.intro": {
-    "en": "iOS apps I design and build — from idea to the App Store.",
-    "fr": "Des apps iOS que je conçois et développe — de l’idée à l’App Store.",
-    "ar": "تطبيقات iOS أصمّمها وأطوّرها — من الفكرة إلى App Store."
+    "en": "Apps for iPhone, Mac and watches that I design and build — from idea to your hands.",
+    "fr": "Des apps pour iPhone, Mac et montres que je conçois et développe — de l’idée à vos mains.",
+    "ar": "تطبيقات لـ iPhone وMac والساعات أصمّمها وأطوّرها — من الفكرة إلى يديك."
   },
   "apps.ib.tagline": {
     "en": "Frictionless personal finance: your real balance at a glance, end-of-month projection and budgets that add up.",
@@ -743,6 +743,141 @@ window.I18N_STRINGS = {
     "en": "<p>Questions about this policy or your data? Write to <a href=\"mailto:nquiroz@gmail.com\">nquiroz@gmail.com</a>.</p>",
     "fr": "<p>Des questions sur cette politique ou tes données ? Écris à <a href=\"mailto:nquiroz@gmail.com\">nquiroz@gmail.com</a>.</p>",
     "ar": "<p>أسئلة حول هذه السياسة أو بياناتك؟ راسل <a href=\"mailto:nquiroz@gmail.com\">nquiroz@gmail.com</a>.</p>"
+  },
+  "apps.pulse.tagline": {
+    "en": "Battery, power, temperature and every app’s activity on your Mac, with alerts and a menu bar panel made your way.",
+    "fr": "Batterie, consommation, température et activité de chaque app sur votre Mac, avec des alertes et un panneau de barre des menus à votre façon.",
+    "ar": "البطارية والاستهلاك والحرارة ونشاط كل تطبيق على جهاز Mac، مع تنبيهات ولوحة في شريط القوائم كما تريدها."
+  },
+  "pulse.pill": {
+    "en": "Free for macOS · Direct download",
+    "fr": "Gratuit pour macOS · Téléchargement direct",
+    "ar": "مجاني لنظام macOS · تنزيل مباشر"
+  },
+  "pulse.hero.tagline": {
+    "en": "See how your Mac is really doing: battery, power, temperature, fans and which apps are pushing it, with alerts when something is off.",
+    "fr": "Voyez comment va vraiment votre Mac : batterie, consommation, température, ventilateurs et les apps qui le sollicitent, avec des alertes quand quelque chose cloche.",
+    "ar": "اعرف حالة جهاز Mac فعلًا: البطارية والاستهلاك والحرارة والمراوح والتطبيقات التي تُجهده، مع تنبيهات عندما يخرج شيء عن المألوف."
+  },
+  "pulse.download": {
+    "en": "Download free",
+    "fr": "Télécharger gratuitement",
+    "ar": "تنزيل مجاني"
+  },
+  "pulse.source": {
+    "en": "Code on GitHub",
+    "fr": "Code sur GitHub",
+    "ar": "الشيفرة على GitHub"
+  },
+  "pulse.req": {
+    "en": "macOS 14 or later · Apple Silicon and Intel",
+    "fr": "macOS 14 ou ultérieur · Apple Silicon et Intel",
+    "ar": "macOS 14 أو أحدث · Apple Silicon وIntel"
+  },
+  "pulse.feat.activity.t": {
+    "en": "Every app’s activity",
+    "fr": "L’activité de chaque app",
+    "ar": "نشاط كل تطبيق"
+  },
+  "pulse.feat.activity.d": {
+    "en": "CPU and energy for each app minute by minute, up to 90 days, in a table you can sort, search and filter to battery use only.",
+    "fr": "CPU et énergie de chaque app minute par minute, jusqu’à 90 jours, dans un tableau à trier, rechercher et filtrer sur batterie seulement.",
+    "ar": "استخدام المعالج والطاقة لكل تطبيق دقيقة بدقيقة، حتى 90 يومًا، في جدول يمكنك ترتيبه والبحث فيه وتصفيته على البطارية فقط."
+  },
+  "pulse.feat.alerts.t": {
+    "en": "Timely alerts",
+    "fr": "Des alertes au bon moment",
+    "ar": "تنبيهات في وقتها"
+  },
+  "pulse.feat.alerts.d": {
+    "en": "Get told when an app keeps the CPU busy for too long, uses too much power on battery or won’t let the Mac sleep. You set the thresholds.",
+    "fr": "Soyez prévenu quand une app occupe le CPU trop longtemps, consomme trop sur batterie ou empêche le Mac de dormir. Vous fixez les seuils.",
+    "ar": "يُنبّهك عندما يُشغل تطبيق المعالج لفترة طويلة، أو يستهلك طاقة زائدة على البطارية، أو يمنع Mac من النوم. أنت تحدد الحدود."
+  },
+  "pulse.feat.thermal.t": {
+    "en": "Temperature and fans",
+    "fr": "Température et ventilateurs",
+    "ar": "الحرارة والمراوح"
+  },
+  "pulse.feat.thermal.d": {
+    "en": "CPU temperature and fan speed live and in charts, on the same timeline as power and charge.",
+    "fr": "Température du CPU et vitesse du ventilateur en direct et en graphiques, sur la même ligne de temps que la consommation et la charge.",
+    "ar": "حرارة المعالج وسرعة المروحة مباشرةً وفي رسوم بيانية، على نفس الخط الزمني للاستهلاك والشحن."
+  },
+  "pulse.feat.battery.t": {
+    "en": "Battery in depth",
+    "fr": "La batterie en détail",
+    "ar": "البطارية بالتفصيل"
+  },
+  "pulse.feat.battery.d": {
+    "en": "Charge, health, cycles, trend towards 80%, charger check, drain during sleep and your iPhone and iPad batteries.",
+    "fr": "Charge, santé, cycles, tendance vers 80 %, contrôle du chargeur, perte pendant la veille et la batterie de votre iPhone et iPad.",
+    "ar": "الشحن والصحة والدورات والاتجاه نحو 80٪، وفحص الشاحن، والاستنزاف أثناء النوم، وبطارية iPhone وiPad."
+  },
+  "pulse.feat.panel.t": {
+    "en": "A panel made your way",
+    "fr": "Un panneau à votre façon",
+    "ar": "لوحة كما تريدها"
+  },
+  "pulse.feat.panel.d": {
+    "en": "Pick and order what you see in the menu bar, with a live preview as you adjust it.",
+    "fr": "Choisissez et ordonnez ce que vous voyez dans la barre des menus, avec un aperçu en direct pendant le réglage.",
+    "ar": "اختر ورتّب ما تراه في شريط القوائم، مع معاينة مباشرة أثناء الضبط."
+  },
+  "pulse.feat.native.t": {
+    "en": "Built like an Apple app",
+    "fr": "Conçue comme une app d’Apple",
+    "ar": "مصمَّم كتطبيقات Apple"
+  },
+  "pulse.feat.native.d": {
+    "en": "A sidebar, one time range across every page, Settings in its own window, dark mode and keyboard shortcuts.",
+    "fr": "Une barre latérale, une même période sur toutes les pages, des Réglages dans leur propre fenêtre, le mode sombre et des raccourcis clavier.",
+    "ar": "شريط جانبي، ونطاق زمني واحد لكل الصفحات، والإعدادات في نافذة مستقلة، والوضع الداكن واختصارات لوحة المفاتيح."
+  },
+  "pulse.shot.overview": {
+    "en": "Overview: the essentials at a glance, and what needs attention.",
+    "fr": "Vue d’ensemble : l’essentiel en un coup d’œil, et ce qui demande votre attention.",
+    "ar": "نظرة عامة: الأساسيات في لمحة، وما يحتاج إلى انتباهك."
+  },
+  "pulse.shot.energy": {
+    "en": "Energy: charge, power, temperature and fan on one timeline.",
+    "fr": "Énergie : charge, consommation, température et ventilateur sur une seule ligne de temps.",
+    "ar": "الطاقة: الشحن والاستهلاك والحرارة والمروحة على خط زمني واحد."
+  },
+  "pulse.shot.activity": {
+    "en": "Activity: which apps used the CPU and energy, and when an alert fired.",
+    "fr": "Activité : quelles apps ont utilisé le CPU et l’énergie, et quand une alerte s’est déclenchée.",
+    "ar": "النشاط: أي التطبيقات استخدمت المعالج والطاقة، ومتى انطلق تنبيه."
+  },
+  "pulse.shot.menu": {
+    "en": "The menu bar panel.",
+    "fr": "Le panneau de la barre des menus.",
+    "ar": "لوحة شريط القوائم."
+  },
+  "pulse.shot.settings": {
+    "en": "Panel settings, with a preview.",
+    "fr": "Réglages du panneau, avec aperçu.",
+    "ar": "إعدادات اللوحة، مع معاينة."
+  },
+  "pulse.install": {
+    "en": "Unzip it and drag <strong>Pulse.app</strong> to Applications. It isn’t notarized by Apple, so the first time allow it in <strong>System Settings → Privacy &amp; Security → Open Anyway</strong>.",
+    "fr": "Décompressez le ZIP et glissez <strong>Pulse.app</strong> dans Applications. Elle n’est pas notariée par Apple : la première fois, autorisez-la dans <strong>Réglages Système → Confidentialité et sécurité → Ouvrir quand même</strong>.",
+    "ar": "فُك ضغط الملف واسحب <strong>Pulse.app</strong> إلى التطبيقات. ولأنه غير موثّق من Apple، اسمح به في المرة الأولى من <strong>إعدادات النظام ← الخصوصية والأمن ← الفتح على أي حال</strong>."
+  },
+  "pulse.credit": {
+    "en": "Free and open source (GPL v3). Based on <a href=\"https://github.com/citrus-apps/citrus-battery\">Citrus Battery</a> by Citrus Apps.",
+    "fr": "Gratuite et open source (GPL v3). Basée sur <a href=\"https://github.com/citrus-apps/citrus-battery\">Citrus Battery</a> de Citrus Apps.",
+    "ar": "مجاني ومفتوح المصدر (GPL v3). مبني على <a href=\"https://github.com/citrus-apps/citrus-battery\">Citrus Battery</a> من Citrus Apps."
+  },
+  "pulse.releases": {
+    "en": "All versions",
+    "fr": "Toutes les versions",
+    "ar": "كل الإصدارات"
+  },
+  "pulse.tech": {
+    "en": "Built by Hans Quiroz · Swift and SwiftUI · macOS",
+    "fr": "Développée par Hans Quiroz · Swift et SwiftUI · macOS",
+    "ar": "من تطوير Hans Quiroz · Swift وSwiftUI · macOS"
   }
 };
 
