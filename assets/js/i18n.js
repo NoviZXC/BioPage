@@ -774,6 +774,31 @@ window.I18N_STRINGS = {
     "fr": "macOS 14 ou ultérieur · Apple Silicon et Intel",
     "ar": "macOS 14 أو أحدث · Apple Silicon وIntel"
   },
+  "pulse.new": {
+    "en": "New in 1.1",
+    "fr": "Nouveau dans la 1.1",
+    "ar": "جديد في 1.1"
+  },
+  "pulse.feat.date.t": {
+    "en": "The date in the menu bar",
+    "fr": "La date dans la barre des menus",
+    "ar": "التاريخ في شريط القوائم"
+  },
+  "pulse.feat.date.d": {
+    "en": "The day inside a small calendar, or the date, weekday or day and month, formatted like the macOS clock. Put the items in any order.",
+    "fr": "Le jour dans un petit calendrier, ou la date, le jour de la semaine ou le jour et le mois, au format de l’horloge de macOS. Placez les éléments dans l’ordre de votre choix.",
+    "ar": "اليوم داخل تقويم صغير، أو التاريخ أو يوم الأسبوع أو اليوم والشهر، بتنسيق ساعة macOS. رتّب العناصر كما تشاء."
+  },
+  "pulse.feat.privacy.t": {
+    "en": "Your data stays on your Mac",
+    "fr": "Vos données restent sur votre Mac",
+    "ar": "بياناتك تبقى على جهاز Mac"
+  },
+  "pulse.feat.privacy.d": {
+    "en": "Pulse sends nothing anywhere: battery, power and app history stay on your Mac, and your iPhone and iPad are read over USB or your own network.",
+    "fr": "Pulse n’envoie rien nulle part : la batterie, la consommation et l’historique des apps restent sur votre Mac, et l’iPhone et l’iPad sont lus par câble ou sur votre propre réseau.",
+    "ar": "لا يرسل Pulse أي شيء إلى أي مكان: تبقى البطارية والاستهلاك وسجل التطبيقات على جهاز Mac، ويُقرأ iPhone وiPad عبر الكابل أو شبكتك الخاصة."
+  },
   "pulse.feat.activity.t": {
     "en": "Every app’s activity",
     "fr": "L’activité de chaque app",
