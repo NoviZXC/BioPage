@@ -1,0 +1,133 @@
+---
+title: Pulse
+layout: page
+permalink: /apps/pulse/
+description: "Pulse — monitor nativo para macOS: batería, consumo, temperatura de CPU, ventiladores y actividad de cada app, con alertas y un panel de barra de menú a tu medida. Gratis y de código abierto. Desarrollado por Hans Quiroz."
+---
+<style>
+  .pu-page { max-width: 760px; margin: 0 auto; }
+  .pu-back { display: inline-block; color: #86868b; font-size: 1.3rem; text-decoration: none; margin-bottom: 1.5rem; }
+  .pu-back:hover { color: #34C759; }
+
+  .pu-hero {
+    text-align: center;
+    background: radial-gradient(120% 90% at 50% 0%, #1f2a44 0%, #0b1020 72%);
+    border-radius: 28px; padding: 48px 28px 44px; color: #fff;
+    box-shadow: 0 10px 40px rgba(0,0,0,.35);
+  }
+  .pu-hero img.icon { width: 120px; height: 120px; }
+  .pu-hero h1 { color: #fff; font-size: 2.6rem; font-weight: 700; margin: 14px 0 6px; }
+  .pu-hero .sub { color: #a3a9b8; font-size: 1.5rem; line-height: 1.5; max-width: 470px; margin: 0 auto 24px; }
+  .pu-dl { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .pu-dl a { text-decoration: none; font-size: 1.35rem; font-weight: 600; border-radius: 999px; padding: 11px 22px; }
+  .pu-dl .primary { background: #34C759; color: #04210d; }
+  .pu-dl .ghost { background: rgba(255,255,255,.1); color: #fff; }
+  .pu-dl a:hover { opacity: .88; }
+  .pu-req { color: #7d8496; font-size: 1.2rem; margin-top: 14px; }
+
+  .pu-section-title { font-size: 1.9rem; font-weight: 600; color: #1d1d1f; margin: 3.5rem 0 1.8rem; text-align: center; }
+
+  .pu-features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .pu-feature { background: #fff; border: 1px solid #ececef; border-radius: 18px; padding: 22px; }
+  .pu-feature .ic { width: 40px; height: 40px; border-radius: 12px; background: rgba(52,199,89,.14); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 12px; }
+  .pu-feature h3 { font-size: 1.45rem; font-weight: 600; color: #1d1d1f; margin: 0 0 5px; }
+  .pu-feature p { font-size: 1.3rem; color: #6b6b70; line-height: 1.5; margin: 0; }
+
+  .pu-shot { margin: 0 0 2.2rem; text-align: center; }
+  .pu-shot img { width: 100%; border-radius: 14px; box-shadow: 0 6px 24px rgba(0,0,0,.12); }
+  .pu-shot figcaption { color: #6b6b70; font-size: 1.3rem; margin-top: .8rem; }
+  .pu-shot-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .pu-note { text-align: center; color: #6b6b70; font-size: 1.35rem; line-height: 1.6; max-width: 540px; margin: 2.4rem auto 0; }
+  .pu-links { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin: 2rem 0 1rem; }
+  .pu-links a { text-decoration: none; font-size: 1.35rem; font-weight: 600; border-radius: 999px; padding: 11px 22px; background: #f2f2f4; color: #1d1d1f; }
+  .pu-links a:hover { opacity: .88; }
+  .pu-tech { text-align: center; color: #a1a1a6; font-size: 1.2rem; margin-top: 2.5rem; line-height: 1.7; }
+
+  @media (max-width: 540px) {
+    .pu-features, .pu-shot-pair { grid-template-columns: 1fr; }
+  }
+</style>
+
+<div class="pu-page">
+  <a class="pu-back" href="{{ site.url }}/apps" data-i18n="back.apps">‹ Apps</a>
+
+  <div class="pu-hero">
+    <img class="icon" src="{{ site.url }}/assets/images/pulse/icon.png" alt="Pulse" />
+    <h1>Pulse</h1>
+    <p class="sub" data-i18n="pulse.hero.tagline">Mira cómo está tu Mac de verdad: batería, consumo, temperatura, ventiladores y qué apps lo están exigiendo, con avisos cuando algo se sale de lo normal.</p>
+    <div class="pu-dl">
+      <a class="primary" href="https://github.com/NoviZXC/pulse/releases/latest" data-i18n="pulse.download">Descargar gratis</a>
+      <a class="ghost" href="https://github.com/NoviZXC/pulse" data-i18n="pulse.source">Código en GitHub</a>
+    </div>
+    <p class="pu-req" data-i18n="pulse.req">macOS 14 o posterior · Apple Silicon e Intel</p>
+  </div>
+
+  <h2 class="pu-section-title" data-i18n="if.what">Qué hace</h2>
+  <div class="pu-features">
+    <div class="pu-feature">
+      <div class="ic">📊</div>
+      <h3 data-i18n="pulse.feat.activity.t">Actividad de cada app</h3>
+      <p data-i18n="pulse.feat.activity.d">CPU y energía de cada app minuto a minuto, hasta 90 días, en una tabla que puedes ordenar, buscar y filtrar solo con batería.</p>
+    </div>
+    <div class="pu-feature">
+      <div class="ic">🔔</div>
+      <h3 data-i18n="pulse.feat.alerts.t">Avisos a tiempo</h3>
+      <p data-i18n="pulse.feat.alerts.d">Te avisa cuando una app exige la CPU por mucho rato, gasta de más con batería o no deja dormir al Mac. Tú decides los umbrales.</p>
+    </div>
+    <div class="pu-feature">
+      <div class="ic">🌡️</div>
+      <h3 data-i18n="pulse.feat.thermal.t">Temperatura y ventiladores</h3>
+      <p data-i18n="pulse.feat.thermal.d">Temperatura de la CPU y velocidad del ventilador en vivo y en gráficos, sobre la misma línea de tiempo que el consumo y la carga.</p>
+    </div>
+    <div class="pu-feature">
+      <div class="ic">🔋</div>
+      <h3 data-i18n="pulse.feat.battery.t">Batería a fondo</h3>
+      <p data-i18n="pulse.feat.battery.d">Carga, salud, ciclos, tendencia hacia el 80 %, revisión del cargador, consumo durante el reposo y la batería de tu iPhone y iPad.</p>
+    </div>
+    <div class="pu-feature">
+      <div class="ic">🧩</div>
+      <h3 data-i18n="pulse.feat.panel.t">Panel a tu medida</h3>
+      <p data-i18n="pulse.feat.panel.d">Elige y ordena lo que ves en la barra de menú, con una vista previa en vivo mientras lo ajustas.</p>
+    </div>
+    <div class="pu-feature">
+      <div class="ic">🍎</div>
+      <h3 data-i18n="pulse.feat.native.t">Hecho como una app de Apple</h3>
+      <p data-i18n="pulse.feat.native.d">Barra lateral, un mismo rango de tiempo en todas las páginas, Ajustes en su propia ventana, modo oscuro y atajos de teclado.</p>
+    </div>
+  </div>
+
+  <h2 class="pu-section-title" data-i18n="if.how">Cómo se ve</h2>
+  <figure class="pu-shot">
+    <img src="{{ site.url }}/assets/images/pulse/overview.jpg" alt="Pulse: página Overview con carga, salud, consumo, temperatura y avisos" loading="lazy" />
+    <figcaption data-i18n="pulse.shot.overview">Resumen: lo esencial de un vistazo y lo que necesita atención.</figcaption>
+  </figure>
+  <figure class="pu-shot">
+    <img src="{{ site.url }}/assets/images/pulse/energy.jpg" alt="Pulse: gráficos de carga, consumo, temperatura de CPU y velocidad del ventilador en 24 horas" loading="lazy" />
+    <figcaption data-i18n="pulse.shot.energy">Energía: carga, consumo, temperatura y ventilador en una sola línea de tiempo.</figcaption>
+  </figure>
+  <figure class="pu-shot">
+    <img src="{{ site.url }}/assets/images/pulse/activity.jpg" alt="Pulse: tabla de actividad por app con CPU, energía y avisos" loading="lazy" />
+    <figcaption data-i18n="pulse.shot.activity">Actividad: qué apps usaron la CPU y la energía, y cuándo saltó un aviso.</figcaption>
+  </figure>
+  <div class="pu-shot-pair">
+    <figure class="pu-shot">
+      <img src="{{ site.url }}/assets/images/pulse/menu-bar.jpg" alt="Pulse: panel de la barra de menú" loading="lazy" />
+      <figcaption data-i18n="pulse.shot.menu">El panel de la barra de menú.</figcaption>
+    </figure>
+    <figure class="pu-shot">
+      <img src="{{ site.url }}/assets/images/pulse/settings-panel.jpg" alt="Pulse: ajustes del panel con vista previa" loading="lazy" />
+      <figcaption data-i18n="pulse.shot.settings">Ajustes del panel, con vista previa.</figcaption>
+    </figure>
+  </div>
+
+  <p class="pu-note" data-i18n="pulse.install">Descomprime el ZIP y arrastra <strong>Pulse.app</strong> a Aplicaciones. Como no está notarizada por Apple, la primera vez permítela en <strong>Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente</strong>.</p>
+
+  <p class="pu-note" data-i18n="pulse.credit">Gratis y de código abierto (GPL v3). Basada en <a href="https://github.com/citrus-apps/citrus-battery">Citrus Battery</a> de Citrus Apps.</p>
+
+  <div class="pu-links">
+    <a href="https://github.com/NoviZXC/pulse/releases" data-i18n="pulse.releases">Todas las versiones</a>
+  </div>
+
+  <p class="pu-tech" data-i18n="pulse.tech">Desarrollado por Hans Quiroz · Swift y SwiftUI · macOS</p>
+</div>
