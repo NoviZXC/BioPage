@@ -903,6 +903,201 @@ window.I18N_STRINGS = {
     "en": "Built by Hans Quiroz · Swift and SwiftUI · macOS",
     "fr": "Développée par Hans Quiroz · Swift et SwiftUI · macOS",
     "ar": "من تطوير Hans Quiroz · Swift وSwiftUI · macOS"
+  },
+  "apps.co.tagline": {
+    "en": "Join every Google Meet call with your camera off and, if you want, your mic too. No internet, no data.",
+    "fr": "Rejoignez chaque appel Google Meet caméra coupée et, si vous voulez, micro coupé. Sans internet, sans données.",
+    "ar": "ادخل كل مكالمة في Google Meet والكاميرا مغلقة، والميكروفون أيضًا إن أردت. بلا إنترنت وبلا بيانات."
+  },
+  "co.name": {
+    "en": "Camera Off for Google Meet",
+    "fr": "Caméra coupée pour Google Meet",
+    "ar": "إيقاف الكاميرا في Google Meet"
+  },
+  "co.sub": {
+    "en": "Join every meeting with your camera off, without having to remember. And if you want, with your mic off too.",
+    "fr": "Rejoignez chaque réunion caméra coupée, sans avoir à y penser. Et si vous voulez, micro coupé aussi.",
+    "ar": "ادخل كل اجتماع والكاميرا مغلقة دون أن تتذكر ذلك. والميكروفون أيضًا إن أردت."
+  },
+  "co.pill": {
+    "en": "Coming soon to the Chrome Web Store",
+    "fr": "Bientôt sur le Chrome Web Store",
+    "ar": "قريبًا على Chrome Web Store"
+  },
+  "co.req": {
+    "en": "Free · Chrome, Brave, Edge and other Chromium browsers",
+    "fr": "Gratuite · Chrome, Brave, Edge et autres navigateurs Chromium",
+    "ar": "مجانية · Chrome وBrave وEdge ومتصفحات Chromium الأخرى"
+  },
+  "co.f1.t": {
+    "en": "Turns the camera off before you join",
+    "fr": "Coupe la caméra avant d’entrer",
+    "ar": "تُغلق الكاميرا قبل الدخول"
+  },
+  "co.f1.d": {
+    "en": "Open a Meet and the extension turns it off on the pre-join screen.",
+    "fr": "Ouvrez un Meet et l’extension la coupe sur l’écran qui précède l’appel.",
+    "ar": "افتح Meet فتُغلقها الإضافة في الشاشة التي تسبق المكالمة."
+  },
+  "co.f2.t": {
+    "en": "You choose what goes off",
+    "fr": "Vous choisissez quoi couper",
+    "ar": "أنت تختار ما يُغلق"
+  },
+  "co.f2.d": {
+    "en": "Camera only, mic only, both or neither, with two switches.",
+    "fr": "Caméra seule, micro seul, les deux ou aucun, avec deux interrupteurs.",
+    "ar": "الكاميرا فقط أو الميكروفون فقط أو كلاهما أو لا شيء، بمفتاحين."
+  },
+  "co.f3.t": {
+    "en": "Stays out of your call",
+    "fr": "N’intervient pas dans l’appel",
+    "ar": "لا تتدخل في مكالمتك"
+  },
+  "co.f3.d": {
+    "en": "It acts once when you open the Meet. If you then turn your camera or mic on, it won’t touch them again.",
+    "fr": "Elle agit une fois à l’ouverture du Meet. Si vous rallumez ensuite la caméra ou le micro, elle n’y touche plus.",
+    "ar": "تعمل مرة واحدة عند فتح Meet. وإذا شغّلت الكاميرا أو الميكروفون بعدها فلن تلمسهما مجددًا."
+  },
+  "co.f4.t": {
+    "en": "No internet, no data",
+    "fr": "Sans internet, sans données",
+    "ar": "بلا إنترنت وبلا بيانات"
+  },
+  "co.f4.d": {
+    "en": "It makes no connections and collects nothing. It only saves your two preferences in your browser.",
+    "fr": "Elle n’établit aucune connexion et ne collecte rien. Elle garde seulement vos deux préférences dans votre navigateur.",
+    "ar": "لا تُجري أي اتصال ولا تجمع شيئًا. تحفظ تفضيلَيك فقط في متصفحك."
+  },
+  "co.shot": {
+    "en": "<img src=\"/assets/images/camera-off/preview-en.jpg\" width=\"1280\" height=\"800\" alt=\"Extension settings with switches to turn the camera and microphone off\" />",
+    "fr": "<img src=\"/assets/images/camera-off/preview-en.jpg\" width=\"1280\" height=\"800\" alt=\"Réglages de l’extension avec les interrupteurs caméra et micro\" />",
+    "ar": "<img src=\"/assets/images/camera-off/preview-en.jpg\" width=\"1280\" height=\"800\" alt=\"إعدادات الإضافة مع مفتاحي الكاميرا والميكروفون\" />"
+  },
+  "co.states": {
+    "en": "The icon tells you what’s on",
+    "fr": "L’icône indique ce qui est activé",
+    "ar": "الأيقونة تخبرك بما هو مفعّل"
+  },
+  "co.s1": {
+    "en": "Turns the camera off",
+    "fr": "Coupe la caméra",
+    "ar": "تُغلق الكاميرا"
+  },
+  "co.s2": {
+    "en": "Turns the mic off",
+    "fr": "Coupe le micro",
+    "ar": "تُغلق الميكروفون"
+  },
+  "co.s3": {
+    "en": "Turns both off",
+    "fr": "Coupe les deux",
+    "ar": "تُغلق كليهما"
+  },
+  "co.s4": {
+    "en": "Turns nothing off",
+    "fr": "Ne coupe rien",
+    "ar": "لا تُغلق شيئًا"
+  },
+  "co.help": {
+    "en": "Help",
+    "fr": "Aide",
+    "ar": "مساعدة"
+  },
+  "co.help.light": {
+    "en": "The camera light may come on for a moment when you open the Meet, right before the extension turns it off.",
+    "fr": "Le voyant de la caméra peut s’allumer un instant à l’ouverture du Meet, juste avant que l’extension ne la coupe.",
+    "ar": "قد يضيء مؤشر الكاميرا للحظة عند فتح Meet، قبل أن تُغلقها الإضافة مباشرة."
+  },
+  "co.help.mail": {
+    "en": "If Google changes Meet and the extension stops working, or you have a suggestion, write to me at <a href=\"mailto:nquiroz@gmail.com?subject=Camera%20Off%20for%20Google%20Meet\">nquiroz@gmail.com</a>.",
+    "fr": "Si Google modifie Meet et que l’extension ne fonctionne plus, ou si vous avez une suggestion, écrivez-moi à <a href=\"mailto:nquiroz@gmail.com?subject=Camera%20Off%20for%20Google%20Meet\">nquiroz@gmail.com</a>.",
+    "ar": "إذا غيّر Google تطبيق Meet وتوقفت الإضافة عن العمل، أو كان لديك اقتراح، فراسلني على <a href=\"mailto:nquiroz@gmail.com?subject=Camera%20Off%20for%20Google%20Meet\">nquiroz@gmail.com</a>."
+  },
+  "co.privacy": {
+    "en": "Privacy policy",
+    "fr": "Politique de confidentialité",
+    "ar": "سياسة الخصوصية"
+  },
+  "co.tech": {
+    "en": "Built by Hans Quiroz · Independent project, not affiliated with Google. Google Meet is a trademark of Google LLC.",
+    "fr": "Développée par Hans Quiroz · Projet indépendant, sans lien avec Google. Google Meet est une marque de Google LLC.",
+    "ar": "من تطوير Hans Quiroz · مشروع مستقل لا علاقة له بشركة Google. ‏Google Meet علامة تجارية لشركة Google LLC."
+  },
+  "back.co": {
+    "en": "‹ Camera Off for Google Meet",
+    "fr": "‹ Caméra coupée pour Google Meet",
+    "ar": "‹ إيقاف الكاميرا في Google Meet"
+  },
+  "copp.updated": {
+    "en": "Camera Off for Google Meet · Last updated: December 22, 2026",
+    "fr": "Caméra coupée pour Google Meet · Dernière mise à jour : 22 décembre 2026",
+    "ar": "إيقاف الكاميرا في Google Meet · آخر تحديث: 22 ديسمبر 2026"
+  },
+  "copp.tldr": {
+    "en": "<p><strong>In short:</strong> the extension does not collect, send or share any data. It does not connect to the internet. It only saves two preferences in your browser.</p>",
+    "fr": "<p><strong>En bref :</strong> l’extension ne collecte, n’envoie et ne partage aucune donnée. Elle ne se connecte pas à internet. Elle garde seulement deux préférences dans votre navigateur.</p>",
+    "ar": "<p><strong>باختصار:</strong> لا تجمع الإضافة أي بيانات ولا ترسلها ولا تشاركها. لا تتصل بالإنترنت. تحفظ تفضيلين فقط في متصفحك.</p>"
+  },
+  "copp.h1": {
+    "en": "1. Who is responsible",
+    "fr": "1. Qui est responsable",
+    "ar": "1. من المسؤول"
+  },
+  "copp.b1": {
+    "en": "<p>This extension is developed independently by Hans Quiroz. For any privacy question you can write to <a href=\"mailto:nquiroz@gmail.com\">nquiroz@gmail.com</a>.</p>",
+    "fr": "<p>Cette extension est développée de façon indépendante par Hans Quiroz. Pour toute question sur la confidentialité, écrivez à <a href=\"mailto:nquiroz@gmail.com\">nquiroz@gmail.com</a>.</p>",
+    "ar": "<p>يطوّر Hans Quiroz هذه الإضافة بشكل مستقل. لأي سؤال عن الخصوصية يمكنك الكتابة إلى <a href=\"mailto:nquiroz@gmail.com\">nquiroz@gmail.com</a>.</p>"
+  },
+  "copp.h2": {
+    "en": "2. What it stores",
+    "fr": "2. Ce qu’elle conserve",
+    "ar": "2. ما الذي تحفظه"
+  },
+  "copp.b2": {
+    "en": "<p>Two preferences: whether to turn the camera off and whether to turn the microphone off. They are saved <strong>in your browser</strong> (<code>chrome.storage.local</code>), and the extension does not send or sync them.</p>",
+    "fr": "<p>Deux préférences : couper ou non la caméra, couper ou non le micro. Elles sont enregistrées <strong>dans votre navigateur</strong> (<code>chrome.storage.local</code>) ; l’extension ne les envoie pas et ne les synchronise pas.</p>",
+    "ar": "<p>تفضيلان: هل تُغلق الكاميرا وهل يُغلق الميكروفون. يُحفظان <strong>في متصفحك</strong> (<code>chrome.storage.local</code>) ولا ترسلهما الإضافة ولا تزامنهما.</p>"
+  },
+  "copp.h3": {
+    "en": "3. What it does in Google Meet",
+    "fr": "3. Ce qu’elle fait dans Google Meet",
+    "ar": "3. ما الذي تفعله في Google Meet"
+  },
+  "copp.b3": {
+    "en": "<p>It runs only on <strong>meet.google.com</strong>. It reads the labels of the page’s buttons to find the camera and microphone ones, and clicks them if they are on. It does not access video or audio, and does not store names, links, messages or any other content from your meetings.</p>",
+    "fr": "<p>Elle fonctionne uniquement sur <strong>meet.google.com</strong>. Elle lit les libellés des boutons de la page pour trouver ceux de la caméra et du micro, et clique dessus s’ils sont activés. Elle n’accède ni à l’image ni au son, et ne conserve ni noms, ni liens, ni messages, ni aucun autre contenu de vos réunions.</p>",
+    "ar": "<p>تعمل فقط على <strong>meet.google.com</strong>. تقرأ تسميات أزرار الصفحة للعثور على زري الكاميرا والميكروفون وتضغط عليهما إن كانا مفعّلين. لا تصل إلى الصورة أو الصوت، ولا تحفظ الأسماء أو الروابط أو الرسائل أو أي محتوى آخر من اجتماعاتك.</p>"
+  },
+  "copp.h4": {
+    "en": "4. What it does not do",
+    "fr": "4. Ce qu’elle ne fait pas",
+    "ar": "4. ما الذي لا تفعله"
+  },
+  "copp.b4": {
+    "en": "<ul><li>It does not collect personal or usage data.</li><li>It makes no network connections and loads no external code.</li><li>It uses no analytics, tracking or advertising.</li><li>It does not sell or share information with third parties.</li></ul>",
+    "fr": "<ul><li>Elle ne collecte aucune donnée personnelle ni d’utilisation.</li><li>Elle n’établit aucune connexion réseau et ne charge aucun code externe.</li><li>Elle n’utilise ni statistiques, ni suivi, ni publicité.</li><li>Elle ne vend ni ne partage d’informations avec des tiers.</li></ul>",
+    "ar": "<ul><li>لا تجمع بيانات شخصية ولا بيانات استخدام.</li><li>لا تُجري اتصالات بالشبكة ولا تحمّل شيفرة خارجية.</li><li>لا تستخدم التحليلات أو التتبع أو الإعلانات.</li><li>لا تبيع المعلومات ولا تشاركها مع أطراف ثالثة.</li></ul>"
+  },
+  "copp.h5": {
+    "en": "5. Deleting your preferences",
+    "fr": "5. Supprimer vos préférences",
+    "ar": "5. حذف تفضيلاتك"
+  },
+  "copp.b5": {
+    "en": "<p>When you uninstall the extension, the browser also deletes both preferences.</p>",
+    "fr": "<p>Lorsque vous désinstallez l’extension, le navigateur supprime aussi les deux préférences.</p>",
+    "ar": "<p>عند إزالة الإضافة يحذف المتصفح التفضيلين أيضًا.</p>"
+  },
+  "copp.h6": {
+    "en": "6. Scope and changes",
+    "fr": "6. Portée et modifications",
+    "ar": "6. النطاق والتغييرات"
+  },
+  "copp.b6": {
+    "en": "<p>This policy covers the extension. Google Meet and the store you install it from have their own policies. If anything changes, this page and its date will be updated.</p>",
+    "fr": "<p>Cette politique couvre l’extension. Google Meet et la boutique d’où vous l’installez ont leurs propres politiques. En cas de changement, cette page et sa date seront mises à jour.</p>",
+    "ar": "<p>تغطي هذه السياسة الإضافة. ولدى Google Meet والمتجر الذي تثبّتها منه سياساتهما الخاصة. إذا تغيّر شيء فستُحدَّث هذه الصفحة وتاريخها.</p>"
   }
 };
 
