@@ -1010,9 +1010,9 @@ window.I18N_STRINGS = {
     "ar": "قد يضيء مؤشر الكاميرا للحظة عند فتح Meet، قبل أن تُغلقها الإضافة مباشرة."
   },
   "co.help.mail": {
-    "en": "If Google changes Meet and the extension stops working, or you have a suggestion, write to me at <a href=\"mailto:nquiroz@gmail.com?subject=Camera%20Off%20for%20Google%20Meet\">nquiroz@gmail.com</a>.",
-    "fr": "Si Google modifie Meet et que l’extension ne fonctionne plus, ou si vous avez une suggestion, écrivez-moi à <a href=\"mailto:nquiroz@gmail.com?subject=Camera%20Off%20for%20Google%20Meet\">nquiroz@gmail.com</a>.",
-    "ar": "إذا غيّر Google تطبيق Meet وتوقفت الإضافة عن العمل، أو كان لديك اقتراح، فراسلني على <a href=\"mailto:nquiroz@gmail.com?subject=Camera%20Off%20for%20Google%20Meet\">nquiroz@gmail.com</a>."
+    "en": "If Google changes Meet and the extension stops working, or you have a suggestion, write to me at <a href=\"mailto:hansdev.coasting586@passinbox.com?subject=Camera%20Off%20for%20Google%20Meet\">hansdev.coasting586@passinbox.com</a>.",
+    "fr": "Si Google modifie Meet et que l’extension ne fonctionne plus, ou si vous avez une suggestion, écrivez-moi à <a href=\"mailto:hansdev.coasting586@passinbox.com?subject=Camera%20Off%20for%20Google%20Meet\">hansdev.coasting586@passinbox.com</a>.",
+    "ar": "إذا غيّر Google تطبيق Meet وتوقفت الإضافة عن العمل، أو كان لديك اقتراح، فراسلني على <a href=\"mailto:hansdev.coasting586@passinbox.com?subject=Camera%20Off%20for%20Google%20Meet\">hansdev.coasting586@passinbox.com</a>."
   },
   "co.privacy": {
     "en": "Privacy policy",
@@ -1045,9 +1045,9 @@ window.I18N_STRINGS = {
     "ar": "1. من المسؤول"
   },
   "copp.b1": {
-    "en": "<p>This extension is developed independently by Hans Quiroz. For any privacy question you can write to <a href=\"mailto:nquiroz@gmail.com\">nquiroz@gmail.com</a>.</p>",
-    "fr": "<p>Cette extension est développée de façon indépendante par Hans Quiroz. Pour toute question sur la confidentialité, écrivez à <a href=\"mailto:nquiroz@gmail.com\">nquiroz@gmail.com</a>.</p>",
-    "ar": "<p>يطوّر Hans Quiroz هذه الإضافة بشكل مستقل. لأي سؤال عن الخصوصية يمكنك الكتابة إلى <a href=\"mailto:nquiroz@gmail.com\">nquiroz@gmail.com</a>.</p>"
+    "en": "<p>This extension is developed independently by Hans Quiroz. For any privacy question you can write to <a href=\"mailto:hansdev.coasting586@passinbox.com\">hansdev.coasting586@passinbox.com</a>.</p>",
+    "fr": "<p>Cette extension est développée de façon indépendante par Hans Quiroz. Pour toute question sur la confidentialité, écrivez à <a href=\"mailto:hansdev.coasting586@passinbox.com\">hansdev.coasting586@passinbox.com</a>.</p>",
+    "ar": "<p>يطوّر Hans Quiroz هذه الإضافة بشكل مستقل. لأي سؤال عن الخصوصية يمكنك الكتابة إلى <a href=\"mailto:hansdev.coasting586@passinbox.com\">hansdev.coasting586@passinbox.com</a>.</p>"
   },
   "copp.h2": {
     "en": "2. What it stores",
