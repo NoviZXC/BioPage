@@ -44,6 +44,26 @@ window.I18N_STRINGS = {
     "fr": "Des apps pour iPhone, Mac et montres que je conçois et développe — de l’idée à vos mains.",
     "ar": "تطبيقات لـ iPhone وMac والساعات أصمّمها وأطوّرها — من الفكرة إلى يديك."
   },
+  "recent.title": {
+    "en": "Lately I’ve built",
+    "fr": "Mes dernières réalisations",
+    "ar": "أحدث ما بنيته"
+  },
+  "recent.fork": {
+    "en": "my version",
+    "fr": "ma version",
+    "ar": "نسختي"
+  },
+  "recent.origin": {
+    "en": "original project",
+    "fr": "projet d’origine",
+    "ar": "المشروع الأصلي"
+  },
+  "recent.more": {
+    "en": "More on GitHub ›",
+    "fr": "Plus sur GitHub ›",
+    "ar": "المزيد على GitHub ›"
+  },
   "apps.ib.tagline": {
     "en": "Frictionless personal finance: your real balance at a glance, end-of-month projection and budgets that add up.",
     "fr": "Des finances personnelles sans friction : votre solde réel en un coup d’œil, projection de fin de mois et budgets cohérents.",

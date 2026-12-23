@@ -23,11 +23,39 @@ description: Apps para iPhone, Mac y relojes diseñadas y desarrolladas por Hans
   .app-card .tagline { font-size: 1.35rem; color: #6b6b70; margin: 0 0 8px; line-height: 1.4; }
   .app-card .pill { display: inline-block; font-size: 1.1rem; font-weight: 600; color: #B8860B; background: rgba(255,193,7,.14); border-radius: 999px; padding: 3px 12px; }
   .app-card .chev { color: #c3c3c7; font-size: 1.8rem; }
+  .recent { margin: 0 0 3.5rem; }
+  .recent h2 { font-size: 1.3rem; font-weight: 600; color: #6b6b70; margin: 0 0 .6rem; }
+  .recent ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid #ececef; }
+  .recent li { position: relative; display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 11px 2px; margin: 0; border-bottom: 1px solid #ececef; font-size: 1.4rem; line-height: 1.4; color: #6b6b70; }
+  .recent .project { font-weight: 600; color: #1d1d1f; text-decoration: none; }
+  .recent .project::after { content: ""; position: absolute; inset: 0; }
+  .recent li:hover .project { text-decoration: underline; }
+  .recent .origin { position: relative; z-index: 1; color: inherit; text-decoration: underline; }
+  .recent time { flex: none; font-size: 1.25rem; }
+  .recent .more { display: inline-block; margin-top: 12px; font-size: 1.25rem; color: #6b6b70; }
 </style>
 
 <div class="apps-wrap">
   <h1 data-i18n="apps.title">Apps</h1>
   <p class="apps-intro" data-i18n="apps.intro">Apps para iPhone, Mac y relojes que diseño y desarrollo — de la idea a tus manos.</p>
+
+  {% if site.data.recent.size > 0 %}
+  <section class="recent" aria-labelledby="recent-title">
+    <h2 id="recent-title" data-i18n="recent.title">Lo último que he construido</h2>
+    <ul>
+      {% for item in site.data.recent %}
+      <li>
+        <span>
+          <a class="project" href="{% if item.path %}{{ site.url }}{{ item.path }}{% else %}{{ item.url }}{% endif %}"><bdi>{{ item.name }}{% if item.version %} {{ item.version }}{% endif %}</bdi></a>
+          {% if item.fork %}· <span data-i18n="recent.fork">mi versión</span> (<a class="origin" href="{{ item.fork }}" data-i18n="recent.origin">proyecto original</a>){% endif %}
+        </span>
+        <time datetime="{{ item.date }}"></time>
+      </li>
+      {% endfor %}
+    </ul>
+    <a class="more" href="https://github.com/NoviZXC" data-i18n="recent.more">Ver más en GitHub ›</a>
+  </section>
+  {% endif %}
 
   <a class="app-card" href="{{ site.url }}/apps/pulse">
     <img src="{{ site.url }}/assets/images/pulse/icon.png" alt="Pulse" />
@@ -89,3 +117,24 @@ description: Apps para iPhone, Mac y relojes diseñadas y desarrolladas por Hans
     <span class="chev">›</span>
   </a>
 </div>
+
+<script>
+  /* Fechas de "Lo último que he construido": relativas hasta 30 días, completas
+     hasta 90 y ocultas después. Se reescriben al cambiar de idioma. */
+  (function () {
+    var root = document.documentElement;
+    function show() {
+      var lang = root.lang === 'ar' ? 'ar-u-nu-latn' : root.lang;
+      var today = new Date().setHours(0, 0, 0, 0);
+      document.querySelectorAll('.recent time').forEach(function (el) {
+        var date = new Date(el.dateTime);
+        var days = Math.max(0, Math.round((today - new Date(date).setHours(0, 0, 0, 0)) / 864e5));
+        el.textContent = days > 90 ? ''
+          : days > 30 ? date.toLocaleDateString(lang, { day: 'numeric', month: 'short', year: 'numeric' })
+          : new Intl.RelativeTimeFormat(lang, { numeric: 'auto' }).format(-days, 'day');
+      });
+    }
+    new MutationObserver(show).observe(root, { attributes: true, attributeFilter: ['lang'] });
+    show();
+  })();
+</script>
