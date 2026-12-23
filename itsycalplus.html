@@ -1,0 +1,129 @@
+---
+title: ItsycalPlus
+layout: page
+permalink: /apps/itsycalplus/
+description: "ItsycalPlus — calendario para la barra de menús de macOS: el mes, tus eventos, recordatorios y reuniones en un panel de vidrio. Gratis y de código abierto. Desarrollado por Hans Quiroz."
+---
+<style>
+  .ip-page { max-width: 760px; margin: 0 auto; }
+  .ip-back { display: inline-block; color: #86868b; font-size: 1.3rem; text-decoration: none; margin-bottom: 1.5rem; }
+  .ip-back:hover { color: #2f7bff; }
+
+  .ip-hero {
+    text-align: center;
+    background: radial-gradient(120% 90% at 50% 0%, #23407a 0%, #0c1430 72%);
+    border-radius: 28px; padding: 48px 28px 44px; color: #fff;
+    box-shadow: 0 10px 40px rgba(0,0,0,.35);
+  }
+  .ip-hero img.icon { width: 120px; height: 120px; }
+  .ip-hero h1 { color: #fff; font-size: 2.6rem; font-weight: 700; margin: 14px 0 6px; }
+  .ip-hero .sub { color: #a3a9b8; font-size: 1.5rem; line-height: 1.5; max-width: 470px; margin: 0 auto 24px; }
+  .ip-dl { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .ip-dl a { text-decoration: none; font-size: 1.35rem; font-weight: 600; border-radius: 999px; padding: 11px 22px; }
+  .ip-dl .primary { background: #2f7bff; color: #fff; }
+  .ip-dl .ghost { background: rgba(255,255,255,.1); color: #fff; }
+  .ip-dl a:hover { opacity: .88; }
+  .ip-req { color: #7d8496; font-size: 1.2rem; margin-top: 14px; }
+
+  .ip-section-title { font-size: 1.9rem; font-weight: 600; color: #1d1d1f; margin: 3.5rem 0 1.8rem; text-align: center; }
+
+  .ip-features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .ip-feature { background: #fff; border: 1px solid #ececef; border-radius: 18px; padding: 22px; }
+  .ip-feature .ic { width: 40px; height: 40px; border-radius: 12px; background: rgba(47,123,255,.12); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 12px; }
+  .ip-feature h3 { font-size: 1.45rem; font-weight: 600; color: #1d1d1f; margin: 0 0 5px; }
+  .ip-feature p { font-size: 1.3rem; color: #6b6b70; line-height: 1.5; margin: 0; }
+
+  .ip-shot { margin: 0 0 2.2rem; text-align: center; }
+  .ip-shot img { width: 100%; border-radius: 14px; box-shadow: 0 6px 24px rgba(0,0,0,.12); }
+  .ip-shot figcaption { color: #6b6b70; font-size: 1.3rem; margin-top: .8rem; }
+  .ip-shot-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .ip-note { text-align: center; color: #6b6b70; font-size: 1.35rem; line-height: 1.6; max-width: 540px; margin: 2.4rem auto 0; }
+  .ip-links { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin: 2rem 0 1rem; }
+  .ip-links a { text-decoration: none; font-size: 1.35rem; font-weight: 600; border-radius: 999px; padding: 11px 22px; background: #f2f2f4; color: #1d1d1f; }
+  .ip-links a:hover { opacity: .88; }
+  .ip-tech { text-align: center; color: #a1a1a6; font-size: 1.2rem; margin-top: 2.5rem; line-height: 1.7; }
+
+  @media (max-width: 540px) {
+    .ip-features, .ip-shot-pair { grid-template-columns: 1fr; }
+  }
+</style>
+
+<div class="ip-page">
+  <a class="ip-back" href="{{ site.url }}/apps" data-i18n="back.apps">‹ Apps</a>
+
+  <div class="ip-hero">
+    <img class="icon" src="{{ site.url }}/assets/images/itsycalplus/icon.png" alt="ItsycalPlus" />
+    <h1>ItsycalPlus</h1>
+    <p class="sub" data-i18n="itsy.hero.tagline">Tu calendario en la barra de menús, con el aspecto de macOS: el mes, tus eventos, recordatorios y reuniones a un clic.</p>
+    <div class="ip-dl">
+      <a class="primary" href="https://github.com/NoviZXC/ItsycalPlus/releases/latest" data-i18n="pulse.download">Descargar gratis</a>
+      <a class="ghost" href="https://github.com/NoviZXC/ItsycalPlus" data-i18n="pulse.source">Código en GitHub</a>
+    </div>
+    <p class="ip-req" data-i18n="itsy.req">macOS 27 · Apple Silicon</p>
+  </div>
+
+  <h2 class="ip-section-title" data-i18n="if.what">Qué hace</h2>
+  <div class="ip-features">
+    <div class="ip-feature">
+      <div class="ic">🗓️</div>
+      <h3 data-i18n="itsy.feat.panel.t">Un panel como los de macOS</h3>
+      <p data-i18n="itsy.feat.panel.d">El mes y tus próximos eventos sobre vidrio, como el Centro de control, en claro, oscuro y tres tamaños.</p>
+    </div>
+    <div class="ip-feature">
+      <div class="ic">📅</div>
+      <h3 data-i18n="itsy.feat.icon.t">La fecha, siempre a la vista</h3>
+      <p data-i18n="itsy.feat.icon.d">El día dentro del icono de calendario de Apple. Agrega el mes, el día de la semana o la hora con tu propio formato.</p>
+    </div>
+    <div class="ip-feature">
+      <div class="ic">✏️</div>
+      <h3 data-i18n="itsy.feat.events.t">Crea eventos al vuelo</h3>
+      <p data-i18n="itsy.feat.events.d">Doble clic en un día y listo: repetición, avisos, lugar y notas. También puedes borrarlos desde ahí.</p>
+    </div>
+    <div class="ip-feature">
+      <div class="ic">🎥</div>
+      <h3 data-i18n="itsy.feat.meet.t">Entra a tus reuniones</h3>
+      <p data-i18n="itsy.feat.meet.d">Un botón para unirte a la videollamada cuando está por empezar, sin buscar el enlace.</p>
+    </div>
+    <div class="ip-feature">
+      <div class="ic">✅</div>
+      <h3 data-i18n="itsy.feat.rem.t">Recordatorios incluidos</h3>
+      <p data-i18n="itsy.feat.rem.d">Mira tus recordatorios junto a los eventos, márcalos como hechos y ve primero los vencidos.</p>
+    </div>
+    <div class="ip-feature">
+      <div class="ic">🔒</div>
+      <h3 data-i18n="itsy.feat.priv.t">Tus eventos no salen de tu Mac</h3>
+      <p data-i18n="itsy.feat.priv.d">La app no se conecta a internet ni guarda tus datos en ningún otro lugar.</p>
+    </div>
+  </div>
+
+  <h2 class="ip-section-title" data-i18n="if.how">Cómo se ve</h2>
+  <figure class="ip-shot">
+    <img src="{{ site.url }}/assets/images/itsycalplus/panel.jpg" alt="ItsycalPlus: el mes, la agenda y el detalle de una reunión" loading="lazy" />
+    <figcaption data-i18n="itsy.shot.panel">El mes, la agenda y el detalle de una reunión.</figcaption>
+  </figure>
+  <figure class="ip-shot">
+    <img src="{{ site.url }}/assets/images/itsycalplus/panel-dark.jpg" alt="ItsycalPlus en modo oscuro" loading="lazy" />
+    <figcaption data-i18n="itsy.shot.dark">También en modo oscuro.</figcaption>
+  </figure>
+  <div class="ip-shot-pair">
+  <figure class="ip-shot">
+    <img src="{{ site.url }}/assets/images/itsycalplus/new-event.jpg" alt="ItsycalPlus: formulario de evento nuevo" loading="lazy" />
+    <figcaption data-i18n="itsy.shot.new">Un evento nuevo, con avisos y repetición.</figcaption>
+  </figure>
+  <figure class="ip-shot">
+    <img src="{{ site.url }}/assets/images/itsycalplus/settings.jpg" alt="ItsycalPlus: ajustes de la barra de menús" loading="lazy" />
+    <figcaption data-i18n="itsy.shot.settings">Ajustes como los del sistema.</figcaption>
+  </figure>
+  </div>
+
+  <p class="ip-note" data-i18n="itsy.install">Descomprime el ZIP y arrastra <strong>ItsycalPlus.app</strong> a Aplicaciones. Como no está notarizada por Apple, la primera vez permítela en <strong>Ajustes del Sistema → Privacidad y seguridad → Abrir igualmente</strong>.</p>
+
+  <p class="ip-note" data-i18n="itsy.credit">Gratis y de código abierto (MIT). Basada en <a href="https://www.mowglii.com/itsycal/">Itsycal</a>, de Sanjay Madan, autor también del icono.</p>
+
+  <div class="ip-links">
+    <a href="https://github.com/NoviZXC/ItsycalPlus/releases" data-i18n="pulse.releases">Todas las versiones</a>
+  </div>
+
+  <p class="ip-tech" data-i18n="pulse.tech">Desarrollado por Hans Quiroz · Swift y SwiftUI · macOS</p>
+</div>
