@@ -904,6 +904,111 @@ window.I18N_STRINGS = {
     "fr": "Développée par Hans Quiroz · Swift et SwiftUI · macOS",
     "ar": "من تطوير Hans Quiroz · Swift وSwiftUI · macOS"
   },
+  "itsy.feat.panel.t": {
+    "en": "A panel like macOS’s own",
+    "fr": "Un panneau comme ceux de macOS",
+    "ar": "لوحة بأسلوب macOS"
+  },
+  "itsy.feat.panel.d": {
+    "en": "The month and your next events on glass, like Control Center, in light, dark and three sizes.",
+    "fr": "Le mois et vos prochains événements sur du verre, comme le centre de contrôle, en clair, en sombre et en trois tailles.",
+    "ar": "الشهر وأحداثك القادمة على زجاج مثل مركز التحكم، بالوضعين الفاتح والداكن وبثلاثة أحجام."
+  },
+  "itsy.feat.icon.t": {
+    "en": "The date, always in view",
+    "fr": "La date, toujours visible",
+    "ar": "التاريخ أمامك دائمًا"
+  },
+  "itsy.feat.icon.d": {
+    "en": "The day inside Apple’s calendar icon. Add the month, the day of the week or the time in your own format.",
+    "fr": "Le jour dans l’icône de calendrier d’Apple. Ajoutez le mois, le jour de la semaine ou l’heure à votre format.",
+    "ar": "اليوم داخل أيقونة التقويم من Apple. أضف الشهر أو يوم الأسبوع أو الوقت بالتنسيق الذي تريده."
+  },
+  "itsy.feat.events.t": {
+    "en": "Create events on the fly",
+    "fr": "Créez des événements à la volée",
+    "ar": "أنشئ الأحداث بسرعة"
+  },
+  "itsy.feat.events.d": {
+    "en": "Double-click a day and you’re set: repetition, alerts, location and notes. You can delete them there too.",
+    "fr": "Double-cliquez sur un jour et c’est parti : répétition, alertes, lieu et notes. Vous pouvez aussi les supprimer.",
+    "ar": "انقر مرتين على يوم وابدأ: التكرار والتنبيهات والمكان والملاحظات. ويمكنك حذفها من المكان نفسه."
+  },
+  "itsy.feat.meet.t": {
+    "en": "Join your meetings",
+    "fr": "Rejoignez vos réunions",
+    "ar": "انضم إلى اجتماعاتك"
+  },
+  "itsy.feat.meet.d": {
+    "en": "A button to join the video call when it’s about to start, without looking for the link.",
+    "fr": "Un bouton pour rejoindre l’appel vidéo quand il va commencer, sans chercher le lien.",
+    "ar": "زر للانضمام إلى مكالمة الفيديو عند اقتراب موعدها، دون البحث عن الرابط."
+  },
+  "itsy.feat.rem.t": {
+    "en": "Reminders included",
+    "fr": "Rappels inclus",
+    "ar": "التذكيرات مضمّنة"
+  },
+  "itsy.feat.rem.d": {
+    "en": "See your reminders next to your events, check them off, and see the overdue ones first.",
+    "fr": "Voyez vos rappels à côté des événements, cochez-les et retrouvez d’abord ceux en retard.",
+    "ar": "شاهد تذكيراتك بجانب الأحداث، وأنجزها، واطّلع على المتأخرة أولًا."
+  },
+  "itsy.feat.priv.t": {
+    "en": "Your events stay on your Mac",
+    "fr": "Vos événements restent sur votre Mac",
+    "ar": "أحداثك تبقى على جهاز Mac"
+  },
+  "itsy.feat.priv.d": {
+    "en": "The app doesn’t connect to the internet or keep your data anywhere else.",
+    "fr": "L’app ne se connecte pas à internet et ne garde vos données nulle part ailleurs.",
+    "ar": "لا يتصل التطبيق بالإنترنت ولا يحفظ بياناتك في أي مكان آخر."
+  },
+  "itsy.hero.tagline": {
+    "en": "Your calendar in the menu bar, with a macOS look: the month, your events, reminders and meetings, one click away.",
+    "fr": "Votre calendrier dans la barre des menus, au style de macOS : le mois, vos événements, rappels et réunions à portée de clic.",
+    "ar": "تقويمك في شريط القوائم بمظهر macOS: الشهر وأحداثك وتذكيراتك واجتماعاتك بنقرة واحدة."
+  },
+  "itsy.req": {
+    "en": "macOS 27 · Apple Silicon",
+    "fr": "macOS 27 · Apple Silicon",
+    "ar": "macOS 27 · Apple Silicon"
+  },
+  "itsy.shot.panel": {
+    "en": "The month, the agenda and a meeting’s details.",
+    "fr": "Le mois, l’agenda et le détail d’une réunion.",
+    "ar": "الشهر وجدول الأحداث وتفاصيل اجتماع."
+  },
+  "itsy.shot.dark": {
+    "en": "In dark mode too.",
+    "fr": "Aussi en mode sombre.",
+    "ar": "وبالوضع الداكن أيضًا."
+  },
+  "itsy.shot.new": {
+    "en": "A new event, with alerts and repetition.",
+    "fr": "Un nouvel événement, avec alertes et répétition.",
+    "ar": "حدث جديد مع تنبيهات وتكرار."
+  },
+  "itsy.shot.settings": {
+    "en": "Settings like the system’s own.",
+    "fr": "Des réglages comme ceux du système.",
+    "ar": "إعدادات بأسلوب النظام."
+  },
+  "itsy.install": {
+    "en": "Unzip it and drag <strong>ItsycalPlus.app</strong> to Applications. It isn’t notarized by Apple, so the first time allow it in <strong>System Settings → Privacy &amp; Security → Open Anyway</strong>.",
+    "fr": "Décompressez le ZIP et glissez <strong>ItsycalPlus.app</strong> dans Applications. Elle n’est pas notariée par Apple : la première fois, autorisez-la dans <strong>Réglages Système → Confidentialité et sécurité → Ouvrir quand même</strong>.",
+    "ar": "فُك ضغط الملف واسحب <strong>ItsycalPlus.app</strong> إلى التطبيقات. ولأنه غير موثّق من Apple، اسمح به في المرة الأولى من <strong>إعدادات النظام ← الخصوصية والأمن ← الفتح على أي حال</strong>."
+  },
+  "itsy.credit": {
+    "en": "Free and open source (MIT). Based on <a href=\"https://www.mowglii.com/itsycal/\">Itsycal</a> by Sanjay Madan, who also made the icon.",
+    "fr": "Gratuite et open source (MIT). Basée sur <a href=\"https://www.mowglii.com/itsycal/\">Itsycal</a> de Sanjay Madan, également auteur de l’icône.",
+    "ar": "مجاني ومفتوح المصدر (MIT). مبني على <a href=\"https://www.mowglii.com/itsycal/\">Itsycal</a> من Sanjay Madan، وهو أيضًا مصمم الأيقونة."
+  },
+  "apps.itsy.tagline": {
+    "en": "Your calendar in the menu bar, with a macOS look: month, events, reminders and meetings, one click away.",
+    "fr": "Votre calendrier dans la barre des menus, au style de macOS : mois, événements, rappels et réunions à portée de clic.",
+    "ar": "تقويمك في شريط القوائم بمظهر macOS: الشهر والأحداث والتذكيرات والاجتماعات بنقرة واحدة."
+  },
   "apps.co.tagline": {
     "en": "Join every Google Meet call with your camera off and, if you want, your mic too. No internet, no data.",
     "fr": "Rejoignez chaque appel Google Meet caméra coupée et, si vous voulez, micro coupé. Sans internet, sans données.",
