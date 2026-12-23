@@ -1,0 +1,37 @@
+name: Proyectos recientes
+
+on:
+  schedule:
+    - cron: "23 11 * * *" # 6:23 en Lima
+  workflow_dispatch:
+
+permissions:
+  contents: write # guardar la lista
+  pages: write # publicar la web
+  actions: write # mantener activa esta tarea
+
+concurrency: recent-projects
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: gh-pages
+      - run: python3 .github/scripts/recent-projects.py
+      - name: Guardar y publicar si hay cambios
+        run: |
+          git add _data/recent.json
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Proyectos recientes: datos al día"
+          git push
+          # Un push hecho con este token no publica la web por sí solo.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      # GitHub apaga las tareas programadas tras 60 días sin commits en el repo.
+      - run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/recent-projects.yml/enable"
