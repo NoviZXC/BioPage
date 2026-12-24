@@ -1045,9 +1045,14 @@ window.I18N_STRINGS = {
     "ar": "ادخل كل اجتماع والكاميرا مغلقة دون أن تتذكر ذلك. والميكروفون أيضًا إن أردت."
   },
   "co.pill": {
-    "en": "Coming soon to the Chrome Web Store",
-    "fr": "Bientôt sur le Chrome Web Store",
-    "ar": "قريبًا على Chrome Web Store"
+    "en": "Free on the Chrome Web Store",
+    "fr": "Gratuit sur le Chrome Web Store",
+    "ar": "مجانًا على Chrome Web Store"
+  },
+  "co.install": {
+    "en": "Install from the Chrome Web Store",
+    "fr": "Installer depuis le Chrome Web Store",
+    "ar": "التثبيت من Chrome Web Store"
   },
   "co.req": {
     "en": "Free · Chrome, Brave, Edge and other Chromium browsers",
