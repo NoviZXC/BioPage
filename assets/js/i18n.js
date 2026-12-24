@@ -994,15 +994,25 @@ window.I18N_STRINGS = {
     "fr": "Voyez vos rappels à côté des événements, cochez-les et retrouvez d’abord ceux en retard.",
     "ar": "شاهد تذكيراتك بجانب الأحداث، وأنجزها، واطّلع على المتأخرة أولًا."
   },
+  "itsy.feat.upd.t": {
+    "en": "Updates itself",
+    "fr": "Se met à jour toute seule",
+    "ar": "يحدّث نفسه بنفسه"
+  },
+  "itsy.feat.upd.d": {
+    "en": "It looks for new versions once a day, shows you what’s new and installs them with one click. Or without asking, if you prefer.",
+    "fr": "Elle recherche de nouvelles versions une fois par jour, vous montre les nouveautés et les installe en un clic. Ou sans demander, si vous préférez.",
+    "ar": "يبحث عن إصدارات جديدة مرة يوميًا، ويعرض لك الجديد ويثبّتها بنقرة واحدة. أو دون سؤالك إن كنت تفضّل ذلك."
+  },
   "itsy.feat.priv.t": {
     "en": "Your events stay on your Mac",
     "fr": "Vos événements restent sur votre Mac",
     "ar": "أحداثك تبقى على جهاز Mac"
   },
   "itsy.feat.priv.d": {
-    "en": "The app doesn’t connect to the internet or keep your data anywhere else.",
-    "fr": "L’app ne se connecte pas à internet et ne garde vos données nulle part ailleurs.",
-    "ar": "لا يتصل التطبيق بالإنترنت ولا يحفظ بياناتك في أي مكان آخر."
+    "en": "The app doesn’t keep your data anywhere else. It only connects to GitHub to look for new versions, if you allow it.",
+    "fr": "L’app ne garde vos données nulle part ailleurs. Elle se connecte seulement à GitHub pour rechercher de nouvelles versions, si vous l’autorisez.",
+    "ar": "لا يحفظ التطبيق بياناتك في أي مكان آخر. ولا يتصل إلا بـ GitHub للبحث عن إصدارات جديدة، إذا سمحت بذلك."
   },
   "itsy.hero.tagline": {
     "en": "Your calendar in the menu bar, with a macOS look: the month, your events, reminders and meetings, one click away.",
