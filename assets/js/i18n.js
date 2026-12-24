@@ -944,6 +944,26 @@ window.I18N_STRINGS = {
     "fr": "Le jour dans l’icône de calendrier d’Apple. Ajoutez le mois, le jour de la semaine ou l’heure à votre format.",
     "ar": "اليوم داخل أيقونة التقويم من Apple. أضف الشهر أو يوم الأسبوع أو الوقت بالتنسيق الذي تريده."
   },
+  "itsy.feat.small.t": {
+    "en": "Small until you need more",
+    "fr": "Compact, sauf quand il vous en faut plus",
+    "ar": "صغير حتى تحتاج إلى المزيد"
+  },
+  "itsy.feat.small.d": {
+    "en": "It can open with only the month. Click a day to see its events, and click it again to hide them.",
+    "fr": "Il peut s’ouvrir avec le mois seul. Cliquez sur un jour pour voir ses événements, et de nouveau pour les masquer.",
+    "ar": "يمكن أن يفتح بالشهر فقط. انقر على يوم لرؤية أحداثه، وانقر عليه مجددًا لإخفائها."
+  },
+  "itsy.feat.hidden.t": {
+    "en": "Fewer repeated events",
+    "fr": "Moins d’événements en double",
+    "ar": "أحداث مكررة أقل"
+  },
+  "itsy.feat.hidden.d": {
+    "en": "Calendars you hide in the Calendar app don’t show here either. You choose them only once.",
+    "fr": "Les calendriers que vous masquez dans l’app Calendrier n’apparaissent pas ici non plus. Vous les choisissez une seule fois.",
+    "ar": "التقاويم التي تخفيها في تطبيق التقويم لا تظهر هنا أيضًا. تختارها مرة واحدة فقط."
+  },
   "itsy.feat.events.t": {
     "en": "Create events on the fly",
     "fr": "Créez des événements à la volée",
