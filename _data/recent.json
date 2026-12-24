@@ -1,15 +1,15 @@
 [
   {
-    "name": "Vorssaint",
-    "date": "2026-12-23T16:58:03Z",
-    "url": "https://github.com/NoviZXC/vorssaint-utils/tree/personal/pulse-icon",
-    "fork": "https://github.com/vorssaint/vorssaint-utils"
+    "name": "ItsycalPlus",
+    "version": "1.1",
+    "date": "2026-12-24T17:01:09Z",
+    "path": "/apps/itsycalplus"
   },
   {
-    "name": "ItsycalPlus",
-    "version": "1.0",
-    "date": "2026-12-23T16:39:07Z",
-    "path": "/apps/itsycalplus"
+    "name": "Vorssaint",
+    "date": "2026-12-24T03:58:42Z",
+    "url": "https://github.com/NoviZXC/vorssaint-utils/tree/personal/pulse-icon",
+    "fork": "https://github.com/vorssaint/vorssaint-utils"
   },
   {
     "name": "Pulse",
