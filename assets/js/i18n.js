@@ -1209,61 +1209,6 @@ window.I18N_STRINGS = {
     "fr": "Tes données restent sur ton iPhone",
     "ar": "بياناتك تبقى على iPhone"
   },
-  "ib.m.hello": {
-    "en": "Hello, Ana",
-    "fr": "Bonjour, Ana",
-    "ar": "Hello, Ana"
-  },
-  "ib.m.now": {
-    "en": "Money right now",
-    "fr": "Argent disponible",
-    "ar": "Money right now"
-  },
-  "ib.m.income": {
-    "en": "INCOME",
-    "fr": "REVENU",
-    "ar": "INCOME"
-  },
-  "ib.m.expenses": {
-    "en": "EXPENSES",
-    "fr": "DÉPENSES",
-    "ar": "EXPENSES"
-  },
-  "ib.m.proj": {
-    "en": "PROJECTED AT MONTH END",
-    "fr": "PROJETÉ À LA FIN DU MOIS",
-    "ar": "PROJECTED AT MONTH END"
-  },
-  "ib.m.left": {
-    "en": "LEFT TO SPEND IN BUDGETS",
-    "fr": "RESTE À DÉPENSER (BUDGETS)",
-    "ar": "LEFT TO SPEND IN BUDGETS"
-  },
-  "ib.m.latest": {
-    "en": "Latest transactions",
-    "fr": "Dernières transactions",
-    "ar": "Latest transactions"
-  },
-  "ib.m.r1": {
-    "en": "Central Café",
-    "fr": "Café Central",
-    "ar": "Central Café"
-  },
-  "ib.m.r1s": {
-    "en": "Visa Gold · Apple Pay",
-    "fr": "Visa Or · Apple Pay",
-    "ar": "Visa Gold · Apple Pay"
-  },
-  "ib.m.r2s": {
-    "en": "Checking · Notification",
-    "fr": "Compte courant · Notification",
-    "ar": "Checking · Notification"
-  },
-  "ib.m.r3": {
-    "en": "Central Market",
-    "fr": "Marché Central",
-    "ar": "Central Market"
-  },
   "ib.m.logged": {
     "en": "Purchase logged",
     "fr": "Achat enregistré",
@@ -1308,111 +1253,6 @@ window.I18N_STRINGS = {
     "en": "<span class=\"cur\"></span>250.00 · Lucía G.",
     "fr": "<span class=\"cur\"></span>250.00 · Lucía G.",
     "ar": "<span class=\"cur\"></span>250.00 · Lucía G."
-  },
-  "ib.m.projTitle": {
-    "en": "End of month",
-    "fr": "Fin de mois",
-    "ar": "End of month"
-  },
-  "ib.m.sched": {
-    "en": "Scheduled, still to happen",
-    "fr": "Programmé, pas encore arrivé",
-    "ar": "Scheduled, still to happen"
-  },
-  "ib.m.est": {
-    "en": "Estimated spending",
-    "fr": "Dépense estimée",
-    "ar": "Estimated spending"
-  },
-  "ib.m.rent": {
-    "en": "Rent",
-    "fr": "Loyer",
-    "ar": "Rent"
-  },
-  "ib.m.rents": {
-    "en": "Every month · day 15",
-    "fr": "Chaque mois · le 15",
-    "ar": "Every month · day 15"
-  },
-  "ib.m.subs": {
-    "en": "Subscriptions",
-    "fr": "Abonnements",
-    "ar": "Subscriptions"
-  },
-  "ib.m.subss": {
-    "en": "3 scheduled payments",
-    "fr": "3 paiements programmés",
-    "ar": "3 scheduled payments"
-  },
-  "ib.m.budgets": {
-    "en": "Budgets",
-    "fr": "Budgets",
-    "ar": "Budgets"
-  },
-  "ib.m.spent": {
-    "en": "Spent of budgeted",
-    "fr": "Dépensé du budgétisé",
-    "ar": "Spent of budgeted"
-  },
-  "ib.m.of2000": {
-    "en": "of <span class=\"cur\"></span>2,000",
-    "fr": "sur <span class=\"cur\"></span>2,000",
-    "ar": "of <span class=\"cur\"></span>2,000"
-  },
-  "ib.m.toSpend": {
-    "en": "Left to spend",
-    "fr": "À dépenser",
-    "ar": "Left to spend"
-  },
-  "ib.m.b1": {
-    "en": "Groceries",
-    "fr": "Courses",
-    "ar": "Groceries"
-  },
-  "ib.m.b2": {
-    "en": "Restaurants",
-    "fr": "Restaurants",
-    "ar": "Restaurants"
-  },
-  "ib.m.b3": {
-    "en": "Transport",
-    "fr": "Transport",
-    "ar": "Transport"
-  },
-  "ib.m.b4": {
-    "en": "Leisure",
-    "fr": "Loisirs",
-    "ar": "Leisure"
-  },
-  "ib.m.accounts": {
-    "en": "Accounts",
-    "fr": "Comptes",
-    "ar": "Accounts"
-  },
-  "ib.m.acc1": {
-    "en": "Checking",
-    "fr": "Compte courant",
-    "ar": "Checking"
-  },
-  "ib.m.acc1s": {
-    "en": "Bank",
-    "fr": "Banque",
-    "ar": "Bank"
-  },
-  "ib.m.acc2": {
-    "en": "Cash",
-    "fr": "Espèces",
-    "ar": "Cash"
-  },
-  "ib.m.acc2s": {
-    "en": "Wallet",
-    "fr": "Portefeuille",
-    "ar": "Wallet"
-  },
-  "ib.m.acc3": {
-    "en": "Savings",
-    "fr": "Épargne",
-    "ar": "Savings"
   },
   "ib.a.eye": {
     "en": "Automatic logging",
@@ -1835,9 +1675,9 @@ window.I18N_STRINGS = {
     "ar": "InstantBalance قريبًا على App Store، مجانًا عند الإطلاق."
   },
   "ib.legal": {
-    "en": "Screens are illustrations with sample data. Designed and built by Hans Quiroz. Apple Pay, iPhone, Wallet and App Store are trademarks of Apple Inc.",
-    "fr": "Les écrans sont des illustrations avec des données d’exemple. Conçue et développée par Hans Quiroz. Apple Pay, iPhone, Cartes et App Store sont des marques d’Apple Inc.",
-    "ar": "الشاشات رسوم توضيحية ببيانات تجريبية. من تصميم وتطوير Hans Quiroz. ‏Apple Pay وiPhone وWallet وApp Store علامات تجارية لشركة Apple Inc."
+    "en": "App screens with sample data; the notifications are illustrations. Designed and built by Hans Quiroz. Apple Pay, iPhone, Wallet and App Store are trademarks of Apple Inc.",
+    "fr": "Écrans de l’app avec des données d’exemple ; les notifications sont des illustrations. Conçue et développée par Hans Quiroz. Apple Pay, iPhone, Cartes et App Store sont des marques d’Apple Inc.",
+    "ar": "شاشات من التطبيق ببيانات تجريبية؛ والإشعارات رسوم توضيحية. من تصميم وتطوير Hans Quiroz. ‏Apple Pay وiPhone وWallet وApp Store علامات تجارية لشركة Apple Inc."
   },
   "back.ib": {
     "en": "‹ InstantBalance",

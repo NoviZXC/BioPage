@@ -57,37 +57,8 @@ image: /assets/images/instantbalance/compartir.png
   }
   .ib-phone::before { content: ""; display: block; width: 86px; height: 25px; border-radius: 14px; background: #121214; margin: 0 auto 14px; }
   .ib-phone.lock { background: linear-gradient(165deg, #2b2410 0%, #101012 46%, #0a1720 100%); min-height: 540px; }
-  .ib .cur::before { content: "$"; }
-  html[lang="es"] .ib .cur::before { content: "S/ "; }
-  .ib .fx::before { content: "€ 1,250.00"; }
-  html[lang="es"] .ib .fx::before { content: "US$ 400.00"; }
+  .ib .cur::before { content: "S/ "; }
 
-  .ph-title { font-size: 22px; font-weight: 600; letter-spacing: -.02em; padding: 0 6px 12px; }
-  .ph-card { background: #1C1C1E; border: 1px solid rgba(255,255,255,.07); border-radius: 22px; padding: 16px; }
-  .ph-label { font-size: 11px; color: #AEAEB2; font-weight: 500; }
-  .ph-big { font-size: 32px; font-weight: 600; letter-spacing: -.03em; margin: 4px 0 14px; font-variant-numeric: tabular-nums; }
-  .ph-inout { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-  .ph-inout > div { background: #2C2C2E; border-radius: 14px; padding: 9px 10px; }
-  .ph-inout > div > span { display: block; font-size: 9px; letter-spacing: .06em; color: #AEAEB2; font-weight: 600; }
-  .ph-inout b { display: block; font-size: 13px; font-weight: 600; margin-top: 3px; font-variant-numeric: tabular-nums; }
-  .ph-in { color: var(--in); } .ph-out { color: var(--out); }
-  .ph-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
-  .ph-tile { background: #141416; border: 1px solid rgba(255,255,255,.07); border-radius: 18px; padding: 11px 12px; }
-  .ph-tile em { display: block; font-style: normal; font-size: 8.5px; letter-spacing: .05em; color: #8E8E93; font-weight: 600; min-height: 22px; }
-  .ph-tile b { display: block; font-size: 16px; font-weight: 600; margin-top: 4px; font-variant-numeric: tabular-nums; }
-  .ph-h { font-size: 15px; font-weight: 600; padding: 16px 6px 8px; }
-  .ph-list { background: #141416; border: 1px solid rgba(255,255,255,.07); border-radius: 18px; padding: 2px 12px; }
-  .ph-row { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.07); }
-  .ph-row:last-child { border-bottom: 0; }
-  .ph-ic { width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex: none; }
-  .ph-ic.gold { background: rgba(255,193,7,.16); color: var(--gold); }
-  .ph-ic.green { background: rgba(48,209,88,.15); color: var(--in); }
-  .ph-ic.blue { background: rgba(90,200,250,.15); color: #5AC8FA; }
-  .ph-ic.orange { background: rgba(255,149,0,.16); color: var(--warn); }
-  .ph-row .t { flex: 1; min-width: 0; }
-  .ph-row .t b { display: block; font-size: 12.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .ph-row .t em { display: block; font-style: normal; font-size: 10px; color: #8E8E93; margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .ph-row .a { font-size: 12.5px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
   .ph-clock { text-align: center; font-size: 58px; font-weight: 300; letter-spacing: -.03em; margin: 14px 0 4px; }
   .ph-date { text-align: center; font-size: 12px; color: #d0d0d4; margin-bottom: 26px; }
@@ -102,23 +73,6 @@ image: /assets/images/instantbalance/compartir.png
   .ph-arrow { display: flex; justify-content: center; color: var(--gold); padding: 6px 0; }
   .ph-gap { height: 18px; }
 
-  .ph-line { display: flex; justify-content: space-between; gap: 10px; padding: 9px 0; font-size: 12.5px; color: #AEAEB2; border-bottom: 1px solid rgba(255,255,255,.07); }
-  .ph-line:first-child { padding-top: 2px; }
-  .ph-line b { color: #fff; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  .ph-line.total { border-bottom: 0; padding: 12px 0 0; color: #fff; font-weight: 600; font-size: 13.5px; align-items: baseline; }
-  .ph-line.total b { color: var(--gold); font-size: 17px; }
-  .ph-bar { height: 7px; border-radius: 4px; background: #2C2C2E; overflow: hidden; margin-top: 7px; }
-  .ph-bar i { display: block; height: 100%; border-radius: 4px; background: var(--gold); }
-  .ph-bar i.warn { background: var(--warn); }
-  .ph-bud { padding: 11px 0; border-bottom: 1px solid rgba(255,255,255,.07); }
-  .ph-bud:first-child { padding-top: 0; }
-  .ph-bud:last-child { border-bottom: 0; padding-bottom: 0; }
-  .ph-bud .r { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 12.5px; font-weight: 600; }
-  .ph-bud .r em { font-style: normal; font-size: 10.5px; font-weight: 500; color: #8E8E93; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  .ph-pill { display: inline-block; font-size: 9px; font-weight: 600; color: var(--warn); background: rgba(255,149,0,.16); border-radius: 999px; padding: 2px 7px; margin-inline-start: 6px; vertical-align: 1px; }
-  .ph-sum { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 6px; }
-  .ph-sum b { display: block; font-size: 19px; font-weight: 600; margin-top: 3px; font-variant-numeric: tabular-nums; }
-  .ph-sum small { display: block; font-size: 10px; color: #8E8E93; margin-top: 1px; }
 
   /* ---------- Secciones ---------- */
   .ib-row { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; padding: 96px 8px 0; }
@@ -134,11 +88,12 @@ image: /assets/images/instantbalance/compartir.png
   .ib-art.gold { background: linear-gradient(160deg, #fff1c4 0%, #f3ecd9 100%); }
   .ib-art.dark { background: #0c0c0d; }
   .ib-art .ib-phone { box-shadow: 0 0 0 7px #151517, 0 0 0 8px #3a3a3d, 0 28px 56px rgba(0,0,0,.26); }
-  .ib-panel { width: 100%; max-width: 340px; background: #000; color: #fff; text-align: left; border-radius: 30px; padding: 20px 16px 16px; font-size: 12px; line-height: 1.3; box-shadow: 0 28px 56px rgba(0,0,0,.26); }
-  .ib-art.dark .ib-panel { border: 1px solid #2a2a2d; }
-  .ib-panel .ph-card + .ph-card { margin-top: 10px; }
-  .ib-panel .ph-title { font-size: 19px; }
-  .ib-panel .ph-card.rows { padding: 4px 14px; }
+  .ib-phone.shot { padding: 9px; background: #000; }
+  .ib-phone.shot::before { display: none; }
+  .ib-phone.shot img { width: 100%; height: auto; border-radius: 37px; }
+  .ib .only-es, .ib .only-en { display: none; }
+  html[lang="es"] .ib .only-es, html:not([lang="es"]) .ib .only-en { display: block; }
+  .ib-art.cut { align-items: flex-start; height: 520px; padding: 52px 24px 0; overflow: hidden; }
 
   .ib-band { margin-top: 96px; background: #0c0c0d; color: #fff; border-radius: 36px; padding: 64px 56px; }
   .ib-band .ib-eyebrow { color: var(--gold); }
@@ -215,6 +170,7 @@ image: /assets/images/instantbalance/compartir.png
     .ib-row { grid-template-columns: 1fr; gap: 30px; padding: 72px 0 0; }
     .ib-row.rev .ib-art { order: 0; }
     .ib-art { min-height: 0; padding: 36px 16px; border-radius: 28px; }
+    .ib-art.cut { height: 480px; padding: 40px 16px 0; }
     .ib-band { margin-top: 72px; padding: 40px 26px; border-radius: 28px; }
     .ib-facts, .ib-compare, .ib-steps { grid-template-columns: 1fr; }
     .ib-block { padding: 72px 0 0; }
@@ -251,41 +207,12 @@ image: /assets/images/instantbalance/compartir.png
       </ul>
     </div>
 
-    <div class="ib-hero-art" aria-hidden="true">
-      <div class="ib-phone" dir="ltr">
-        <div class="ph-title" data-i18n="ib.m.hello">Hola, Ana</div>
-        <div class="ph-card">
-          <div class="ph-label" data-i18n="ib.m.now">Dinero actual</div>
-          <div class="ph-big"><span class="cur"></span>4,820.50</div>
-          <div class="ph-inout">
-            <div><span data-i18n="ib.m.income">INGRESOS</span><b class="ph-in">+ <span class="cur"></span>3,200</b></div>
-            <div><span data-i18n="ib.m.expenses">GASTOS</span><b class="ph-out">− <span class="cur"></span>1,380</b></div>
-          </div>
-        </div>
-        <div class="ph-tiles">
-          <div class="ph-tile"><em data-i18n="ib.m.proj">PROYECTADO A FIN DE MES</em><b><span class="cur"></span>3,140</b></div>
-          <div class="ph-tile"><em data-i18n="ib.m.left">POR GASTAR EN PRESUPUESTOS</em><b><span class="cur"></span>760</b></div>
-        </div>
-        <div class="ph-h" data-i18n="ib.m.latest">Últimos movimientos</div>
-        <div class="ph-list">
-          <div class="ph-row">
-            <div class="ph-ic gold"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3v2M12 3v2"/></svg></div>
-            <div class="t"><b data-i18n="ib.m.r1">Café Central</b><em data-i18n="ib.m.r1s">Visa Oro · Apple Pay</em></div>
-            <div class="a">− <span class="cur"></span>18.50</div>
-          </div>
-          <div class="ph-row">
-            <div class="ph-ic green"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17 7L7 17M7 9v8h8"/></svg></div>
-            <div class="t"><b>Lucía G.</b><em data-i18n="ib.m.r2s">Cuenta sueldo · Notificación</em></div>
-            <div class="a ph-in">+ <span class="cur"></span>250.00</div>
-          </div>
-          <div class="ph-row">
-            <div class="ph-ic blue"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.5l2.2 10.5h9.6L19.5 7H7"/><circle cx="9" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/></svg></div>
-            <div class="t"><b data-i18n="ib.m.r3">Mercado Central</b><em data-i18n="ib.m.r1s">Visa Oro · Apple Pay</em></div>
-            <div class="a">− <span class="cur"></span>84.90</div>
-          </div>
-        </div>
+    <div class="ib-hero-art">
+      <div class="ib-phone shot">
+        <img class="only-es" src="{{ site.url }}/assets/images/instantbalance/inicio-es.webp" width="804" height="1748" loading="lazy" alt="Pantalla de Inicio: dinero actual, proyección a fin de mes y presupuestos" />
+        <img class="only-en" src="{{ site.url }}/assets/images/instantbalance/inicio-en.webp" width="804" height="1748" loading="lazy" alt="Home screen: money right now, end-of-month projection and budgets" />
       </div>
-      <div class="ib-float" dir="ltr">
+      <div class="ib-float" dir="ltr" aria-hidden="true">
         <div class="ph-app"><img src="{{ site.url }}/assets/images/instantbalance/icon.png" alt="" /></div>
         <div class="ph-n"><i>InstantBalance</i><b data-i18n="ib.m.logged">Compra registrada</b><em data-i18n="ib.m.n2b"><span class="cur"></span>18.50 · Café Central</em></div>
       </div>
@@ -339,27 +266,10 @@ image: /assets/images/instantbalance/compartir.png
       <p data-i18n="ib.b.p1">El número grande es el dinero que tienes ahora, sumando todas tus cuentas y sin contar movimientos con fecha futura.</p>
       <p data-i18n="ib.b.p2">Aparte está la proyección a fin de mes, con la cuenta a la vista: lo que hay, lo que está programado y lo que sueles gastar.</p>
     </div>
-    <div class="ib-art dark" aria-hidden="true">
-      <div class="ib-panel" dir="ltr">
-        <div class="ph-title" data-i18n="ib.m.projTitle">Fin de mes</div>
-        <div class="ph-card">
-          <div class="ph-line"><span data-i18n="ib.m.now">Dinero actual</span><b><span class="cur"></span>4,820.50</b></div>
-          <div class="ph-line"><span data-i18n="ib.m.sched">Programado, aún no ocurre</span><b>− <span class="cur"></span>1,150.00</b></div>
-          <div class="ph-line"><span data-i18n="ib.m.est">Gasto estimado</span><b>− <span class="cur"></span>530.50</b></div>
-          <div class="ph-line total"><span data-i18n="ib.m.projTitle">Fin de mes</span><b><span class="cur"></span>3,140.00</b></div>
-        </div>
-        <div class="ph-card rows">
-          <div class="ph-row">
-            <div class="ph-ic orange"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-6 8 6v8H4z"/><path d="M10 19v-5h4v5"/></svg></div>
-            <div class="t"><b data-i18n="ib.m.rent">Alquiler</b><em data-i18n="ib.m.rents">Cada mes · día 15</em></div>
-            <div class="a">− <span class="cur"></span>950.00</div>
-          </div>
-          <div class="ph-row">
-            <div class="ph-ic blue"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="12" rx="2"/><path d="M9 20h6M10 9.5l4 2-4 2z"/></svg></div>
-            <div class="t"><b data-i18n="ib.m.subs">Suscripciones</b><em data-i18n="ib.m.subss">3 pagos programados</em></div>
-            <div class="a">− <span class="cur"></span>200.00</div>
-          </div>
-        </div>
+    <div class="ib-art dark cut">
+      <div class="ib-phone shot">
+        <img class="only-es" src="{{ site.url }}/assets/images/instantbalance/proyeccion-es.webp" width="804" height="1748" loading="lazy" alt="Desglose de la proyección: dinero actual, programado, gasto estimado y fin de mes" />
+        <img class="only-en" src="{{ site.url }}/assets/images/instantbalance/proyeccion-en.webp" width="804" height="1748" loading="lazy" alt="Projection breakdown: money right now, scheduled, estimated spending and end of month" />
       </div>
     </div>
   </section>
@@ -371,22 +281,10 @@ image: /assets/images/instantbalance/compartir.png
       <p data-i18n="ib.p.p1">Por semana, mes, trimestre, semestre o año, con subpresupuestos por categoría. Ves cuánto llevas, cuánto falta y hacia dónde va el periodo.</p>
       <p data-i18n="ib.p.p2">Recibes un aviso al 80% y otro al 100%.</p>
     </div>
-    <div class="ib-art" aria-hidden="true">
-      <div class="ib-panel" dir="ltr">
-        <div class="ph-title" data-i18n="ib.m.budgets">Presupuestos</div>
-        <div class="ph-card">
-          <div class="ph-sum">
-            <div><div class="ph-label" data-i18n="ib.m.spent">Gastado del presupuestado</div><b><span class="cur"></span>1,240</b><small data-i18n="ib.m.of2000">de <span class="cur"></span>2,000</small></div>
-            <div><div class="ph-label" data-i18n="ib.m.toSpend">Falta por gastar</div><b class="ph-in"><span class="cur"></span>760</b></div>
-          </div>
-          <div class="ph-bar"><i style="width:62%"></i></div>
-        </div>
-        <div class="ph-card">
-          <div class="ph-bud"><div class="r"><div data-i18n="ib.m.b1">Supermercado</div><em><span class="cur"></span>520 / <span class="cur"></span>800</em></div><div class="ph-bar"><i style="width:65%"></i></div></div>
-          <div class="ph-bud"><div class="r"><div><span data-i18n="ib.m.b2">Restaurantes</span><span class="ph-pill">85%</span></div><em><span class="cur"></span>340 / <span class="cur"></span>400</em></div><div class="ph-bar"><i class="warn" style="width:85%"></i></div></div>
-          <div class="ph-bud"><div class="r"><div data-i18n="ib.m.b3">Transporte</div><em><span class="cur"></span>150 / <span class="cur"></span>400</em></div><div class="ph-bar"><i style="width:37.5%"></i></div></div>
-          <div class="ph-bud"><div class="r"><div data-i18n="ib.m.b4">Ocio</div><em><span class="cur"></span>230 / <span class="cur"></span>400</em></div><div class="ph-bar"><i style="width:57.5%"></i></div></div>
-        </div>
+    <div class="ib-art cut">
+      <div class="ib-phone shot">
+        <img class="only-es" src="{{ site.url }}/assets/images/instantbalance/presupuestos-es.webp" width="804" height="1748" loading="lazy" alt="Pantalla de Presupuestos con lo gastado y lo que falta por gastar" />
+        <img class="only-en" src="{{ site.url }}/assets/images/instantbalance/presupuestos-en.webp" width="804" height="1748" loading="lazy" alt="Budgets screen with what is spent and what is left" />
       </div>
     </div>
   </section>
@@ -398,30 +296,10 @@ image: /assets/images/instantbalance/compartir.png
       <p data-i18n="ib.c.p1">Efectivo, cuentas, tarjetas y ahorros en monedas distintas, sumados en tu moneda principal.</p>
       <p data-i18n="ib.c.p2">Cada movimiento guarda la tasa del día en que ocurrió, así que tu historial no cambia cuando el tipo de cambio se mueve.</p>
     </div>
-    <div class="ib-art" aria-hidden="true">
-      <div class="ib-panel" dir="ltr">
-        <div class="ph-title" data-i18n="ib.m.accounts">Cuentas</div>
-        <div class="ph-card">
-          <div class="ph-label" data-i18n="ib.m.now">Dinero actual</div>
-          <div class="ph-big" style="margin-bottom:0"><span class="cur"></span>4,820.50</div>
-        </div>
-        <div class="ph-card rows">
-          <div class="ph-row">
-            <div class="ph-ic gold"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-5 9 5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 19h18"/></svg></div>
-            <div class="t"><b data-i18n="ib.m.acc1">Cuenta sueldo</b><em data-i18n="ib.m.acc1s">Banco</em></div>
-            <div class="a"><span class="cur"></span>3,150.00</div>
-          </div>
-          <div class="ph-row">
-            <div class="ph-ic green"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="11" rx="2"/><circle cx="12" cy="12.5" r="2.3"/></svg></div>
-            <div class="t"><b data-i18n="ib.m.acc2">Efectivo</b><em data-i18n="ib.m.acc2s">Billetera</em></div>
-            <div class="a"><span class="cur"></span>220.50</div>
-          </div>
-          <div class="ph-row">
-            <div class="ph-ic blue"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 2.6 14.6 0 17M12 3.5c-2.6 2.4-2.6 14.6 0 17"/></svg></div>
-            <div class="t"><b data-i18n="ib.m.acc3">Ahorros</b><em class="fx"></em></div>
-            <div class="a">≈ <span class="cur"></span>1,450.00</div>
-          </div>
-        </div>
+    <div class="ib-art cut">
+      <div class="ib-phone shot">
+        <img class="only-es" src="{{ site.url }}/assets/images/instantbalance/cuentas-es.webp" width="804" height="1748" loading="lazy" alt="Pantalla de Cuentas con el saldo total y una cuenta en dólares" />
+        <img class="only-en" src="{{ site.url }}/assets/images/instantbalance/cuentas-en.webp" width="804" height="1748" loading="lazy" alt="Accounts screen with the total balance and an account in US dollars" />
       </div>
     </div>
   </section>
@@ -530,5 +408,5 @@ image: /assets/images/instantbalance/compartir.png
     </div>
   </section>
 
-  <p class="ib-legal" data-i18n="ib.legal">Las pantallas son ilustraciones con datos de ejemplo. Diseñada y desarrollada por Hans Quiroz. Apple Pay, iPhone, Wallet y App Store son marcas comerciales de Apple Inc.</p>
+  <p class="ib-legal" data-i18n="ib.legal">Pantallas de la app con datos de ejemplo; los avisos son ilustraciones. Diseñada y desarrollada por Hans Quiroz. Apple Pay, iPhone, Wallet y App Store son marcas comerciales de Apple Inc.</p>
 </div>
