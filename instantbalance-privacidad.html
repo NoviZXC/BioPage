@@ -3,6 +3,7 @@ title: Privacidad · InstantBalance
 layout: page
 permalink: /apps/instantbalance/privacidad/
 description: Política de privacidad de la app InstantBalance.
+analytics: false
 ---
 <style>
   .pp { max-width: 680px; margin: 0 auto; }
@@ -18,6 +19,7 @@ description: Política de privacidad de la app InstantBalance.
   .pp a { color: #B8860B; }
   .pp .tldr { background: #f7f7f8; border: 1px solid #ececef; border-radius: 16px; padding: 20px 22px; margin: 0 0 1rem; }
   .pp .tldr p { margin: 0; color: #1d1d1f; }
+  .pp .tldr p + p { margin-top: .8rem; }
 </style>
 
 <div class="pp">
@@ -27,7 +29,8 @@ description: Política de privacidad de la app InstantBalance.
   <p class="updated" data-i18n="ibpp.updated">InstantBalance · Última actualización: 25 de diciembre de 2026</p>
 
   <div class="tldr" data-i18n="ibpp.tldr">
-    <p><strong>En resumen:</strong> InstantBalance guarda tus datos financieros en tu iPhone. No tenemos servidores, no recibimos tu información y no podemos verla.</p>
+    <p><strong>En resumen:</strong> InstantBalance guarda tus datos financieros en tu teléfono. No tenemos servidores, no recibimos tu información y no podemos verla.</p>
+    <p>Las secciones 2 a 5, 7 y 8 describen la versión de iPhone. La de Android está en la sección 9.</p>
   </div>
 
   <h2 data-i18n="ibpp.h1">1. Quién es responsable</h2>
@@ -61,6 +64,20 @@ description: Política de privacidad de la app InstantBalance.
   <h2 data-i18n="ibpp.h8">8. Borrar tus datos</h2>
   <div data-i18n="ibpp.b8"><p>En Ajustes › Gestión de datos puedes borrar todo. Desinstalar la app también elimina lo que guarda en el iPhone.</p></div>
 
-  <h2 data-i18n="ibpp.h9">9. Cambios en esta política</h2>
-  <div data-i18n="ibpp.b9"><p>Si la política cambia, se actualizará esta página junto con su fecha.</p></div>
+  <h2 id="android" data-i18n="ibpp.h9">9. InstantBalance en Android</h2>
+  <div data-i18n="ibpp.b9">
+    <p><strong>Qué guarda.</strong> Lo mismo que registras en iPhone: cuentas, saldos, movimientos, categorías, presupuestos, pagos recurrentes, tu nombre si lo agregas y las fotos de recibos que adjuntes. Todo queda en el almacenamiento privado de la app, <strong>en tu teléfono</strong>.</p>
+    <p><strong>Notificaciones.</strong> La lectura está apagada hasta que aceptas una explicación dentro de la app y le das el acceso en los ajustes de Android. Desde entonces, InstantBalance lee el título y el texto de los avisos de las apps de banco y de pagos que elijas, también cuando la app está cerrada, para registrar tus pagos e ingresos. El acceso que da Android abarca todas las apps; los avisos de las que no elegiste se descartan sin leerse ni guardarse.</p>
+    <ul>
+    <li>De cada pago o ingreso detectado se guarda la app de origen, el tipo, el monto, la moneda, el comercio o la persona, la hora, los últimos cuatro dígitos de la tarjeta, el número de operación y una huella para no anotarlo dos veces. <strong>No se guarda el texto del aviso.</strong> Una vez resueltos, estos registros se borran a los tres días, aproximadamente; el movimiento queda hasta que lo borres.</li>
+    <li>La única excepción es el modo aprendizaje, apagado de fábrica. Si lo activas, guarda en tu teléfono hasta 30 avisos que la app no entendió, durante unos siete días, para que le enseñes qué eran. Al apagarlo se borran.</li>
+    <li>Los códigos de verificación se ignoran siempre.</li>
+    <li>Puedes detener la lectura cuando quieras, desde la app o desde los ajustes de Android. La app funciona igual sin ella: anotas a mano.</li>
+    </ul>
+    <p><strong>Qué sale de tu teléfono.</strong> Nada, salvo que descargues tipos de cambio: con la actualización diaria, que viene apagada, o al pulsar «Actualizar ahora». En ese caso la app consulta <code>open.er-api.com</code>; la petición solo dice cuál es tu moneda principal, y ese servicio recibe también tu dirección IP. Lo leído de las notificaciones nunca se envía ni se comparte.</p>
+    <p><strong>Copias y borrado.</strong> La app no se incluye en la copia de seguridad de Google. Puedes exportar un archivo y guardarlo donde quieras; las fotos de recibos no van en él. En Ajustes › Gestión de datos puedes borrar todo, incluido lo aprendido de las notificaciones. Desinstalar la app también elimina lo que guarda.</p>
+  </div>
+
+  <h2 data-i18n="ibpp.h10">10. Cambios en esta política</h2>
+  <div data-i18n="ibpp.b10"><p>Si la política cambia, se actualizará esta página junto con su fecha.</p></div>
 </div>
