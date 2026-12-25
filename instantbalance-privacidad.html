@@ -18,56 +18,49 @@ description: Política de privacidad de la app InstantBalance.
   .pp a { color: #B8860B; }
   .pp .tldr { background: #f7f7f8; border: 1px solid #ececef; border-radius: 16px; padding: 20px 22px; margin: 0 0 1rem; }
   .pp .tldr p { margin: 0; color: #1d1d1f; }
-  .pp .warn { background: #fff8ec; border: 1px solid #f0e0c0; border-radius: 16px; padding: 18px 20px; margin: 1rem 0; }
-  .pp .warn p { margin: 0; }
 </style>
 
 <div class="pp">
-  <a class="back" href="{{ site.url }}/apps" data-i18n="back.ib">‹ Apps</a>
+  <a class="back" href="{{ site.url }}/apps/instantbalance" data-i18n="back.ib">‹ InstantBalance</a>
 
   <h1 data-i18n="ibpp.title">Política de Privacidad</h1>
-  <p class="updated" data-i18n="ibpp.updated">InstantBalance · Última actualización: 4 de agosto de 2026</p>
+  <p class="updated" data-i18n="ibpp.updated">InstantBalance · Última actualización: 25 de diciembre de 2026</p>
 
   <div class="tldr" data-i18n="ibpp.tldr">
-    <p><strong>En resumen:</strong> InstantBalance guarda tus datos financieros en tu dispositivo. No tenemos servidores, no tenemos tu información y no podemos verla aunque quisiéramos.</p>
+    <p><strong>En resumen:</strong> InstantBalance guarda tus datos financieros en tu iPhone. No tenemos servidores, no recibimos tu información y no podemos verla.</p>
   </div>
 
   <h2 data-i18n="ibpp.h1">1. Quién es responsable</h2>
   <div data-i18n="ibpp.b1"><p>InstantBalance es una app desarrollada de forma independiente por Hans Quiroz. Para cualquier consulta sobre privacidad puedes escribir a <a href="mailto:nquiroz@gmail.com">nquiroz@gmail.com</a>.</p></div>
 
   <h2 data-i18n="ibpp.h2">2. Qué datos maneja la app</h2>
-  <div data-i18n="ibpp.b2"><p>Todo lo que registras —cuentas, saldos, movimientos, categorías, presupuestos, pagos fijos y metas de ahorro— se guarda <strong>localmente en tu iPhone</strong>, en el almacenamiento privado de la aplicación. Si adjuntas la foto de un recibo, esa imagen también se queda en el dispositivo: la app pide permiso de cámara únicamente para eso.</p></div>
+  <div data-i18n="ibpp.b2"><p>Lo que registras (cuentas, saldos, movimientos, categorías, presupuestos, pagos recurrentes y metas de ahorro), tu nombre y tu foto de perfil si los agregas, y las fotos de recibos que adjuntes. Todo se guarda <strong>en tu iPhone</strong>, en el almacenamiento privado de la app. La cámara se usa solo para fotografiar recibos.</p></div>
 
-  <h2 data-i18n="ibpp.h3">3. Qué sale de tu dispositivo, y cuándo</h2>
-  <div data-i18n="ibpp.b3">
-    <p>La app se conecta a internet en tres casos, todos opcionales o mínimos:</p>
-    <ul>
-      <li><strong>Tipos de cambio.</strong> Consulta un servicio público de tasas de conversión. Esa petición <strong>no incluye ningún dato tuyo</strong>: solo pregunta cuánto vale una moneda frente a otra.</li>
-      <li><strong>Gmail (opcional, desactivado por defecto).</strong> Si decides activarlo, tienes que crear tus propias credenciales de Google Cloud y conectar tu cuenta. La app lee los correos de notificación de tu banco <strong>directamente entre tu dispositivo y Google</strong>, con tu propia autorización. El desarrollador no interviene en esa conexión, no recibe esos correos y no tiene acceso a tu cuenta.</li>
-      <li><strong>Acceso para agentes (opcional, desactivado por defecto).</strong> Abre un servidor en tu red Wi-Fi local para que un asistente de IA que ejecutes en tu propia computadora pueda consultar tus datos. Esa conexión <strong>no sale de tu red</strong>.</li>
-    </ul>
-  </div>
+  <h2 data-i18n="ibpp.h3">3. Apple Pay</h2>
+  <div data-i18n="ibpp.b3"><p>Si configuras la automatización en la app Atajos, iOS le entrega a InstantBalance el monto, el comercio y el nombre de la tarjeta de cada pago. Se guardan en tu iPhone. La app <strong>nunca recibe el número de tu tarjeta</strong> ni puede hacer pagos.</p></div>
 
-  <div class="warn" data-i18n="ibpp.warn">
-    <p><strong>Sobre el acceso para agentes:</strong> esa conexión <strong>no está cifrada</strong>. Mientras la función esté encendida, otra persona conectada a la misma red Wi-Fi podría leer esos datos. La app te lo advierte en pantalla y se apaga sola tras 15 minutos sin uso. Actívala solo en redes que controles.</p>
-  </div>
+  <h2 data-i18n="ibpp.h4">4. Notificaciones del banco</h2>
+  <div data-i18n="ibpp.b4"><p>Si configuras la automatización de notificaciones en Atajos, iOS le entrega a InstantBalance el texto de los avisos de las apps que tú elijas. La app lo lee en tu iPhone para reconocer un pago o un ingreso y <strong>no guarda el texto</strong>: solo el movimiento que resulte. No lee avisos de ninguna otra app.</p></div>
 
-  <h2 data-i18n="ibpp.h4">4. Qué no hacemos</h2>
-  <div data-i18n="ibpp.b4">
+  <h2 data-i18n="ibpp.h5">5. Qué sale de tu iPhone</h2>
+  <div data-i18n="ibpp.b5"><p>Una sola cosa: si la actualización automática de tasas está activada, la app consulta una vez al día el servicio público <code>open.er-api.com</code>. La petición solo dice qué moneda principal usas. Como en cualquier conexión a internet, ese servicio recibe también tu dirección IP. Puedes desactivarla en Ajustes › Moneda.</p></div>
+
+  <h2 data-i18n="ibpp.h6">6. Qué no hacemos</h2>
+  <div data-i18n="ibpp.b6">
     <ul>
       <li>No recopilamos datos personales.</li>
       <li>No usamos analítica, rastreo ni publicidad.</li>
-      <li>No compartimos ni vendemos información a terceros.</li>
-      <li>No creamos cuentas de usuario ni pedimos registro.</li>
+      <li>No compartimos ni vendemos información.</li>
+      <li>No pedimos crear una cuenta.</li>
     </ul>
   </div>
 
-  <h2 data-i18n="ibpp.h5">5. Copias de seguridad</h2>
-  <div data-i18n="ibpp.b5"><p>La app guarda una copia local de tus datos en tu propio dispositivo para poder recuperarlos si algo falla. También puedes exportar un archivo con toda tu información y guardarlo donde prefieras (por ejemplo, iCloud Drive). Ese archivo queda bajo tu control; el desarrollador no lo recibe.</p></div>
+  <h2 data-i18n="ibpp.h7">7. Copias de seguridad</h2>
+  <div data-i18n="ibpp.b7"><p>La app guarda una copia local para recuperarse si algo falla. También puedes exportar un archivo y guardarlo donde quieras; no lo recibimos. Si haces copias de tu iPhone con iCloud o con una computadora, los datos de la app van incluidos en ellas, bajo las condiciones de Apple.</p></div>
 
-  <h2 data-i18n="ibpp.h6">6. Borrar tus datos</h2>
-  <div data-i18n="ibpp.b6"><p>Desde Ajustes → Gestión de datos puedes eliminar toda tu información. Desinstalar la app también borra todo lo que guarda en el dispositivo.</p></div>
+  <h2 data-i18n="ibpp.h8">8. Borrar tus datos</h2>
+  <div data-i18n="ibpp.b8"><p>En Ajustes › Gestión de datos puedes borrar todo. Desinstalar la app también elimina lo que guarda en el iPhone.</p></div>
 
-  <h2 data-i18n="ibpp.h7">7. Cambios en esta política</h2>
-  <div data-i18n="ibpp.b7"><p>Si la política cambia, se actualizará esta página junto con su fecha. Los cambios relevantes se anunciarán también en las notas de versión de la app.</p></div>
+  <h2 data-i18n="ibpp.h9">9. Cambios en esta política</h2>
+  <div data-i18n="ibpp.b9"><p>Si la política cambia, se actualizará esta página junto con su fecha.</p></div>
 </div>

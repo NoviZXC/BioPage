@@ -1258,6 +1258,116 @@ window.I18N_STRINGS = {
     "en": "<p>This policy covers the extension. Google Meet and the store you install it from have their own policies. If anything changes, this page and its date will be updated.</p>",
     "fr": "<p>Cette politique couvre l’extension. Google Meet et la boutique d’où vous l’installez ont leurs propres politiques. En cas de changement, cette page et sa date seront mises à jour.</p>",
     "ar": "<p>تغطي هذه السياسة الإضافة. ولدى Google Meet والمتجر الذي تثبّتها منه سياساتهما الخاصة. إذا تغيّر شيء فستُحدَّث هذه الصفحة وتاريخها.</p>"
+  },
+  "back.ib": {
+    "en": "‹ InstantBalance",
+    "fr": "‹ InstantBalance",
+    "ar": "‹ InstantBalance"
+  },
+  "ibpp.title": {
+    "en": "Privacy Policy",
+    "fr": "Politique de confidentialité",
+    "ar": "سياسة الخصوصية"
+  },
+  "ibpp.updated": {
+    "en": "InstantBalance · Last updated: December 25, 2026",
+    "fr": "InstantBalance · Dernière mise à jour : 25 décembre 2026",
+    "ar": "InstantBalance · آخر تحديث: 25 ديسمبر 2026"
+  },
+  "ibpp.tldr": {
+    "en": "<p><strong>In short:</strong> InstantBalance keeps your financial data on your iPhone. We have no servers, we don’t receive your information and we can’t see it.</p>",
+    "fr": "<p><strong>En bref :</strong> InstantBalance garde vos données financières sur votre iPhone. Nous n’avons pas de serveurs, nous ne recevons pas vos informations et nous ne pouvons pas les voir.</p>",
+    "ar": "<p><strong>باختصار:</strong> يحفظ InstantBalance بياناتك المالية على iPhone. لا خوادم لدينا، ولا نستلم معلوماتك، ولا نستطيع رؤيتها.</p>"
+  },
+  "ibpp.h1": {
+    "en": "1. Who is responsible",
+    "fr": "1. Qui est responsable",
+    "ar": "1. من المسؤول"
+  },
+  "ibpp.b1": {
+    "en": "<p>InstantBalance is an app developed independently by Hans Quiroz. For any privacy question you can write to <a href=\"mailto:nquiroz@gmail.com\">nquiroz@gmail.com</a>.</p>",
+    "fr": "<p>InstantBalance est une app développée de façon indépendante par Hans Quiroz. Pour toute question sur la confidentialité, écrivez à <a href=\"mailto:nquiroz@gmail.com\">nquiroz@gmail.com</a>.</p>",
+    "ar": "<p>InstantBalance تطبيق يطوّره Hans Quiroz بشكل مستقل. لأي استفسار عن الخصوصية راسل <a href=\"mailto:nquiroz@gmail.com\">nquiroz@gmail.com</a>.</p>"
+  },
+  "ibpp.h2": {
+    "en": "2. What data the app handles",
+    "fr": "2. Quelles données l’app traite",
+    "ar": "2. البيانات التي يتعامل معها التطبيق"
+  },
+  "ibpp.b2": {
+    "en": "<p>What you record (accounts, balances, transactions, categories, budgets, recurring payments and savings goals), your name and profile photo if you add them, and the receipt photos you attach. Everything is stored <strong>on your iPhone</strong>, in the app’s private storage. The camera is used only to photograph receipts.</p>",
+    "fr": "<p>Ce que vous enregistrez (comptes, soldes, opérations, catégories, budgets, paiements récurrents et objectifs d’épargne), votre nom et votre photo de profil si vous les ajoutez, et les photos de reçus que vous joignez. Tout est stocké <strong>sur votre iPhone</strong>, dans l’espace privé de l’app. L’appareil photo ne sert qu’à photographier des reçus.</p>",
+    "ar": "<p>ما تسجّله (الحسابات والأرصدة والحركات والفئات والميزانيات والمدفوعات المتكررة وأهداف الادخار)، واسمك وصورة ملفك إن أضفتهما، وصور الإيصالات التي ترفقها. كل ذلك يُحفظ <strong>على iPhone</strong> في مساحة التخزين الخاصة بالتطبيق. تُستخدم الكاميرا لتصوير الإيصالات فقط.</p>"
+  },
+  "ibpp.h3": {
+    "en": "3. Apple Pay",
+    "fr": "3. Apple Pay",
+    "ar": "3. ‏Apple Pay"
+  },
+  "ibpp.b3": {
+    "en": "<p>If you set up the automation in the Shortcuts app, iOS hands InstantBalance the amount, the merchant and the card name of each payment. They are stored on your iPhone. The app <strong>never receives your card number</strong> and cannot make payments.</p>",
+    "fr": "<p>Si vous configurez l’automatisation dans l’app Raccourcis, iOS transmet à InstantBalance le montant, le commerçant et le nom de la carte de chaque paiement. Ils sont stockés sur votre iPhone. L’app <strong>ne reçoit jamais le numéro de votre carte</strong> et ne peut pas effectuer de paiements.</p>",
+    "ar": "<p>إذا أعددت الأتمتة في تطبيق «الاختصارات»، يسلّم iOS إلى InstantBalance مبلغ كل دفعة واسم المتجر واسم البطاقة. تُحفظ على iPhone. التطبيق <strong>لا يستلم رقم بطاقتك أبدًا</strong> ولا يستطيع إجراء مدفوعات.</p>"
+  },
+  "ibpp.h4": {
+    "en": "4. Bank notifications",
+    "fr": "4. Notifications bancaires",
+    "ar": "4. إشعارات البنك"
+  },
+  "ibpp.b4": {
+    "en": "<p>If you set up the notification automation in Shortcuts, iOS hands InstantBalance the text of the alerts from the apps you choose. The app reads it on your iPhone to recognise a payment or an income and <strong>does not keep the text</strong>: only the resulting transaction. It does not read alerts from any other app.</p>",
+    "fr": "<p>Si vous configurez l’automatisation de notifications dans Raccourcis, iOS transmet à InstantBalance le texte des alertes des apps que vous choisissez. L’app le lit sur votre iPhone pour reconnaître un paiement ou un revenu et <strong>ne conserve pas le texte</strong> : seulement l’opération qui en résulte. Elle ne lit les alertes d’aucune autre app.</p>",
+    "ar": "<p>إذا أعددت أتمتة الإشعارات في «الاختصارات»، يسلّم iOS إلى InstantBalance نص إشعارات التطبيقات التي تختارها. يقرؤه التطبيق على iPhone ليتعرّف على دفعة أو دخل و<strong>لا يحتفظ بالنص</strong>: يحفظ الحركة الناتجة فقط. ولا يقرأ إشعارات أي تطبيق آخر.</p>"
+  },
+  "ibpp.h5": {
+    "en": "5. What leaves your iPhone",
+    "fr": "5. Ce qui sort de votre iPhone",
+    "ar": "5. ما الذي يغادر iPhone"
+  },
+  "ibpp.b5": {
+    "en": "<p>One thing only: if automatic rate updates are on, the app queries the public service <code>open.er-api.com</code> once a day. The request only says which main currency you use. As with any internet connection, that service also receives your IP address. You can turn it off in Settings › Currency.</p>",
+    "fr": "<p>Une seule chose : si la mise à jour automatique des taux est activée, l’app interroge une fois par jour le service public <code>open.er-api.com</code>. La requête indique seulement votre devise principale. Comme pour toute connexion internet, ce service reçoit aussi votre adresse IP. Vous pouvez la désactiver dans Réglages › Devise.</p>",
+    "ar": "<p>شيء واحد فقط: إذا كان التحديث التلقائي للأسعار مفعّلًا، يستعلم التطبيق مرة يوميًا من الخدمة العامة <code>open.er-api.com</code>. الطلب يذكر عملتك الرئيسية فقط. وكما في أي اتصال بالإنترنت، تستلم تلك الخدمة عنوان IP الخاص بك أيضًا. يمكنك إيقافه من «الإعدادات» › «العملة».</p>"
+  },
+  "ibpp.h6": {
+    "en": "6. What we don’t do",
+    "fr": "6. Ce que nous ne faisons pas",
+    "ar": "6. ما لا نفعله"
+  },
+  "ibpp.b6": {
+    "en": "<ul><li>We don’t collect personal data.</li><li>We don’t use analytics, tracking or advertising.</li><li>We don’t share or sell information.</li><li>We don’t ask you to create an account.</li></ul>",
+    "fr": "<ul><li>Nous ne collectons pas de données personnelles.</li><li>Nous n’utilisons ni analytique, ni suivi, ni publicité.</li><li>Nous ne partageons ni ne vendons d’informations.</li><li>Nous ne demandons pas de créer un compte.</li></ul>",
+    "ar": "<ul><li>لا نجمع بيانات شخصية.</li><li>لا نستخدم تحليلات ولا تتبّعًا ولا إعلانات.</li><li>لا نشارك المعلومات ولا نبيعها.</li><li>لا نطلب إنشاء حساب.</li></ul>"
+  },
+  "ibpp.h7": {
+    "en": "7. Backups",
+    "fr": "7. Sauvegardes",
+    "ar": "7. النسخ الاحتياطية"
+  },
+  "ibpp.b7": {
+    "en": "<p>The app keeps a local copy so it can recover if something fails. You can also export a file and keep it wherever you like; we don’t receive it. If you back up your iPhone with iCloud or a computer, the app’s data is included in those backups, under Apple’s terms.</p>",
+    "fr": "<p>L’app garde une copie locale pour pouvoir récupérer en cas de problème. Vous pouvez aussi exporter un fichier et le garder où vous voulez ; nous ne le recevons pas. Si vous sauvegardez votre iPhone avec iCloud ou un ordinateur, les données de l’app y sont incluses, selon les conditions d’Apple.</p>",
+    "ar": "<p>يحتفظ التطبيق بنسخة محلية ليستعيد البيانات إن حدث خلل. ويمكنك أيضًا تصدير ملف وحفظه حيث تشاء؛ ونحن لا نستلمه. إذا كنت تنسخ iPhone احتياطيًا عبر iCloud أو حاسوب، فبيانات التطبيق مشمولة في تلك النسخ وفق شروط Apple.</p>"
+  },
+  "ibpp.h8": {
+    "en": "8. Deleting your data",
+    "fr": "8. Supprimer vos données",
+    "ar": "8. حذف بياناتك"
+  },
+  "ibpp.b8": {
+    "en": "<p>In Settings › Data management you can erase everything. Uninstalling the app also removes what it stores on the iPhone.</p>",
+    "fr": "<p>Dans Réglages › Gestion des données, vous pouvez tout effacer. Désinstaller l’app supprime aussi ce qu’elle stocke sur l’iPhone.</p>",
+    "ar": "<p>من «الإعدادات» › «إدارة البيانات» يمكنك مسح كل شيء. وإلغاء تثبيت التطبيق يزيل أيضًا ما يحفظه على iPhone.</p>"
+  },
+  "ibpp.h9": {
+    "en": "9. Changes to this policy",
+    "fr": "9. Modifications de cette politique",
+    "ar": "9. التغييرات على هذه السياسة"
+  },
+  "ibpp.b9": {
+    "en": "<p>If the policy changes, this page and its date will be updated.</p>",
+    "fr": "<p>Si la politique change, cette page et sa date seront mises à jour.</p>",
+    "ar": "<p>إذا تغيّرت السياسة فستُحدَّث هذه الصفحة وتاريخها.</p>"
   }
 };
 
