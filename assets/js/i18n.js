@@ -1810,14 +1810,14 @@ window.I18N_STRINGS = {
     "ar": "تكون ضمن النسخة الاحتياطية لـ iPhone. ويمكنك أيضًا تصدير ملف من «الإعدادات» واستيراده على الجهاز الجديد."
   },
   "ib.q.6q": {
-    "en": "Will there be an Android version?",
-    "fr": "Y aura-t-il une version Android ?",
-    "ar": "هل ستتوفر نسخة لـ Android؟"
+    "en": "How much does it cost?",
+    "fr": "Combien ça coûte ?",
+    "ar": "كم يكلّف؟"
   },
   "ib.q.6a": {
-    "en": "It is in development. It will read your bank’s alerts and use the same backup file, so you can move your data from one phone to the other.",
-    "fr": "Elle est en développement. Elle lira les alertes de ta banque et utilisera le même fichier de sauvegarde, pour passer tes données d’un téléphone à l’autre.",
-    "ar": "هي قيد التطوير. ستقرأ إشعارات بنكك وتستخدم ملف النسخ الاحتياطي نفسه، لتنقل بياناتك من هاتف إلى آخر."
+    "en": "It is free at launch, and it has no ads.",
+    "fr": "Elle est gratuite à son lancement, et sans publicité.",
+    "ar": "مجاني عند الإطلاق، ومن دون إعلانات."
   },
   "ib.support.h": {
     "en": "Write to me",
@@ -1830,9 +1830,9 @@ window.I18N_STRINGS = {
     "ar": "قبل أن تنفق، اعرف أين تقف"
   },
   "ib.f.p": {
-    "en": "InstantBalance is coming soon to the App Store.",
-    "fr": "InstantBalance arrive bientôt sur l’App Store.",
-    "ar": "InstantBalance قريبًا على App Store."
+    "en": "InstantBalance is coming soon to the App Store, free at launch.",
+    "fr": "InstantBalance arrive bientôt sur l’App Store, gratuite à son lancement.",
+    "ar": "InstantBalance قريبًا على App Store، مجانًا عند الإطلاق."
   },
   "ib.legal": {
     "en": "Screens are illustrations with sample data. Designed and built by Hans Quiroz. Apple Pay, iPhone, Wallet and App Store are trademarks of Apple Inc.",
