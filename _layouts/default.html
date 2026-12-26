@@ -2,7 +2,7 @@
 layout: compress
 ---
 <!DOCTYPE html>
-<html lang="es" dir="ltr">
+<html lang="es" dir="ltr"{% if page.lang_default %} data-lang-default="{{ page.lang_default }}"{% endif %}{% if page.lang_fixed %} data-lang-fixed="{{ page.lang_fixed }}"{% endif %}>
 <head>
 
     {% if site.analytics-google and page.analytics != false %}
@@ -20,7 +20,8 @@ layout: compress
     <meta property="og:type" content="profile">
     {% endunless %}
 
-    {% seo %}
+    {% if page.seo_title %}{% seo title=false %}
+    <title>{{ page.seo_title }}</title>{% else %}{% seo %}{% endif %}
     
     {% include favicon.html %}
 

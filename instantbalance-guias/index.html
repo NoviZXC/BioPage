@@ -1,0 +1,41 @@
+---
+title: "Guías · InstantBalance"
+seo_title: "Guías de InstantBalance: registrar gastos automáticamente en iPhone"
+permalink: "/apps/instantbalance/guias/"
+description: "Guías paso a paso para registrar tus gastos automáticamente en iPhone con Apple Pay y las notificaciones de tu banco, y artículos para llevar tu presupuesto sin conectar tu banco."
+locale: "es"
+layout: "page"
+wide: true
+lang_fixed: "es"
+image: "/assets/images/instantbalance/compartir.png"
+in_sitemap: true
+---
+{% include ib-doc-style.html %}
+
+<div class="ig">
+  <a class="ig-back" href="{{ site.url }}/apps/instantbalance">‹ InstantBalance</a>
+  <header class="ig-head">
+    <span class="ig-chip">Guías y artículos</span>
+    <h1>Guías de InstantBalance</h1>
+    <p>Cómo dejar listo el registro automático de gastos en tu iPhone, y cómo sacarle provecho a tus números.</p>
+  </header>
+  <section class="ig-sec" style="padding-top:48px">
+    <p class="ig-eyebrow">Configuración</p>
+    <h2>Activa el registro automático</h2>
+    <div class="ig-cards">
+      {% assign docs = site.pages | where: "ib_doc", "guia" | sort: "order" %}{% for d in docs %}<a href="{{ site.url }}{{ d.url }}"><i>Guía paso a paso</i><b>{{ d.card_title }}</b><span>{{ d.card_desc }}</span></a>{% endfor %}
+    </div>
+  </section>
+  <section class="ig-sec" style="padding-top:56px">
+    <p class="ig-eyebrow">Artículos</p>
+    <h2>Para llevar mejor tu dinero</h2>
+    <div class="ig-cards">
+      {% assign docs = site.pages | where: "ib_doc", "articulo" | sort: "order" %}{% for d in docs %}<a href="{{ site.url }}{{ d.url }}"><i>Artículo</i><b>{{ d.card_title }}</b><span>{{ d.card_desc }}</span></a>{% endfor %}
+    </div>
+  </section>
+  <section class="ig-end">
+    <h2>Pagas y queda anotado</h2>
+    <p>InstantBalance registra tus compras con Apple Pay y los avisos de tu banco, sin conectar tu banco.</p>
+    <a href="{{ site.url }}/apps/instantbalance">Conoce InstantBalance</a>
+  </section>
+</div>

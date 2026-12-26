@@ -1,0 +1,9 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{ site.url }}/</loc></url>
+  <url><loc>{{ site.url }}/apps/</loc></url>
+{% assign listed = site.pages | where: "in_sitemap", true | sort: "url" %}{% for p in listed %}  <url><loc>{{ site.url }}{{ p.url }}</loc></url>
+{% endfor %}</urlset>

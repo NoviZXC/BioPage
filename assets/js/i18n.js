@@ -1841,11 +1841,17 @@ window.I18N_STRINGS = {
     var saved = null;
     try { saved = localStorage.getItem('lang'); } catch (e) {}
     if (saved && SUPPORTED.indexOf(saved) !== -1) return saved;
+    // Páginas que deben indexarse en su idioma original: sin elección del
+    // visitante, no se traducen solas según el idioma del navegador.
+    var def = document.documentElement.getAttribute('data-lang-default');
+    if (def && SUPPORTED.indexOf(def) !== -1) return def;
     var nav = (navigator.language || navigator.userLanguage || 'en').slice(0, 2).toLowerCase();
     return (SUPPORTED.indexOf(nav) !== -1) ? nav : 'en';
   }
 
   function init() {
+    // Página escrita en un solo idioma: no se traduce ni cambia la preferencia guardada.
+    if (document.documentElement.hasAttribute('data-lang-fixed')) return;
     captureOriginals();
     document.querySelectorAll('.lang-switch [data-lang]').forEach(function (b) {
       b.addEventListener('click', function (e) {

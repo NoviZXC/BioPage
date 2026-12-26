@@ -1,11 +1,17 @@
 ---
 title: InstantBalance
+seo_title: "InstantBalance | App de control de gastos automático para iPhone con Apple Pay"
+lang_default: es
+locale: es
+in_sitemap: true
 layout: page
 wide: true
 permalink: /apps/instantbalance/
-description: "InstantBalance, app de iPhone para tu dinero: registra solos tus pagos con Apple Pay y los avisos de tu banco, y te muestra tu saldo real y tu proyección a fin de mes. Sin conectar tu banco."
+description: "InstantBalance, app de control de gastos y presupuesto para iPhone: registra solos tus pagos con Apple Pay y los avisos de tu banco, y te muestra tu saldo real y tu proyección a fin de mes. Sin conectar tu banco."
 image: /assets/images/instantbalance/compartir.png
 ---
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "InstantBalance", "operatingSystem": "iOS 26.5 o posterior", "applicationCategory": "FinanceApplication", "description": "App de control de gastos para iPhone que registra sola tus pagos con Apple Pay y los avisos de tu banco, y te muestra tu saldo real y tu proyección a fin de mes. Sin conectar tu banco.", "url": "https://hansquiroz.com/apps/instantbalance/", "image": "https://hansquiroz.com/assets/images/instantbalance/compartir.png", "inLanguage": ["es", "en", "fr", "de", "pt"], "author": {"@type": "Person", "name": "Hans Quiroz", "url": "https://hansquiroz.com/"}, "featureList": ["Registro automático de pagos con Apple Pay", "Lectura de avisos del banco con iOS 27", "Proyección de saldo a fin de mes", "Presupuestos con avisos", "Pagos recurrentes y cuotas", "Varias monedas", "Widgets", "Datos solo en el iPhone"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Tengo que conectar mi banco?", "acceptedAnswer": {"@type": "Answer", "text": "No. La app nunca te pide las credenciales de tu banco. Los movimientos entran por Apple Pay, por los avisos que tu banco ya te manda o a mano."}}, {"@type": "Question", "name": "¿Funciona con mi banco?", "acceptedAnswer": {"@type": "Answer", "text": "Con Apple Pay funciona con cualquier tarjeta que tengas en Wallet. Con los avisos depende de cómo los redacte tu banco: la app trae una prueba donde pegas un aviso y ves qué leería antes de activarlo."}}, {"@type": "Question", "name": "¿Registra también el dinero que recibo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Con la lectura de avisos, que requiere iOS 27, una transferencia recibida entra como ingreso. El sueldo y otros ingresos fijos puedes dejarlos como recurrentes."}}, {"@type": "Question", "name": "¿Registra las compras por internet?", "acceptedAnswer": {"@type": "Answer", "text": "Apple Pay se registra en compras presenciales. Una compra por internet entra si tu banco te manda un aviso y tienes activada la lectura de notificaciones, que requiere iOS 27."}}, {"@type": "Question", "name": "¿Sirve si no uso Apple Pay?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Anotas a mano y tienes todo lo demás: presupuestos, recurrentes, cuotas y proyección. Con iOS 27 puedes activar solo la lectura de avisos de tu banco."}}, {"@type": "Question", "name": "¿Qué pasa si un pago se registra mal?", "acceptedAnswer": {"@type": "Answer", "text": "Lo editas o lo borras como cualquier movimiento. Si un pago es rechazado o te lo devuelven, hay que ajustarlo a mano."}}, {"@type": "Question", "name": "¿Qué necesito?", "acceptedAnswer": {"@type": "Answer", "text": "Un iPhone con iOS 26.5 o posterior. La lectura de notificaciones requiere iOS 27."}}, {"@type": "Question", "name": "¿Qué pasa con mis datos si cambio de iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Van en la copia de seguridad de tu iPhone. También puedes exportar un archivo desde Ajustes e importarlo en el nuevo."}}, {"@type": "Question", "name": "¿Puedo llevarme mis datos a Excel?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Exportas tus movimientos en CSV para Excel o Sheets, o una copia completa que puedes volver a importar en la app."}}, {"@type": "Question", "name": "¿Cuánto cuesta?", "acceptedAnswer": {"@type": "Answer", "text": "Es gratis en su lanzamiento, y no tiene anuncios."}}]}</script>
 <style>
   .wrapper-wide { width: 92%; max-width: 1160px; margin: 0 auto; }
 
@@ -193,7 +199,9 @@ image: /assets/images/instantbalance/compartir.png
   .ib section[id], .ib-block[id] { scroll-margin-top: 80px; }
 
   .ib-chip { display: inline-block; font-size: 1.2rem; font-weight: 600; color: var(--gold); background: rgba(255,193,7,.12); border: 1px solid rgba(255,193,7,.3); border-radius: 999px; padding: 5px 12px; margin-top: 22px; }
-  .ib-hero h1 { margin-top: 16px; }
+  .ib-hero h1 { margin-top: 22px; }
+  .ib-hero h1 .ib-chip { margin: 0 0 16px; letter-spacing: 0; line-height: 1.3; vertical-align: top; }
+  .ib-hero h1 .ib-h1 { display: block; }
   .ib-herofacts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .ib-herofacts li { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 14px; }
   .ib-herofacts b { display: block; font-size: 1.35rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
@@ -230,6 +238,12 @@ image: /assets/images/instantbalance/compartir.png
   .ib-faqgrid div { background: #fff; border: 1px solid #e8e6e0; border-radius: 22px; padding: 22px 24px; }
   .ib-faqgrid h3 { font-size: 1.6rem; line-height: 1.3; font-weight: 600; color: #1d1d1f; margin-bottom: 8px; }
   .ib-faqgrid p { font-size: 1.45rem; line-height: 1.6; color: #4b4b50; }
+  .ib-docs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 34px; }
+  .ib-docs a { display: block; text-decoration: none; background: #fff; border: 1px solid #e8e6e0; border-radius: 22px; padding: 22px 24px; }
+  .ib-docs a:hover { border-color: var(--gold); }
+  .ib-docs i { display: block; font-style: normal; font-size: 1.15rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-ink); margin-bottom: 8px; }
+  .ib-docs b { display: block; font-size: 1.7rem; line-height: 1.25; font-weight: 600; color: #1d1d1f; margin-bottom: 8px; }
+  .ib-docs span { display: block; font-size: 1.4rem; line-height: 1.55; color: #5d5d62; }
   .ib-more { display: inline-block; margin-top: 18px; font-size: 1.45rem; font-weight: 600; color: var(--gold-ink); }
   .ib-foot { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; margin-top: 22px; }
   .ib-foot a { font-size: 1.3rem; color: #6b6b70; }
@@ -247,7 +261,7 @@ image: /assets/images/instantbalance/compartir.png
     .ib-art.solo, .ib-art.duo { padding: 40px 16px; }
     .ib-art.duo .front { transform: translateX(-30px); }
     .ib-art.duo .back { transform: translateX(-2%) scale(.88); top: 78px; }
-    .ib-faqgrid { grid-template-columns: 1fr; }
+    .ib-faqgrid, .ib-docs { grid-template-columns: 1fr; }
   }
   @media (max-width: 480px) {
     .ib-art.solo .ib-phone, .ib-art.duo .ib-phone { width: 250px; }
@@ -265,15 +279,14 @@ image: /assets/images/instantbalance/compartir.png
       <a href="#como" data-i18n="ibx.nav.2">Cómo se activa</a>
       <a href="#privacidad" data-i18n="ibx.nav.3">Privacidad</a>
       <a href="#preguntas" data-i18n="ibx.nav.4">Preguntas</a>
-      <a href="{{ site.url }}/apps/instantbalance/guia" data-i18n="ibx.nav.5">Guía</a>
+      <a href="{{ site.url }}/apps/instantbalance/guias" data-i18n="ibx.nav.5">Guías</a>
     </div>
     <span class="ib-soon" data-i18n="common.soon">Próximamente en App Store</span>
   </nav>
 
   <section class="ib-hero" id="inicio">
     <div class="ib-hero-copy">
-      <span class="ib-chip" data-i18n="ibx.h.chip">App de finanzas personales para iPhone</span>
-      <h1 data-i18n="ib.h.title">Pagas y queda anotado.</h1>
+      <h1><span class="ib-chip" data-i18n="ibx.h.chip">App de control de gastos automático para iPhone</span> <span class="ib-h1" data-i18n="ib.h.title">Pagas y queda anotado.</span></h1>
       <p class="ib-lede" data-i18n="ib.h.lede">InstantBalance registra tus compras con Apple Pay y los avisos de tu banco, y te dice cuánto dinero tienes hoy y cuánto te va a quedar a fin de mes. Sin conectar tu banco.</p>
       <div class="ib-cta">
         <span class="ib-soon" data-i18n="common.soon">Próximamente en App Store</span>
@@ -307,8 +320,8 @@ image: /assets/images/instantbalance/compartir.png
         <p data-i18n="ibx.gd.p">La guía te lleva por la automatización de Atajos, la asignación de cada tarjeta a su cuenta y la comprobación del primer pago. Incluye la de avisos del banco para iOS 27 y qué revisar si algo no funciona.</p>
       </div>
       <div class="ib-guide-btns">
-        <a class="ib-btn" href="{{ site.url }}/apps/instantbalance/guia#apple-pay" data-i18n="ibx.gd.b1">Guía de Apple Pay</a>
-        <a class="ib-btn ghost" href="{{ site.url }}/apps/instantbalance/guia#avisos" data-i18n="ibx.gd.b2">Guía de avisos del banco</a>
+        <a class="ib-btn" href="{{ site.url }}/apps/instantbalance/guias/apple-pay-atajos/" data-i18n="ibx.gd.b1">Guía de Apple Pay</a>
+        <a class="ib-btn ghost" href="{{ site.url }}/apps/instantbalance/guias/notificaciones-banco-ios-27/" data-i18n="ibx.gd.b2">Guía de avisos del banco</a>
       </div>
     </div>
   </section>
@@ -456,7 +469,15 @@ image: /assets/images/instantbalance/compartir.png
       <li><b data-i18n="ib.s.3t">Paga como siempre</b><span data-i18n="ib.s.3d">El movimiento aparece con su monto, su comercio y su cuenta, y tu saldo se actualiza.</span></li>
     </ol>
     <p class="ib-fine" data-i18n="ib.s.fine">El registro automático funciona con pagos presenciales de Apple Pay y, desde iOS 27, con los avisos de las apps que tú elijas. Lo demás se anota a mano en unos segundos.</p>
-  <a class="ib-more" href="{{ site.url }}/apps/instantbalance/guia" data-i18n="ibx.s.more">Ver la guía completa, con qué revisar si algo falla ›</a>
+  <a class="ib-more" href="{{ site.url }}/apps/instantbalance/guias" data-i18n="ibx.s.more">Ver las guías paso a paso, con qué revisar si algo falla ›</a>
+  </section>
+
+  <section class="ib-block" id="guias">
+    <p class="ib-eyebrow" data-i18n="ibx.d.eye">Guías y artículos</p>
+    <h2 data-i18n="ibx.d.title">Aprende a dejarla lista y a sacarle provecho</h2>
+    <div class="ib-docs">
+      {% assign docs = site.pages | where_exp: "d", "d.ib_doc" | sort: "order" %}{% for d in docs %}<a href="{{ site.url }}{{ d.url }}"><i>{% if d.ib_doc == "guia" %}Guía paso a paso{% else %}Artículo{% endif %}</i><b>{{ d.card_title }}</b><span>{{ d.card_desc }}</span></a>{% endfor %}
+    </div>
   </section>
 
   <section class="ib-block" id="preguntas">
@@ -503,7 +524,7 @@ image: /assets/images/instantbalance/compartir.png
 
   <p class="ib-legal" data-i18n="ib.legal">Pantallas de la app con datos de ejemplo; los avisos son ilustraciones. Diseñada y desarrollada por Hans Quiroz. Apple Pay, iPhone, Wallet y App Store son marcas comerciales de Apple Inc.</p>
   <p class="ib-foot">
-    <a href="{{ site.url }}/apps/instantbalance/guia" data-i18n="ibx.f.1">Guía de configuración</a>
+    <a href="{{ site.url }}/apps/instantbalance/guias" data-i18n="ibx.f.1">Guías y artículos</a>
     <a href="{{ site.url }}/apps/instantbalance/privacidad" data-i18n="ib.privacyBtn">Política de privacidad</a>
     <a href="#soporte" data-i18n="ib.support.title">Soporte</a>
   </p>
