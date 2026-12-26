@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+{% if site.analytics-google and page.analytics != false %}{% include analytics-google.html %}{% endif %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="{{ site.name }}">
+<meta name="theme-color" content="{% if page.ib_dark %}#0d0d0e{% else %}#faf9f4{% endif %}">
+{% if page.noindex %}<meta name="robots" content="noindex,follow">{% endif %}
+{% seo title=false %}
+<title>{{ page.seo_title | default: page.title }}</title>
+{% include favicon.html %}
+<link rel="stylesheet" href="/assets/instantbalance/estilo.css?v={{ site.time | date: '%s' }}">
+<link rel="stylesheet" href="/assets/instantbalance/sitio.css?v={{ site.time | date: '%s' }}">
+</head>
+<body{% if page.body_id %} id="{{ page.body_id }}"{% endif %} class="ib-site {{ page.body_class }}">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+{{ content }}
+</body>
+</html>

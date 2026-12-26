@@ -1,0 +1,344 @@
+{
+ "bank": [
+  {
+   "img": "home",
+   "x": 89,
+   "y": 70,
+   "title": "Encuentra Atajos",
+   "text": "Abre la app Atajos de Apple. Si no ves el icono, desliza hacia abajo en la pantalla de inicio y busca Atajos."
+  },
+  {
+   "img": "todos",
+   "x": 22,
+   "y": 51,
+   "title": "Vuelve a Biblioteca",
+   "text": "Si estás en Todos los atajos, toca la flecha de arriba a la izquierda. Si ya estás en Biblioteca, continúa."
+  },
+  {
+   "img": "atajos",
+   "x": 75,
+   "y": 231,
+   "title": "Abre Atajos",
+   "text": "Busca Atajos en el iPhone. Si ves Todos los atajos, vuelve con la flecha superior izquierda. En Biblioteca, toca Automatización."
+  },
+  {
+   "img": "automatizacion",
+   "x": 115,
+   "y": 462,
+   "title": "Crea una automatización",
+   "text": "Toca el botón + de abajo. Si ya ves una automatización, déjala como está."
+  },
+  {
+   "img": "nueva",
+   "x": 194,
+   "y": 47,
+   "title": "Abre el editor",
+   "text": "Si aparece Nuevo atajo con una vista para describirlo, toca Editar arriba a la derecha. Si ya ves el buscador de acciones, continúa."
+  },
+  {
+   "img": "editar",
+   "x": 57,
+   "y": 301,
+   "title": "Busca el activador",
+   "text": "Toca Automatización, justo debajo del campo Buscar. Si el panel está plegado, deslízalo hacia arriba."
+  },
+  {
+   "img": "notificaciones",
+   "x": 68,
+   "y": 106,
+   "title": "Elige Notificación",
+   "text": "Desliza hacia arriba hasta encontrar Notificación, antes de Energía. Tócala para iniciar el atajo al recibir un aviso."
+  },
+  {
+   "img": "notificacion",
+   "x": 33,
+   "y": 134,
+   "title": "Toca App",
+   "text": "En el bloque «Al recibir una notificación de», toca la palabra azul App."
+  },
+  {
+   "img": "elegirapp",
+   "x": 72,
+   "y": 471,
+   "title": "Busca tu banco",
+   "text": "Escribe el nombre de tu banco o billetera y selecciónalo. En las siguientes imágenes usamos News como ejemplo porque el simulador no tiene apps bancarias."
+  },
+  {
+   "img": "buscarb",
+   "x": 96,
+   "y": 220,
+   "title": "Añade InstantBalance",
+   "text": "En Buscar, abajo, escribe InstantBalance. Toca Registrar desde una notificación."
+  },
+  {
+   "img": "accionb",
+   "x": 35,
+   "y": 199,
+   "title": "Prepara el título",
+   "text": "Toca Título en la acción Registrar notificación. La flecha azul de la derecha permite ver Cuenta y otras opciones."
+  },
+  {
+   "img": "titulob",
+   "x": 65,
+   "y": 290,
+   "title": "Usa una variable",
+   "text": "Toca Seleccionar variable encima del teclado. Deja el campo sin texto escrito a mano."
+  },
+  {
+   "img": "variableb",
+   "x": 111,
+   "y": 190,
+   "title": "Elige Notificación",
+   "text": "Selecciona la etiqueta azul Notificación entre los dos bloques. Es el aviso que activó el atajo."
+  },
+  {
+   "img": "camposb",
+   "x": 43,
+   "y": 398,
+   "title": "Vincula el título",
+   "text": "Toca la etiqueta Notificación que acabas de insertar en Título. En Obtener, selecciona Título y pulsa Regresar."
+  },
+  {
+   "img": "subtitulo",
+   "x": 48,
+   "y": 427,
+   "title": "Vincula el subtítulo",
+   "text": "Repite en Subtítulo. Elige Seleccionar variable → Notificación, toca la variable insertada y selecciona Subtítulo."
+  },
+  {
+   "img": "cuerpo",
+   "x": 46,
+   "y": 456,
+   "title": "Vincula el mensaje",
+   "text": "Repite en Mensaje y elige Cuerpo. Si quieres indicar una cuenta, despliega la flecha de la acción y escribe el nombre. Si la dejas vacía se usará la predeterminada."
+  },
+  {
+   "img": "listob",
+   "x": 23,
+   "y": 48,
+   "title": "Comprueba y vuelve",
+   "text": "Revisa que aparezcan Título, Subtítulo y Cuerpo, con Activación encendida y tu banco en lugar de News. Vuelve con la flecha. Verifica el primer aviso real en InstantBalance."
+  }
+ ],
+ "pay": [
+  {
+   "img": "home",
+   "x": 89,
+   "y": 70,
+   "title": "Encuentra Atajos",
+   "text": "Abre la app Atajos de Apple. Si no ves el icono, desliza hacia abajo en la pantalla de inicio y busca Atajos."
+  },
+  {
+   "img": "todos",
+   "x": 22,
+   "y": 51,
+   "title": "Vuelve a Biblioteca",
+   "text": "Si estás en Todos los atajos, toca la flecha de arriba a la izquierda. Si ya estás en Biblioteca, continúa."
+  },
+  {
+   "img": "atajos",
+   "x": 75,
+   "y": 231,
+   "title": "Abre Atajos",
+   "text": "Busca Atajos en el iPhone. Si ves Todos los atajos, vuelve con la flecha superior izquierda. En Biblioteca, toca Automatización."
+  },
+  {
+   "img": "automatizacion",
+   "x": 115,
+   "y": 462,
+   "title": "Crea una automatización",
+   "text": "Toca el botón + de abajo. Si ya ves una automatización, déjala como está."
+  },
+  {
+   "img": "nueva",
+   "x": 194,
+   "y": 47,
+   "title": "Abre el editor",
+   "text": "Si aparece Nuevo atajo con una vista para describirlo, toca Editar arriba a la derecha. Si ya ves el buscador de acciones, continúa."
+  },
+  {
+   "img": "editar",
+   "x": 57,
+   "y": 301,
+   "title": "Busca el activador",
+   "text": "Toca Automatización, justo debajo del campo Buscar. Si el panel está plegado, deslízalo hacia arriba."
+  },
+  {
+   "img": "tipos",
+   "x": 60,
+   "y": 384,
+   "title": "Elige Wallet",
+   "text": "Desliza hacia arriba hasta Apps y toca Wallet. El activador reconoce pagos sin contacto."
+  },
+  {
+   "img": "wallet",
+   "x": 150,
+   "y": 92,
+   "title": "Elige tus tarjetas",
+   "text": "Toca Cualquier tarjeta para limitar la selección o conserva esa opción. Despliega la flecha azul para revisar los filtros."
+  },
+  {
+   "img": "opcioneswallet",
+   "x": 73,
+   "y": 438,
+   "title": "Busca InstantBalance",
+   "text": "Comprueba que Activación esté encendida. Toca Buscar en la parte inferior y escribe InstantBalance."
+  },
+  {
+   "img": "buscar",
+   "x": 83,
+   "y": 176,
+   "title": "Añade la acción",
+   "text": "Elige Registrar gasto en InstantBalance."
+  },
+  {
+   "img": "gasto",
+   "x": 108,
+   "y": 257,
+   "title": "Toca Monto",
+   "text": "Despliega la flecha azul para ver todos los campos. Luego toca Monto."
+  },
+  {
+   "img": "montow",
+   "x": 60,
+   "y": 289,
+   "title": "Selecciona una variable",
+   "text": "Toca Seleccionar variable sobre el teclado para recibir el importe de cada pago."
+  },
+  {
+   "img": "variablew",
+   "x": 114,
+   "y": 265,
+   "title": "Elige Transacción",
+   "text": "Toca la etiqueta azul Transacción justo debajo del bloque de Wallet."
+  },
+  {
+   "img": "transaccion",
+   "x": 126,
+   "y": 157,
+   "title": "Abre la variable",
+   "text": "Toca Transacción dentro del campo Monto para elegir qué dato usar."
+  },
+  {
+   "img": "camposw",
+   "x": 45,
+   "y": 454,
+   "title": "Elige Cantidad",
+   "text": "En Obtener, toca Cantidad y pulsa Regresar."
+  },
+  {
+   "img": "merc",
+   "x": 42,
+   "y": 426,
+   "title": "Vincula Comercio",
+   "text": "En Comercio, repite Seleccionar variable → Transacción. Toca la variable y elige Comercio."
+  },
+  {
+   "img": "camposw",
+   "x": 56,
+   "y": 398,
+   "title": "Vincula Cuenta",
+   "text": "En Cuenta, repite la operación y elige Tarjeta o pase. Así podrás asociar cada tarjeta a una cuenta."
+  },
+  {
+   "img": "listow",
+   "x": 23,
+   "y": 47,
+   "title": "Revisa y vuelve",
+   "text": "Compara los tres campos con la imagen y vuelve con la flecha de arriba. Después de pagar con Apple Pay, comprueba el importe y el comercio en InstantBalance."
+  }
+ ],
+ "android": [
+  {
+   "img": "andinicio",
+   "x": 213,
+   "y": 45,
+   "title": "Abre Ajustes",
+   "text": "En Inicio, toca el engranaje de la esquina superior derecha."
+  },
+  {
+   "img": "ajustes",
+   "x": 68,
+   "y": 78,
+   "title": "Entra en Captura automática",
+   "text": "Está arriba de la lista. Antes de activar el acceso, revisa qué información se procesa."
+  },
+  {
+   "img": "consentimiento",
+   "x": 112,
+   "y": 444,
+   "title": "Revisa el acceso",
+   "text": "Android otorga acceso general a los avisos. InstantBalance filtra por las apps elegidas. Si estás de acuerdo, toca Acepto, continuar. También puedes seguir con el registro manual."
+  },
+  {
+   "img": "acceso",
+   "x": 117,
+   "y": 251,
+   "title": "Ve al permiso del sistema",
+   "text": "Toca Abrir ajustes de Android. Si no puedes activar el interruptor, vuelve y consulta la ayuda que aparece debajo."
+  },
+  {
+   "img": "permiso",
+   "x": 207,
+   "y": 279,
+   "title": "Activa el acceso",
+   "text": "Verifica que aparezca InstantBalance y activa Permitir acceso a las notificaciones."
+  },
+  {
+   "img": "confirmar",
+   "x": 115,
+   "y": 387,
+   "title": "Confirma en Android",
+   "text": "Lee el aviso del sistema. Para continuar con la captura, elige Permitir."
+  },
+  {
+   "img": "permitido",
+   "x": 16,
+   "y": 44,
+   "title": "Regresa a la app",
+   "text": "Cuando el interruptor esté activo, toca la flecha de arriba. InstantBalance comprobará el permiso."
+  },
+  {
+   "img": "seleccion",
+   "x": 31,
+   "y": 205,
+   "title": "Marca tus bancos",
+   "text": "Selecciona las apps cuyos avisos quieres procesar. Si falta alguna, toca Agregar otra app. Los bancos de la captura son simulados."
+  },
+  {
+   "img": "elegidas",
+   "x": 114,
+   "y": 325,
+   "title": "Confirma tu selección",
+   "text": "Revisa las casillas y toca Continuar."
+  },
+  {
+   "img": "prueba",
+   "x": 114,
+   "y": 297,
+   "title": "Envía la prueba",
+   "text": "La app enviará un aviso local sin crear un movimiento. Toca Enviar aviso de prueba."
+  },
+  {
+   "img": "avisos",
+   "x": 114,
+   "y": 280,
+   "title": "Permite mostrar el aviso",
+   "text": "Si Android te lo pide, permite a InstantBalance enviar notificaciones para mostrar el ejemplo."
+  },
+  {
+   "img": "resultado",
+   "x": 114,
+   "y": 470,
+   "title": "Comprueba el resultado",
+   "text": "Busca «Todo listo» y toca Terminar. Si falla, revisa el permiso y vuelve a enviar la prueba."
+  },
+  {
+   "img": "finalandroid",
+   "x": 70,
+   "y": 346,
+   "title": "Decide qué se guarda",
+   "text": "Elige Preguntarme antes o Registrar solo para cada banco. La prueba confirma la lectura del aviso de ejemplo. Verifica también tu primer pago real."
+  }
+ ]
+}

@@ -1,534 +1,197 @@
 ---
 title: InstantBalance
 seo_title: "InstantBalance | App de control de gastos automático para iPhone con Apple Pay"
-lang_default: es
 locale: es
 in_sitemap: true
-layout: page
-wide: true
+layout: ib
+body_id: inicio
+body_class: night
+ib_dark: true
+ib_mcp: true
 permalink: /apps/instantbalance/
 description: "InstantBalance, app de control de gastos y presupuesto para iPhone: registra solos tus pagos con Apple Pay y los avisos de tu banco, y te muestra tu saldo real y tu proyección a fin de mes. Sin conectar tu banco."
 image: /assets/images/instantbalance/compartir.png
 ---
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "InstantBalance", "operatingSystem": "iOS 26.5 o posterior", "applicationCategory": "FinanceApplication", "description": "App de control de gastos para iPhone que registra sola tus pagos con Apple Pay y los avisos de tu banco, y te muestra tu saldo real y tu proyección a fin de mes. Sin conectar tu banco.", "url": "https://hansquiroz.com/apps/instantbalance/", "image": "https://hansquiroz.com/assets/images/instantbalance/compartir.png", "inLanguage": ["es", "en", "fr", "de", "pt"], "author": {"@type": "Person", "name": "Hans Quiroz", "url": "https://hansquiroz.com/"}, "featureList": ["Registro automático de pagos con Apple Pay", "Lectura de avisos del banco con iOS 27", "Proyección de saldo a fin de mes", "Presupuestos con avisos", "Pagos recurrentes y cuotas", "Varias monedas", "Widgets", "Datos solo en el iPhone"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Tengo que conectar mi banco?", "acceptedAnswer": {"@type": "Answer", "text": "No. La app nunca te pide las credenciales de tu banco. Los movimientos entran por Apple Pay, por los avisos que tu banco ya te manda o a mano."}}, {"@type": "Question", "name": "¿Funciona con mi banco?", "acceptedAnswer": {"@type": "Answer", "text": "Con Apple Pay funciona con cualquier tarjeta que tengas en Wallet. Con los avisos depende de cómo los redacte tu banco: la app trae una prueba donde pegas un aviso y ves qué leería antes de activarlo."}}, {"@type": "Question", "name": "¿Registra también el dinero que recibo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Con la lectura de avisos, que requiere iOS 27, una transferencia recibida entra como ingreso. El sueldo y otros ingresos fijos puedes dejarlos como recurrentes."}}, {"@type": "Question", "name": "¿Registra las compras por internet?", "acceptedAnswer": {"@type": "Answer", "text": "Apple Pay se registra en compras presenciales. Una compra por internet entra si tu banco te manda un aviso y tienes activada la lectura de notificaciones, que requiere iOS 27."}}, {"@type": "Question", "name": "¿Sirve si no uso Apple Pay?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Anotas a mano y tienes todo lo demás: presupuestos, recurrentes, cuotas y proyección. Con iOS 27 puedes activar solo la lectura de avisos de tu banco."}}, {"@type": "Question", "name": "¿Qué pasa si un pago se registra mal?", "acceptedAnswer": {"@type": "Answer", "text": "Lo editas o lo borras como cualquier movimiento. Si un pago es rechazado o te lo devuelven, hay que ajustarlo a mano."}}, {"@type": "Question", "name": "¿Qué necesito?", "acceptedAnswer": {"@type": "Answer", "text": "Un iPhone con iOS 26.5 o posterior. La lectura de notificaciones requiere iOS 27."}}, {"@type": "Question", "name": "¿Qué pasa con mis datos si cambio de iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Van en la copia de seguridad de tu iPhone. También puedes exportar un archivo desde Ajustes e importarlo en el nuevo."}}, {"@type": "Question", "name": "¿Puedo llevarme mis datos a Excel?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Exportas tus movimientos en CSV para Excel o Sheets, o una copia completa que puedes volver a importar en la app."}}, {"@type": "Question", "name": "¿Cuánto cuesta?", "acceptedAnswer": {"@type": "Answer", "text": "Es gratis en su lanzamiento, y no tiene anuncios."}}]}</script>
-<style>
-  .wrapper-wide { width: 92%; max-width: 1160px; margin: 0 auto; }
+{% assign img = "/assets/images/instantbalance" %}
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "InstantBalance", "operatingSystem": "iOS 26.5 o posterior", "applicationCategory": "FinanceApplication", "description": "App de control de gastos para iPhone que registra sola tus pagos con Apple Pay y los avisos de tu banco, y te muestra tu saldo real y tu proyección a fin de mes. Sin conectar tu banco.", "url": "https://hansquiroz.com/apps/instantbalance/", "image": "https://hansquiroz.com/assets/images/instantbalance/compartir.png", "inLanguage": ["es", "en", "fr", "de", "pt"], "author": {"@type": "Person", "name": "Hans Quiroz", "url": "https://hansquiroz.com/"}, "featureList": ["Registro automático de pagos con Apple Pay", "Lectura de avisos del banco con iOS 27", "Proyección de saldo a fin de mes", "Presupuestos con avisos", "Pagos recurrentes y cuotas", "Simulador de compras", "Varias monedas", "Widgets", "Datos solo en el iPhone"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{% assign first = true %}{% for f in site.data.ib_faq %}{% if f.mcp and page.ib_mcp != true %}{% continue %}{% endif %}{% unless first %}, {% endunless %}{% assign first = false %}{"@type": "Question", "name": {{ f.q | jsonify }}, "acceptedAnswer": {"@type": "Answer", "text": {{ f.a | strip_html | replace: " →", "" | jsonify }}}}{% endfor %}]}</script>
 
-  .ib { color: #1d1d1f; --gold: #FFC107; --gold-ink: #7a5800; --in: #30D158; --out: #FF453A; --warn: #FF9500; }
-  .ib *, .ib *::before, .ib *::after { box-sizing: border-box; }
-  .ib p { margin: 0; letter-spacing: 0; }
-  .ib ul, .ib ol { margin: 0; padding: 0; list-style: none; }
-  .ib li { line-height: inherit; color: inherit; }
-  .ib h1, .ib h2, .ib h3 { margin: 0; }
-  .ib img { border-radius: 0; }
-  .ib svg { display: block; flex: none; }
-
-  .ib-back { display: inline-block; color: #6b6b70; font-size: 1.3rem; text-decoration: none; margin-bottom: 1.6rem; }
-  .ib-back:hover { color: var(--gold-ink); }
-
-  /* ---------- Hero ---------- */
-  .ib-hero {
-    display: grid; grid-template-columns: 1.08fr .92fr; gap: 32px; align-items: center;
-    background: radial-gradient(90% 80% at 85% 0%, #2a2208 0%, #0c0c0d 52%, #000 100%);
-    border-radius: 36px; padding: 60px 56px 0; color: #fff; overflow: hidden;
-  }
-  .ib-hero-copy { padding-bottom: 60px; }
-  .ib-brand { display: flex; align-items: center; gap: 12px; font-size: 1.5rem; font-weight: 600; color: #fff; }
-  .ib-brand img { width: 44px; height: 44px; border-radius: 11px; box-shadow: 0 6px 20px rgba(255,193,7,.25); }
-  .ib-hero h1 { font-size: clamp(3.8rem, 5.4vw, 6rem); line-height: 1.03; letter-spacing: -.035em; font-weight: 600; color: #fff; margin: 26px 0 20px; text-wrap: balance; }
-  .ib-lede { font-size: 1.8rem; line-height: 1.55; color: #b9b9bf; max-width: 30em; }
-  .ib-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin: 30px 0 34px; }
-  .ib-soon { display: inline-block; font-size: 1.4rem; font-weight: 600; color: #1A1400; background: var(--gold); border-radius: 999px; padding: 12px 22px; }
-  .ib-how { font-size: 1.4rem; font-weight: 600; color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.35); padding-bottom: 2px; }
-  .ib-how:hover { color: var(--gold); border-color: var(--gold); }
-  .ib-points { display: flex; flex-wrap: wrap; gap: 10px 22px; }
-  .ib-points li { display: flex; align-items: center; gap: 8px; font-size: 1.35rem; color: #d6d6da; }
-  .ib-points svg { color: var(--gold); }
-  .ib-hero-art { position: relative; align-self: end; display: flex; justify-content: center; }
-  .ib-hero-art .ib-phone { margin-bottom: -150px; }
-  .ib-float {
-    position: absolute; inset-inline-end: -40px; top: 26px; width: 226px;
-    background: rgba(44,44,46,.82); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px);
-    border: 1px solid rgba(255,255,255,.14); border-radius: 20px; padding: 12px 14px;
-    box-shadow: 0 18px 40px rgba(0,0,0,.5);
-    display: flex; gap: 10px; align-items: flex-start; color: #fff; font-size: 12px; line-height: 1.3; text-align: left;
-  }
-
-  /* ---------- Teléfono ilustrado ---------- */
-  .ib-phone {
-    width: 292px; flex: none; background: #000; color: #fff; text-align: left;
-    border-radius: 46px; padding: 14px 13px 16px; font-size: 12px; line-height: 1.3;
-    border: 1px solid #333336; box-shadow: 0 0 0 7px #151517, 0 0 0 8px #3a3a3d, 0 34px 70px rgba(0,0,0,.34);
-  }
-  .ib-phone::before { content: ""; display: block; width: 86px; height: 25px; border-radius: 14px; background: #121214; margin: 0 auto 14px; }
-  .ib-phone.lock { background: linear-gradient(165deg, #2b2410 0%, #101012 46%, #0a1720 100%); min-height: 540px; }
-  .ib .cur::before { content: "S/ "; }
-
-
-  .ph-clock { text-align: center; font-size: 58px; font-weight: 300; letter-spacing: -.03em; margin: 14px 0 4px; }
-  .ph-date { text-align: center; font-size: 12px; color: #d0d0d4; margin-bottom: 26px; }
-  .ph-note { background: rgba(58,58,60,.72); border: 1px solid rgba(255,255,255,.1); border-radius: 18px; padding: 11px 12px; display: flex; gap: 10px; align-items: flex-start; }
-  .ph-note.own { background: rgba(255,193,7,.14); border-color: rgba(255,193,7,.4); }
-  .ph-app { width: 28px; height: 28px; border-radius: 7px; flex: none; display: flex; align-items: center; justify-content: center; background: #1C1C1E; color: #fff; }
-  .ph-app img { width: 28px; height: 28px; border-radius: 7px; }
-  .ph-n { flex: 1; min-width: 0; }
-  .ph-n i { display: block; font-style: normal; font-size: 9.5px; letter-spacing: .05em; text-transform: uppercase; color: #a8a8ae; margin-bottom: 2px; }
-  .ph-n b { display: block; font-size: 12px; font-weight: 600; }
-  .ph-n em { display: block; font-style: normal; font-size: 11.5px; color: #dcdce0; margin-top: 1px; }
-  .ph-arrow { display: flex; justify-content: center; color: var(--gold); padding: 6px 0; }
-  .ph-gap { height: 18px; }
-
-
-  /* ---------- Secciones ---------- */
-  .ib-row { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; padding: 96px 8px 0; }
-  .ib-row.rev .ib-art { order: -1; }
-  .ib-eyebrow { font-size: 1.3rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-ink); }
-  .ib h2 { font-size: clamp(2.8rem, 3.5vw, 4rem); line-height: 1.1; letter-spacing: -.03em; font-weight: 600; color: #1d1d1f; margin: 12px 0 18px; text-wrap: balance; }
-  .ib-copy p:not(.ib-eyebrow) { font-size: 1.7rem; line-height: 1.6; color: #4b4b50; max-width: 31em; }
-  .ib-copy p + p:not(.ib-eyebrow) { margin-top: 14px; }
-  .ib-checks { margin-top: 24px !important; display: grid; gap: 12px; }
-  .ib-checks li { display: flex; gap: 12px; align-items: flex-start; font-size: 1.5rem; line-height: 1.5; color: #1d1d1f; }
-  .ib-checks svg { margin-top: 2px; color: var(--gold-ink); }
-  .ib-art { display: flex; justify-content: center; align-items: center; border-radius: 36px; padding: 48px 24px; background: #f0eee8; min-height: 480px; }
-  .ib-art.gold { background: linear-gradient(160deg, #fff1c4 0%, #f3ecd9 100%); }
-  .ib-art.dark { background: #0c0c0d; }
-  .ib-art .ib-phone { box-shadow: 0 0 0 7px #151517, 0 0 0 8px #3a3a3d, 0 28px 56px rgba(0,0,0,.26); }
-  .ib-phone.shot { padding: 9px; background: #000; }
-  .ib-phone.shot::before { display: none; }
-  .ib-phone.shot img { width: 100%; height: auto; border-radius: 37px; }
-  .ib .only-es, .ib .only-en { display: none; }
-  html[lang="es"] .ib .only-es, html:not([lang="es"]) .ib .only-en { display: block; }
-
-  .ib-band { margin-top: 96px; background: #0c0c0d; color: #fff; border-radius: 36px; padding: 64px 56px; }
-  .ib-band .ib-eyebrow { color: var(--gold); }
-  .ib-band h2 { color: #fff; max-width: 16em; }
-  .ib-band-lede { font-size: 1.8rem; line-height: 1.6; color: #b9b9bf; max-width: 34em; }
-  .ib-facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 36px 0 26px !important; }
-  .ib-facts li { background: #1C1C1E; border: 1px solid rgba(255,255,255,.08); border-radius: 22px; padding: 22px; }
-  .ib-facts svg { color: var(--gold); margin-bottom: 14px; }
-  .ib-facts b { display: block; font-size: 1.6rem; font-weight: 600; color: #fff; margin-bottom: 6px; }
-  .ib-facts span { display: block; font-size: 1.4rem; line-height: 1.5; color: #a9a9af; }
-  .ib-band-note { font-size: 1.4rem; line-height: 1.6; color: #a9a9af; }
-  .ib-band-note a { color: var(--gold); font-weight: 600; }
-
-  .ib-block { padding: 96px 8px 0; }
-  .ib-block > h2 { max-width: 18em; }
-  .ib-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 34px !important; }
-  .ib-grid li { background: #fff; border: 1px solid #e8e6e0; border-radius: 22px; padding: 22px; }
-  .ib-grid svg { color: var(--gold-ink); margin-bottom: 14px; }
-  .ib-grid b { display: block; font-size: 1.5rem; font-weight: 600; color: #1d1d1f; margin-bottom: 6px; }
-  .ib-grid span { display: block; font-size: 1.35rem; line-height: 1.5; color: #5d5d62; }
-
-  .ib-compare { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 34px !important; align-items: stretch; }
-  .ib-compare li { background: #fff; border: 1px solid #e8e6e0; border-radius: 24px; padding: 26px; }
-  .ib-compare li.us { background: #0c0c0d; border-color: #0c0c0d; }
-  .ib-compare i { display: block; font-style: normal; font-size: 1.2rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #6b6b70; margin-bottom: 10px; }
-  .ib-compare b { display: block; font-size: 1.9rem; line-height: 1.25; font-weight: 600; color: #1d1d1f; margin-bottom: 10px; }
-  .ib-compare span { display: block; font-size: 1.45rem; line-height: 1.55; color: #5d5d62; }
-  .ib-compare li.us i { color: var(--gold); }
-  .ib-compare li.us b { color: #fff; }
-  .ib-compare li.us span { color: #b9b9bf; }
-
-  .ib-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 34px !important; counter-reset: paso; }
-  .ib-steps li { counter-increment: paso; background: #f0eee8; border-radius: 24px; padding: 26px; }
-  .ib-steps li::before { content: counter(paso); display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; background: #1d1d1f; color: var(--gold); font-size: 1.5rem; font-weight: 600; margin-bottom: 16px; }
-  .ib-steps b { display: block; font-size: 1.7rem; font-weight: 600; color: #1d1d1f; margin-bottom: 8px; }
-  .ib-steps span { display: block; font-size: 1.45rem; line-height: 1.55; color: #4b4b50; }
-  .ib-fine { font-size: 1.35rem; line-height: 1.6; color: #6b6b70; margin-top: 18px !important; max-width: 46em; }
-
-  .ib-faq { margin-top: 30px; border-top: 1px solid #e3e1da; max-width: 780px; }
-  .ib-faq details { border-bottom: 1px solid #e3e1da; }
-  .ib-faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 2px; font-size: 1.7rem; font-weight: 600; color: #1d1d1f; }
-  .ib-faq summary::-webkit-details-marker { display: none; }
-  .ib-faq summary::after { content: "+"; font-size: 2.4rem; font-weight: 400; line-height: 1; color: var(--gold-ink); transition: transform .2s ease; }
-  .ib-faq details[open] summary::after { transform: rotate(45deg); }
-  .ib-faq summary:focus-visible { outline: 2px solid var(--gold-ink); outline-offset: 4px; border-radius: 6px; }
-  .ib-faq p { font-size: 1.55rem; line-height: 1.65; color: #4b4b50; padding: 0 2px 22px; max-width: 42em; }
-
-  .ib-support { background: #fff; border: 1px solid #e8e6e0; border-radius: 24px; padding: 28px; margin-top: 30px; max-width: 780px; }
-  .ib-support p { font-size: 1.5rem; color: #4b4b50; line-height: 1.65; margin: 0 0 1rem; }
-  .ib-support p:last-child { margin-bottom: 0; }
-  .ib-support a { color: var(--gold-ink); font-weight: 600; }
-  .ib-support ul { margin: .2rem 0 1rem; padding-inline-start: 2rem; list-style: disc; }
-  .ib-support li { font-size: 1.5rem; color: #4b4b50; line-height: 1.6; margin-bottom: .3rem; }
-
-  .ib-final { margin-top: 96px; text-align: center; background: linear-gradient(160deg, #fff1c4 0%, #f3ecd9 100%); border-radius: 36px; padding: 64px 28px; }
-  .ib-final img { width: 84px; height: 84px; border-radius: 20px; box-shadow: 0 10px 28px rgba(0,0,0,.18); margin: 0 auto 20px; display: block; }
-  .ib-final h2 { margin: 0 auto 12px; max-width: 14em; }
-  .ib-final p { font-size: 1.7rem; line-height: 1.6; color: #4b4b50; max-width: 30em; margin: 0 auto; }
-  .ib-links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 28px; }
-  .ib-links .ib-soon { background: #1d1d1f; color: var(--gold); }
-  .ib-links a { text-decoration: none; font-size: 1.4rem; font-weight: 600; border-radius: 999px; padding: 12px 22px; background: rgba(255,255,255,.7); color: #1d1d1f; }
-  .ib-links a:hover { background: #fff; }
-  .ib-legal { text-align: center; color: #6b6b70; font-size: 1.2rem; line-height: 1.7; margin: 28px auto 0 !important; max-width: 52em; }
-
-  @media (max-width: 980px) {
-    .ib-grid { grid-template-columns: repeat(2, 1fr); }
-    .ib-float { inset-inline-end: -30px; }
-  }
-  @media (max-width: 820px) {
-    .ib-hero { grid-template-columns: 1fr; padding: 40px 26px 0; border-radius: 28px; }
-    .ib-hero-copy { padding-bottom: 8px; }
-    .ib-hero-art .ib-phone { margin-bottom: -210px; }
-    .ib-float { inset-inline-end: -6px; top: 22px; }
-    .ib-row { grid-template-columns: 1fr; gap: 30px; padding: 72px 0 0; }
-    .ib-row.rev .ib-art { order: 0; }
-    .ib-art { min-height: 0; padding: 36px 16px; border-radius: 28px; }
-    .ib-band { margin-top: 72px; padding: 40px 26px; border-radius: 28px; }
-    .ib-facts, .ib-compare, .ib-steps { grid-template-columns: 1fr; }
-    .ib-block { padding: 72px 0 0; }
-    .ib-final { margin-top: 72px; padding: 44px 22px; border-radius: 28px; }
-  }
-  @media (max-width: 480px) {
-    .ib-grid { grid-template-columns: 1fr; }
-    .ib-float { display: none; }
-    .ib-hero-art .ib-phone { margin-bottom: -170px; }
-    .ib-phone { width: 272px; }
-  }
-  @media (prefers-reduced-motion: reduce) { .ib-faq summary::after { transition: none; } }
-
-  /* ---------- Segunda versión: más detalle ---------- */
-  .ib-nav { position: sticky; top: 10px; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 16px; background: rgba(255,255,255,.86); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border: 1px solid #e8e6e0; border-radius: 999px; padding: 8px 10px 8px 14px; margin-bottom: 16px; box-shadow: 0 6px 24px rgba(0,0,0,.06); }
-  .ib-nav-brand { display: flex; align-items: center; gap: 10px; font-size: 1.5rem; font-weight: 600; color: #1d1d1f; text-decoration: none; }
-  .ib-nav-brand img { width: 30px; height: 30px; border-radius: 8px; }
-  .ib-nav-links { display: flex; gap: 24px; }
-  .ib-nav-links a { font-size: 1.35rem; font-weight: 500; color: #4b4b50; text-decoration: none; }
-  .ib-nav-links a:hover { color: var(--gold-ink); }
-  .ib-nav .ib-soon { padding: 8px 16px; font-size: 1.25rem; white-space: nowrap; }
-  .ib section[id], .ib-block[id] { scroll-margin-top: 80px; }
-
-  .ib-chip { display: inline-block; font-size: 1.2rem; font-weight: 600; color: var(--gold); background: rgba(255,193,7,.12); border: 1px solid rgba(255,193,7,.3); border-radius: 999px; padding: 5px 12px; margin-top: 22px; }
-  .ib-hero h1 { margin-top: 22px; }
-  .ib-hero h1 .ib-chip { margin: 0 0 16px; letter-spacing: 0; line-height: 1.3; vertical-align: top; }
-  .ib-hero h1 .ib-h1 { display: block; }
-  .ib-herofacts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-  .ib-herofacts li { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 14px; }
-  .ib-herofacts b { display: block; font-size: 1.35rem; font-weight: 600; color: #fff; margin-bottom: 4px; }
-  .ib-herofacts span { display: block; font-size: 1.25rem; line-height: 1.45; color: #b9b9bf; }
-  .ib-hero-art .ib-phone.front { margin-bottom: -120px; position: relative; z-index: 1; transform: translateX(-34px); }
-  .ib-hero-art .ib-float { z-index: 3; inset-inline-end: -8px; top: 8px; }
-  .ib-hero-art .ib-phone.back { position: absolute; top: 70px; left: 50%; transform: translateX(-4%) scale(.92); transform-origin: top center; opacity: .9; margin: 0; }
-
-  .ib-lead { font-size: 1.75rem; line-height: 1.6; color: #4b4b50; max-width: 40em; }
-  .ib-grid.c3 { grid-template-columns: repeat(3, 1fr); }
-  .ib-grid.c3 b { font-size: 1.7rem; }
-  .ib-grid.c3 span { font-size: 1.45rem; line-height: 1.55; }
-  .ib-guide { margin-top: 16px; display: flex; align-items: center; justify-content: space-between; gap: 28px; background: linear-gradient(135deg, #1c1706 0%, #0c0c0d 70%); color: #fff; border-radius: 28px; padding: 32px 36px; }
-  .ib-guide .ib-chip { margin-top: 0; }
-  .ib-guide h3 { font-size: 2.2rem; line-height: 1.2; font-weight: 600; color: #fff; margin: 12px 0 8px; letter-spacing: -.02em; }
-  .ib-guide p { font-size: 1.45rem; line-height: 1.6; color: #b9b9bf; max-width: 38em; }
-  .ib-guide-btns { display: flex; flex-direction: column; gap: 10px; flex: none; }
-  .ib-btn { display: inline-block; text-align: center; text-decoration: none; font-size: 1.4rem; font-weight: 600; border-radius: 999px; padding: 12px 22px; background: var(--gold); color: #1A1400; }
-  .ib-btn.ghost { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.35); }
-  .ib-btn:hover { filter: brightness(1.06); }
-
-  .ib-sub { margin-top: 24px !important; display: grid; gap: 12px; }
-  .ib-sub li { background: #fff; border: 1px solid #e8e6e0; border-radius: 18px; padding: 16px 18px; }
-  .ib-sub b { display: block; font-size: 1.55rem; font-weight: 600; color: #1d1d1f; margin-bottom: 4px; }
-  .ib-sub span { display: block; font-size: 1.4rem; line-height: 1.55; color: #5d5d62; }
-
-  .ib-art.solo, .ib-art.duo { position: relative; min-height: 0; padding: 56px 24px; overflow: hidden; }
-  .ib-art.solo .ib-phone, .ib-art.duo .ib-phone { width: 280px; }
-  .ib-art.duo .front { position: relative; z-index: 1; transform: translateX(-52px); }
-  .ib-art.duo .back { position: absolute; top: 96px; left: 50%; transform: translateX(-8%) scale(.9); transform-origin: top center; }
-  .ib-art.gold.lockart { padding: 56px 24px; }
-
-  .ib-faqgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 34px; }
-  .ib-faqgrid div { background: #fff; border: 1px solid #e8e6e0; border-radius: 22px; padding: 22px 24px; }
-  .ib-faqgrid h3 { font-size: 1.6rem; line-height: 1.3; font-weight: 600; color: #1d1d1f; margin-bottom: 8px; }
-  .ib-faqgrid p { font-size: 1.45rem; line-height: 1.6; color: #4b4b50; }
-  .ib-docs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 34px; }
-  .ib-docs a { display: block; text-decoration: none; background: #fff; border: 1px solid #e8e6e0; border-radius: 22px; padding: 22px 24px; }
-  .ib-docs a:hover { border-color: var(--gold); }
-  .ib-docs i { display: block; font-style: normal; font-size: 1.15rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-ink); margin-bottom: 8px; }
-  .ib-docs b { display: block; font-size: 1.7rem; line-height: 1.25; font-weight: 600; color: #1d1d1f; margin-bottom: 8px; }
-  .ib-docs span { display: block; font-size: 1.4rem; line-height: 1.55; color: #5d5d62; }
-  .ib-more { display: inline-block; margin-top: 18px; font-size: 1.45rem; font-weight: 600; color: var(--gold-ink); }
-  .ib-foot { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; margin-top: 22px; }
-  .ib-foot a { font-size: 1.3rem; color: #6b6b70; }
-
-  @media (max-width: 980px) {
-    .ib-nav-links { display: none; }
-    .ib-grid.c3 { grid-template-columns: 1fr; }
-    .ib-herofacts { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 820px) {
-    .ib-hero-art .ib-phone.front { margin-bottom: -170px; transform: none; }
-    .ib-hero-art .ib-phone.back { display: none; }
-    .ib-guide { flex-direction: column; align-items: flex-start; padding: 28px 24px; }
-    .ib-guide-btns { width: 100%; }
-    .ib-art.solo, .ib-art.duo { padding: 40px 16px; }
-    .ib-art.duo .front { transform: translateX(-30px); }
-    .ib-art.duo .back { transform: translateX(-2%) scale(.88); top: 78px; }
-    .ib-faqgrid, .ib-docs { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 480px) {
-    .ib-art.solo .ib-phone, .ib-art.duo .ib-phone { width: 250px; }
-    .ib-nav .ib-soon { font-size: 1.15rem; padding: 7px 12px; }
-  }
-</style>
-
-<div class="ib">
-  <a class="ib-back" href="{{ site.url }}/apps" data-i18n="back.apps">‹ Apps</a>
-
-  <nav class="ib-nav" aria-label="InstantBalance">
-    <a class="ib-nav-brand" href="#inicio"><img src="{{ site.url }}/assets/images/instantbalance/icon.png" alt="" /><span>InstantBalance</span></a>
-    <div class="ib-nav-links">
-      <a href="#funciones" data-i18n="ibx.nav.1">Funciones</a>
-      <a href="#como" data-i18n="ibx.nav.2">Cómo se activa</a>
-      <a href="#privacidad" data-i18n="ibx.nav.3">Privacidad</a>
-      <a href="#preguntas" data-i18n="ibx.nav.4">Preguntas</a>
-      <a href="{{ site.url }}/apps/instantbalance/guias" data-i18n="ibx.nav.5">Guías</a>
-    </div>
-    <span class="ib-soon" data-i18n="common.soon">Próximamente en App Store</span>
-  </nav>
-
-  <section class="ib-hero" id="inicio">
-    <div class="ib-hero-copy">
-      <h1><span class="ib-chip" data-i18n="ibx.h.chip">App de control de gastos automático para iPhone</span> <span class="ib-h1" data-i18n="ib.h.title">Pagas y queda anotado.</span></h1>
-      <p class="ib-lede" data-i18n="ib.h.lede">InstantBalance registra tus compras con Apple Pay y los avisos de tu banco, y te dice cuánto dinero tienes hoy y cuánto te va a quedar a fin de mes. Sin conectar tu banco.</p>
-      <div class="ib-cta">
-        <span class="ib-soon" data-i18n="common.soon">Próximamente en App Store</span>
-        <a class="ib-how" href="#como" data-i18n="ib.h.how">Ver cómo se activa</a>
-      </div>
-      <ul class="ib-herofacts">
-        <li><b data-i18n="ib.h.p1">Sin conectar tu banco</b><span data-i18n="ibx.h.f1">No pide tu usuario ni tu clave. Lee lo que tu iPhone ya recibe.</span></li>
-        <li><b data-i18n="ib.h.p2">Apple Pay y avisos del banco</b><span data-i18n="ibx.h.f2">Tus compras y las transferencias que recibes entran solas.</span></li>
-        <li><b data-i18n="ib.h.p3">Tus datos, solo en tu iPhone</b><span data-i18n="ibx.h.f3">Sin cuenta, sin servidor y sin anuncios.</span></li>
-      </ul>
-    </div>
-    <div class="ib-hero-art">
-      <div class="ib-phone shot back"><img class="only-es" src="{{ site.url }}/assets/images/instantbalance/presupuestos-es.webp" width="804" height="1748" loading="lazy" alt="Presupuestos: lo gastado y lo que falta por gastar" /><img class="only-en" src="{{ site.url }}/assets/images/instantbalance/presupuestos-en.webp" width="804" height="1748" loading="lazy" alt="Budgets: what is spent and what is left" /></div>
-      <div class="ib-phone shot front"><img class="only-es" src="{{ site.url }}/assets/images/instantbalance/inicio-es.webp" width="804" height="1748" loading="lazy" alt="Inicio: dinero actual, proyección a fin de mes y presupuestos" /><img class="only-en" src="{{ site.url }}/assets/images/instantbalance/inicio-en.webp" width="804" height="1748" loading="lazy" alt="Home: money right now, end-of-month projection and budgets" /></div>
-      <div class="ib-float" dir="ltr" aria-hidden="true">
-        <div class="ph-app"><img src="{{ site.url }}/assets/images/instantbalance/icon.png" alt="" /></div>
-        <div class="ph-n"><i>InstantBalance</i><b data-i18n="ib.m.logged">Compra registrada</b><em data-i18n="ib.m.n2b"><span class="cur"></span>18.50 · Café Central</em></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="ib-block" id="funciones">
-    <p class="ib-eyebrow" data-i18n="ibx.i.eye">Hecha para quien se olvida de anotar</p>
-    <h2 data-i18n="ibx.i.title">Un control de gastos automático que no necesita tu banco</h2>
-    <p class="ib-lead" data-i18n="ibx.i.p">Casi todas las apps de presupuesto te dan dos caminos: anotar cada gasto a mano o darles acceso a tu banco. InstantBalance usa un tercero. El pago con Apple Pay y el aviso de tu banco ya llegan a tu iPhone, y la app los convierte en movimientos ahí mismo.</p>
-    <ul class="ib-grid c3"><li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/></svg><b data-i18n="ibx.i.1t">Apple Pay, al momento</b><span data-i18n="ibx.i.1d">Configuras una automatización en Atajos una sola vez. Desde entonces, cada compra presencial entra con su monto, su comercio y su cuenta.</span></li><li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.5 2.5h-15z"/><path d="M10 21a2 2 0 0 0 4 0"/></svg><b data-i18n="ibx.i.2t">Avisos del banco, ingresos incluidos</b><span data-i18n="ibx.i.2d">Con iOS 27 la app lee los avisos de las apps que elijas: un pago entra como gasto y una transferencia recibida, como ingreso.</span></li><li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4.5L16.5 4 20 7.5 8.5 19z"/><path d="M14 6.5l3.5 3.5"/></svg><b data-i18n="ibx.i.3t">A mano, cuando haga falta</b><span data-i18n="ibx.i.3d">Lo que no pasa por tu teléfono se anota en segundos, con un teclado que suma y multiplica por ti.</span></li></ul>
-    <div class="ib-guide">
-      <div>
-        <span class="ib-chip" data-i18n="ibx.gd.chip">Guía paso a paso</span>
-        <h3 data-i18n="ibx.gd.t">¿Quieres dejar listo el registro automático?</h3>
-        <p data-i18n="ibx.gd.p">La guía te lleva por la automatización de Atajos, la asignación de cada tarjeta a su cuenta y la comprobación del primer pago. Incluye la de avisos del banco para iOS 27 y qué revisar si algo no funciona.</p>
-      </div>
-      <div class="ib-guide-btns">
-        <a class="ib-btn" href="{{ site.url }}/apps/instantbalance/guias/apple-pay-atajos/" data-i18n="ibx.gd.b1">Guía de Apple Pay</a>
-        <a class="ib-btn ghost" href="{{ site.url }}/apps/instantbalance/guias/notificaciones-banco-ios-27/" data-i18n="ibx.gd.b2">Guía de avisos del banco</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="ib-row">
-    <div class="ib-copy">
-      <p class="ib-eyebrow" data-i18n="ib.a.eye">Registro automático</p>
-      <h2 data-i18n="ib.a.title">Tus gastos y tus ingresos entran solos</h2>
-      <p data-i18n="ib.a.p1">Configuras una vez una automatización en la app Atajos. Desde ahí, cada compra con Apple Pay llega con su monto, su comercio y su cuenta.</p><p data-i18n="ib.a.p2">Con iOS 27, la app también lee los avisos de tu banco o de tu billetera: una transferencia recibida entra como ingreso y un pago, como gasto.</p>
-      <ul class="ib-sub"><li><b data-i18n="ibx.a.1t">Cada tarjeta, en su cuenta</b><span data-i18n="ibx.a.1d">Eliges una vez a qué cuenta pertenece cada tarjeta y la app lo recuerda.</span></li><li><b data-i18n="ibx.a.2t">Un pago, un movimiento</b><span data-i18n="ibx.a.2d">Si la misma compra llega por Apple Pay y por el aviso de tu banco, se anota una sola vez.</span></li><li><b data-i18n="ibx.a.3t">Lo dudoso pregunta antes</b><span data-i18n="ibx.a.3d">Códigos de verificación, pagos rechazados y promociones se ignoran. Lo que no queda claro espera tu confirmación en Inicio.</span></li></ul>
-    </div>
-    <div class="ib-art gold lockart" aria-hidden="true">
-      <div class="ib-phone lock" dir="ltr">
-        <div class="ph-clock">9:41</div>
-        <div class="ph-date" data-i18n="ib.m.date">martes, 14 de enero</div>
-        <div class="ph-note">
-          <div class="ph-app"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10.5h18"/></svg></div>
-          <div class="ph-n"><i>Wallet</i><b data-i18n="ib.m.card">Visa Oro</b><em data-i18n="ib.m.n1b">Café Central · <span class="cur"></span>18.50</em></div>
-        </div>
-        <div class="ph-arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></div>
-        <div class="ph-note own">
-          <div class="ph-app"><img src="{{ site.url }}/assets/images/instantbalance/icon.png" alt="" /></div>
-          <div class="ph-n"><i>InstantBalance</i><b data-i18n="ib.m.logged">Compra registrada</b><em data-i18n="ib.m.n2b"><span class="cur"></span>18.50 · Café Central</em></div>
-        </div>
-        <div class="ph-gap"></div>
-        <div class="ph-note">
-          <div class="ph-app"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-5 9 5M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 19h18"/></svg></div>
-          <div class="ph-n"><i data-i18n="ib.m.bank">Tu banco</i><b data-i18n="ib.m.n3t">Transferencia recibida</b><em data-i18n="ib.m.n3b">Recibiste <span class="cur"></span>250.00 de Lucía G.</em></div>
-        </div>
-        <div class="ph-arrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></div>
-        <div class="ph-note own">
-          <div class="ph-app"><img src="{{ site.url }}/assets/images/instantbalance/icon.png" alt="" /></div>
-          <div class="ph-n"><i>InstantBalance</i><b data-i18n="ib.m.loggedIn">Ingreso registrado</b><em data-i18n="ib.m.n4b"><span class="cur"></span>250.00 · Lucía G.</em></div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <section class="ib-row rev">
-    <div class="ib-copy">
-      <p class="ib-eyebrow" data-i18n="ib.b.eye">Tu saldo real</p>
-      <h2 data-i18n="ib.b.title">Cuánto tienes hoy y cuánto te va a quedar</h2>
-      <p data-i18n="ibx.b.p">Dos números distintos, sin mezclarlos: el dinero que tienes ahora y aquel con el que terminarías el mes.</p>
-      <ul class="ib-sub"><li><b data-i18n="ibx.b.1t">Dinero actual, sin futuros</b><span data-i18n="ibx.b.1d">Suma todas tus cuentas, resta lo que debes en tarjetas y no cuenta movimientos con fecha futura.</span></li><li><b data-i18n="ibx.b.2t">Proyección con la cuenta a la vista</b><span data-i18n="ibx.b.2d">Lo que hay, menos lo programado, menos lo que sueles gastar. Tocas el número y ves de dónde sale cada parte.</span></li><li><b data-i18n="ibx.b.3t">«Si no gasto nada más»</b><span data-i18n="ibx.b.3d">Un interruptor quita el gasto estimado y te muestra el mejor escenario del mes.</span></li></ul>
-    </div>
-    <div class="ib-art dark duo"><div class="ib-phone shot back"><img class="only-es" src="{{ site.url }}/assets/images/instantbalance/inicio-es.webp" width="804" height="1748" loading="lazy" alt="Inicio: dinero actual, proyección a fin de mes y presupuestos" /><img class="only-en" src="{{ site.url }}/assets/images/instantbalance/inicio-en.webp" width="804" height="1748" loading="lazy" alt="Home: money right now, end-of-month projection and budgets" /></div><div class="ib-phone shot front"><img class="only-es" src="{{ site.url }}/assets/images/instantbalance/estadisticas-analisis-es.webp" width="804" height="1748" loading="lazy" alt="Estadísticas: tu mes por delante, a tu ritmo y si cumples tu plan" /><img class="only-en" src="{{ site.url }}/assets/images/instantbalance/estadisticas-analisis-en.webp" width="804" height="1748" loading="lazy" alt="Stats: the month ahead, at your pace and if you keep to your plan" /></div></div>
-  </section>
-  <section class="ib-row">
-    <div class="ib-copy">
-      <p class="ib-eyebrow" data-i18n="ib.p.eye">Presupuestos</p>
-      <h2 data-i18n="ib.p.title">Presupuestos que avisan antes de que te pases</h2>
-      <p data-i18n="ibx.p.p">Pon un límite por categoría y mira en cualquier momento cuánto llevas, cuánto falta y hacia dónde va el periodo.</p>
-      <ul class="ib-sub"><li><b data-i18n="ibx.p.1t">El periodo que quieras</b><span data-i18n="ibx.p.1d">Semanal, mensual, trimestral, semestral o anual, con subpresupuestos dentro de una carpeta.</span></li><li><b data-i18n="ibx.p.2t">Tu ritmo, no solo el total</b><span data-i18n="ibx.p.2d">Una marca muestra dónde deberías ir hoy, y la app calcula en cuánto cerrarías si sigues igual.</span></li><li><b data-i18n="ibx.p.3t">Avisos al 80% y al 100%</b><span data-i18n="ibx.p.3d">Te enteras cuando te acercas al límite, no cuando ya lo pasaste.</span></li></ul>
-    </div>
-    <div class="ib-art  solo"><div class="ib-phone shot front"><img class="only-es" src="{{ site.url }}/assets/images/instantbalance/presupuestos-es.webp" width="804" height="1748" loading="lazy" alt="Presupuestos: lo gastado y lo que falta por gastar" /><img class="only-en" src="{{ site.url }}/assets/images/instantbalance/presupuestos-en.webp" width="804" height="1748" loading="lazy" alt="Budgets: what is spent and what is left" /></div></div>
-  </section>
-  <section class="ib-row rev">
-    <div class="ib-copy">
-      <p class="ib-eyebrow" data-i18n="ibx.r.eye">Pagos fijos y cuotas</p>
-      <h2 data-i18n="ibx.r.title">Lo que viene, antes de que te sorprenda</h2>
-      <p data-i18n="ibx.r.p">Alquiler, suscripciones, sueldo y compras en cuotas se agregan una vez y se registran solos en su día.</p>
-      <ul class="ib-sub"><li><b data-i18n="ibx.r.1t">Recurrentes que se anotan solos</b><span data-i18n="ibx.r.1d">Gastos e ingresos fijos, cada uno con su fecha. Cuentan en tu proyección desde antes de ocurrir.</span></li><li><b data-i18n="ibx.r.2t">Compras en cuotas</b><span data-i18n="ibx.r.2d">Divides una compra al guardarla y cada cuota cae en su mes.</span></li><li><b data-i18n="ibx.r.3t">Lo comprometido, a la vista</b><span data-i18n="ibx.r.3d">Inicio muestra los próximos 7 días, y Movimientos, todo lo que ya dejaste fechado más adelante. Si activas los recordatorios, te avisa el día anterior a cada pago fijo.</span></li></ul>
-    </div>
-    <div class="ib-art  duo"><div class="ib-phone shot back"><img class="only-es" src="{{ site.url }}/assets/images/instantbalance/recurrentes-es.webp" width="804" height="1748" loading="lazy" alt="Pagos recurrentes con su fecha" /><img class="only-en" src="{{ site.url }}/assets/images/instantbalance/recurrentes-en.webp" width="804" height="1748" loading="lazy" alt="Recurring payments with their dates" /></div><div class="ib-phone shot front"><img class="only-es" src="{{ site.url }}/assets/images/instantbalance/cuotas-es.webp" width="804" height="1748" loading="lazy" alt="Compra guardada en seis cuotas" /><img class="only-en" src="{{ site.url }}/assets/images/instantbalance/cuotas-en.webp" width="804" height="1748" loading="lazy" alt="Purchase saved in six installments" /></div></div>
-  </section>
-  <section class="ib-row">
-    <div class="ib-copy">
-      <p class="ib-eyebrow" data-i18n="ibx.s.eye">Simulador de compras</p>
-      <h2 data-i18n="ibx.s.title">¿Y si compro…? Pruébalo antes de pagar</h2>
-      <p data-i18n="ibx.s.p">Agrega una compra que estés pensando y mira qué le hace a tu saldo, a tu fin de mes y a tus presupuestos, sin grabar nada real.</p>
-      <ul class="ib-sub"><li><b data-i18n="ibx.s.1t">Una respuesta clara</b><span data-i18n="ibx.s.1d">«Puedes permitírtelo», «Puedes permitírtelo, pero…» o «No puedes permitírtelo este mes».</span></li><li><b data-i18n="ibx.s.2t">Presupuestos impactados</b><span data-i18n="ibx.s.2d">Ves cuál se pasaría y por cuánto, antes de que ocurra.</span></li><li><b data-i18n="ibx.s.3t">Sin romper tu meta</b><span data-i18n="ibx.s.3d">Te avisa si con ese plan dejarías de cumplir tu meta de ahorro del mes.</span></li></ul>
-    </div>
-    <div class="ib-art  solo"><div class="ib-phone shot front"><img class="only-es" src="{{ site.url }}/assets/images/instantbalance/y-si-compro-es.webp" width="804" height="1748" loading="lazy" alt="Simulador ¿Y si compro…? con su veredicto y los presupuestos impactados" /><img class="only-en" src="{{ site.url }}/assets/images/instantbalance/y-si-compro-en.webp" width="804" height="1748" loading="lazy" alt="What if I buy…? simulator with its verdict and the budgets affected" /></div></div>
-  </section>
-  <section class="ib-row rev">
-    <div class="ib-copy">
-      <p class="ib-eyebrow" data-i18n="ibx.e.eye">Estadísticas e informes</p>
-      <h2 data-i18n="ibx.e.title">A dónde se fue el mes, sin abrir una hoja de cálculo</h2>
-      <p data-i18n="ibx.e.p">La app resume por ti lo que pasó hoy, lo que va del mes y lo que conviene ajustar para el siguiente.</p>
-      <ul class="ib-sub"><li><b data-i18n="ibx.e.1t">Análisis y tendencia</b><span data-i18n="ibx.e.1d">Gasto por categoría, tu ritmo de gasto y, con dos meses de historial, la comparación de ingresos, gastos y ahorro.</span></li><li><b data-i18n="ibx.e.2t">Reporte diario</b><span data-i18n="ibx.e.2d">Si lo activas, cada noche ves lo que gastaste hoy, qué presupuestos están cerca del límite y cuál es tu próximo pago fijo.</span></li><li><b data-i18n="ibx.e.3t">Cierre de mes</b><span data-i18n="ibx.e.3d">Al terminar el mes, un resumen de cómo cerró y si cumpliste tu meta de ahorro.</span></li></ul>
-    </div>
-    <div class="ib-art  duo"><div class="ib-phone shot back"><img class="only-es" src="{{ site.url }}/assets/images/instantbalance/estadisticas-tendencia-es.webp" width="804" height="1748" loading="lazy" alt="Estadísticas: ingresos y gastos de seis meses y ahorro por mes" /><img class="only-en" src="{{ site.url }}/assets/images/instantbalance/estadisticas-tendencia-en.webp" width="804" height="1748" loading="lazy" alt="Stats: six months of income and expenses, and savings by month" /></div><div class="ib-phone shot front"><img class="only-es" src="{{ site.url }}/assets/images/instantbalance/reporte-diario-es.webp" width="804" height="1748" loading="lazy" alt="Reporte diario: gastado hoy, fin de mes y presupuestos cerca del límite" /><img class="only-en" src="{{ site.url }}/assets/images/instantbalance/reporte-diario-en.webp" width="804" height="1748" loading="lazy" alt="Daily report: spent today, end of month and budgets near their limit" /></div></div>
-  </section>
-  <section class="ib-row">
-    <div class="ib-copy">
-      <p class="ib-eyebrow" data-i18n="ib.c.eye">Varias monedas</p>
-      <h2 data-i18n="ib.c.title">Todas tus cuentas, en la moneda que sea</h2>
-      <p data-i18n="ib.c.p1">Efectivo, cuentas, tarjetas y ahorros en monedas distintas, sumados en tu moneda principal.</p>
-      <ul class="ib-sub"><li><b data-i18n="ibx.c.1t">La tasa del día, guardada</b><span data-i18n="ibx.c.1d">Cada movimiento conserva la tasa del día en que ocurrió. Tu historial no cambia cuando el tipo de cambio se mueve.</span></li><li><b data-i18n="ibx.c.2t">Carpetas y cuentas que eliges sumar</b><span data-i18n="ibx.c.2d">Agrupa tus cuentas en carpetas y decide cuáles entran en el total.</span></li><li><b data-i18n="ibx.c.3t">Hoy, fin de mes, tres o seis meses</b><span data-i18n="ibx.c.3d">Mira cada saldo más adelante, contando solo los pagos fijos que registraste.</span></li></ul>
-    </div>
-    <div class="ib-art  solo"><div class="ib-phone shot front"><img class="only-es" src="{{ site.url }}/assets/images/instantbalance/cuentas-es.webp" width="804" height="1748" loading="lazy" alt="Cuentas: saldo total, activos, deuda y saldo a fin de mes, tres y seis meses" /><img class="only-en" src="{{ site.url }}/assets/images/instantbalance/cuentas-en.webp" width="804" height="1748" loading="lazy" alt="Accounts: total balance, assets, debt and balance at month end, three and six months" /></div></div>
-  </section>
-
-  <section class="ib-band" id="privacidad">
-    <p class="ib-eyebrow" data-i18n="ib.v.eye">Privacidad</p>
-    <h2 data-i18n="ib.v.title">Tu dinero es asunto tuyo</h2>
-    <p class="ib-band-lede" data-i18n="ib.v.lede">InstantBalance no se conecta a tu banco ni te pide tu usuario y tu clave. No hay cuenta que crear ni servidor que guarde tus datos: todo vive en tu iPhone.</p>
-    <ul class="ib-facts">
-      <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/><path d="M4 4l16 16"/></svg><b data-i18n="ib.v.f1t">Sin registro</b><span data-i18n="ib.v.f1d">Abres la app y la usas. No pide correo ni contraseña.</span></li>
-      <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.5-3 7.8-7.5 9.5-4.5-1.7-7.5-5-7.5-9.5V6z"/><path d="M9 12l2.2 2.2L15.2 10"/></svg><b data-i18n="ib.v.f2t">Sin anuncios ni rastreo</b><span data-i18n="ib.v.f2d">No hay analítica, publicidad ni venta de datos.</span></li>
-      <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10.5h18"/></svg><b data-i18n="ibx.v.4t">Nunca ve el número de tu tarjeta</b><span data-i18n="ibx.v.4d">De cada pago recibe el monto, el comercio y el nombre de la tarjeta. No puede hacer pagos.</span></li>
-      <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></svg><b data-i18n="ibx.v.5t">Montos ocultos con un toque</b><span data-i18n="ibx.v.5d">El ojo esconde tus saldos en toda la app cuando hay alguien mirando.</span></li>
-      <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M8 8l4-4 4 4"/><path d="M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg><b data-i18n="ib.v.f3t">Tu copia, cuando quieras</b><span data-i18n="ibx.v.3d">Una copia completa que puedes volver a importar, o tus movimientos en CSV para Excel.</span></li>
-      <li><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l1 12.5h9l1-12.5"/></svg><b data-i18n="ibx.v.6t">Borrado total</b><span data-i18n="ibx.v.6d">Un botón borra todo de tu iPhone. No queda copia en otro lado porque no hay otro lado.</span></li>
-    </ul>
-    <p class="ib-band-note" data-i18n="ib.v.note">Lo único que sale de tu iPhone es la consulta diaria del tipo de cambio, y puedes apagarla. <a href="https://hansquiroz.com/apps/instantbalance/privacidad">Lee la política de privacidad</a>.</p>
-  </section>
-
-  <section class="ib-row">
-    <div class="ib-copy">
-      <p class="ib-eyebrow" data-i18n="ibx.w.eye">Widgets y accesos</p>
-      <h2 data-i18n="ibx.w.title">Tu saldo, sin abrir la app</h2>
-      <ul class="ib-sub"><li><b data-i18n="ibx.w.1t">Saldo disponible</b><span data-i18n="ibx.w.1d">Tu saldo y lo que queda en presupuestos, en la pantalla de inicio o en la de bloqueo.</span></li><li><b data-i18n="ibx.w.2t">Presupuesto restante</b><span data-i18n="ibx.w.2d">Elige qué presupuestos ver. Si no eliges, muestra los que están más cerca del límite.</span></li><li><b data-i18n="ibx.w.3t">Gasto de hoy</b><span data-i18n="ibx.w.3d">Un anillo en la pantalla de bloqueo con lo que llevas gastado en el día.</span></li><li><b data-i18n="ibx.w.4t">Agregar rápido</b><span data-i18n="ibx.w.4d">Un toque en el widget, o mantener pulsado el ícono de la app, y ya estás anotando.</span></li></ul>
-    </div>
-    <div class="ib-art  solo"><div class="ib-phone shot front"><img class="only-es" src="{{ site.url }}/assets/images/instantbalance/widgets-inicio-es.webp" width="804" height="1748" loading="lazy" alt="Widgets de InstantBalance en la pantalla de inicio del iPhone" /><img class="only-en" src="{{ site.url }}/assets/images/instantbalance/widgets-inicio-en.webp" width="804" height="1748" loading="lazy" alt="InstantBalance widgets on the iPhone home screen" /></div></div>
-  </section>
-
-  <section class="ib-block">
-    <p class="ib-eyebrow" data-i18n="ib.g.eye">Además</p>
-    <h2 data-i18n="ib.g.title">Lo que hace falta para el día a día</h2>
-    <ul class="ib-grid">
-      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8" fill="currentColor"/></svg><b data-i18n="ib.g.5t">Metas de ahorro</b><span data-i18n="ib.g.5d">Fija cuánto quieres guardar este mes y sigue el avance.</span></li>
-      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5V5A1.5 1.5 0 0 1 5 3.5h7.5l8 8-9 9z"/><circle cx="8" cy="8" r="1.3" fill="currentColor"/></svg><b data-i18n="ib.g.6t">Reglas de categoría</b><span data-i18n="ib.g.6d">Enséñale una vez a qué categoría va cada comercio.</span></li>
-      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7H8l1.5-2.5h5L16 7h2.5A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z"/><circle cx="12" cy="13" r="3.2"/></svg><b data-i18n="ib.g.7t">Foto del recibo</b><span data-i18n="ib.g.7d">Adjunta la foto a cualquier movimiento.</span></li>
-      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 2.6 14.6 0 17M12 3.5c-2.6 2.4-2.6 14.6 0 17"/></svg><b data-i18n="ib.g.8t">En tu idioma</b><span data-i18n="ib.g.8d">Español, inglés, francés, alemán y portugués.</span></li>
-      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-6 8 6v8H4z"/><path d="M10 19v-5h4v5"/></svg><b data-i18n="ibx.g.1t">Inicio a tu medida</b><span data-i18n="ibx.g.1d">Empieza con lo esencial y suma secciones a medida que usas la app, o elige tú cuáles ver.</span></li>
-      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h14M14 4l4 4-4 4"/><path d="M20 16H6M10 12l-4 4 4 4"/></svg><b data-i18n="ibx.g.2t">Transferencias</b><span data-i18n="ibx.g.2d">Mueve dinero entre tus cuentas, también entre monedas distintas.</span></li>
-      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16v11H4z"/><path d="M3 5h18v3H3zM10 12h4"/></svg><b data-i18n="ibx.g.3t">Cuentas archivadas</b><span data-i18n="ibx.g.3d">Guarda una cuenta que ya no usas sin perder su historial.</span></li>
-      <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19l4.5-12h1L14 19M5.8 15h6.4"/><path d="M16 19l2.5-7 2.5 7M16.8 17h3.4"/></svg><b data-i18n="ibx.g.4t">Letra grande</b><span data-i18n="ibx.g.4d">Respeta el tamaño de texto que elegiste en tu iPhone.</span></li>
-    </ul>
-  </section>
-
-  <section class="ib-block">
-    <p class="ib-eyebrow" data-i18n="ib.w.eye">Por qué InstantBalance</p>
-    <h2 data-i18n="ib.w.title">Automático, sin entregar las llaves de tu banco</h2>
-    <ul class="ib-compare">
-      <li><i data-i18n="ib.w.1k">Anotar a mano</i><b data-i18n="ib.w.1t">Funciona hasta el día que se te olvida</b><span data-i18n="ib.w.1d">Un gasto sin anotar y el saldo deja de cuadrar. Cuando el número ya no es confiable, dejas de mirarlo.</span></li>
-      <li><i data-i18n="ib.w.2k">Conectar tu banco</i><b data-i18n="ib.w.2t">Cómodo, a cambio de dar acceso a tus cuentas</b><span data-i18n="ib.w.2d">Un tercero ve tus movimientos, y solo sirve si tu banco está en su lista.</span></li>
-      <li class="us"><i>InstantBalance</i><b data-i18n="ib.w.3t">Usa lo que tu iPhone ya recibe</b><span data-i18n="ib.w.3d">El pago con Apple Pay y el aviso de tu banco llegan a tu teléfono de todos modos. La app los lee ahí mismo y nadie más los ve.</span></li>
-    </ul>
-  </section>
-
-  <section class="ib-block" id="como">
-    <p class="ib-eyebrow" data-i18n="ib.s.eye">Cómo se activa</p>
-    <h2 data-i18n="ib.s.title">Se configura una vez, en unos dos minutos</h2>
-    <ol class="ib-steps">
-      <li><b data-i18n="ib.s.1t">Agrega tus cuentas</b><span data-i18n="ib.s.1d">Dónde está tu dinero: banco, efectivo, tarjeta. Con su saldo de hoy.</span></li>
-      <li><b data-i18n="ib.s.2t">Crea la automatización en Atajos</b><span data-i18n="ib.s.2d">Una para Apple Pay y otra para los avisos de tu banco. La app te muestra cada paso y te deja probar antes.</span></li>
-      <li><b data-i18n="ib.s.3t">Paga como siempre</b><span data-i18n="ib.s.3d">El movimiento aparece con su monto, su comercio y su cuenta, y tu saldo se actualiza.</span></li>
-    </ol>
-    <p class="ib-fine" data-i18n="ib.s.fine">El registro automático funciona con pagos presenciales de Apple Pay y, desde iOS 27, con los avisos de las apps que tú elijas. Lo demás se anota a mano en unos segundos.</p>
-  <a class="ib-more" href="{{ site.url }}/apps/instantbalance/guias" data-i18n="ibx.s.more">Ver las guías paso a paso, con qué revisar si algo falla ›</a>
-  </section>
-
-  <section class="ib-block" id="guias">
-    <p class="ib-eyebrow" data-i18n="ibx.d.eye">Guías y artículos</p>
-    <h2 data-i18n="ibx.d.title">Aprende a dejarla lista y a sacarle provecho</h2>
-    <div class="ib-docs">
-      {% assign docs = site.pages | where_exp: "d", "d.ib_doc" | sort: "order" %}{% for d in docs %}<a href="{{ site.url }}{{ d.url }}"><i>{% if d.ib_doc == "guia" %}Guía paso a paso{% else %}Artículo{% endif %}</i><b>{{ d.card_title }}</b><span>{{ d.card_desc }}</span></a>{% endfor %}
-    </div>
-  </section>
-
-  <section class="ib-block" id="preguntas">
-    <p class="ib-eyebrow" data-i18n="ib.q.eye">Preguntas frecuentes</p>
-    <h2 data-i18n="ib.q.title">Antes de instalarla</h2>
-    <div class="ib-faqgrid">
-      <div><h3 data-i18n="ib.q.1q">¿Tengo que conectar mi banco?</h3><p data-i18n="ib.q.1a">No. La app nunca te pide las credenciales de tu banco. Los movimientos entran por Apple Pay, por los avisos que tu banco ya te manda o a mano.</p></div>
-      <div><h3 data-i18n="ib.q.2q">¿Funciona con mi banco?</h3><p data-i18n="ib.q.2a">Con Apple Pay funciona con cualquier tarjeta que tengas en Wallet. Con los avisos depende de cómo los redacte tu banco: la app trae una prueba donde pegas un aviso y ves qué leería antes de activarlo.</p></div>
-      <div><h3 data-i18n="ibx.q.1q">¿Registra también el dinero que recibo?</h3><p data-i18n="ibx.q.1a">Sí. Con la lectura de avisos, que requiere iOS 27, una transferencia recibida entra como ingreso. El sueldo y otros ingresos fijos puedes dejarlos como recurrentes.</p></div>
-      <div><h3 data-i18n="ib.q.3q">¿Registra las compras por internet?</h3><p data-i18n="ib.q.3a">Apple Pay se registra en compras presenciales. Una compra por internet entra si tu banco te manda un aviso y tienes activada la lectura de notificaciones, que requiere iOS 27.</p></div>
-      <div><h3 data-i18n="ibx.q.2q">¿Sirve si no uso Apple Pay?</h3><p data-i18n="ibx.q.2a">Sí. Anotas a mano y tienes todo lo demás: presupuestos, recurrentes, cuotas y proyección. Con iOS 27 puedes activar solo la lectura de avisos de tu banco.</p></div>
-      <div><h3 data-i18n="ibx.q.3q">¿Qué pasa si un pago se registra mal?</h3><p data-i18n="ibx.q.3a">Lo editas o lo borras como cualquier movimiento. Si un pago es rechazado o te lo devuelven, hay que ajustarlo a mano.</p></div>
-      <div><h3 data-i18n="ib.q.4q">¿Qué necesito?</h3><p data-i18n="ib.q.4a">Un iPhone con iOS 26.5 o posterior. La lectura de notificaciones requiere iOS 27.</p></div>
-      <div><h3 data-i18n="ib.q.5q">¿Qué pasa con mis datos si cambio de iPhone?</h3><p data-i18n="ib.q.5a">Van en la copia de seguridad de tu iPhone. También puedes exportar un archivo desde Ajustes e importarlo en el nuevo.</p></div>
-      <div><h3 data-i18n="ibx.q.4q">¿Puedo llevarme mis datos a Excel?</h3><p data-i18n="ibx.q.4a">Sí. Exportas tus movimientos en CSV para Excel o Sheets, o una copia completa que puedes volver a importar en la app.</p></div>
-      <div><h3 data-i18n="ib.q.6q">¿Cuánto cuesta?</h3><p data-i18n="ib.q.6a">Es gratis en su lanzamiento, y no tiene anuncios.</p></div>
-    </div>
-  </section>
-
-  <section class="ib-block" id="soporte">
-    <p class="ib-eyebrow" data-i18n="ib.support.title">Soporte</p>
-    <h2 data-i18n="ib.support.h">Escríbeme</h2>
-    <div class="ib-support">
-      <p data-i18n="ib.support.intro">¿Algo no funciona, o se te ocurre cómo mejorarlo? Escríbeme a <a href="mailto:nquiroz@gmail.com">nquiroz@gmail.com</a>. Respondo yo, no un bot; suele tomarme un par de días.</p>
-      <p data-i18n="ib.support.help">Para que pueda ayudarte más rápido, cuéntame:</p>
-      <ul>
-        <li data-i18n="ib.support.li1">Qué esperabas que pasara y qué pasó.</li>
-        <li data-i18n="ib.support.li2">Tu versión de iOS y tu modelo de iPhone.</li>
-        <li data-i18n="ib.support.li3">Una captura, si la pantalla lo explica mejor que las palabras.</li>
-      </ul>
-      <p data-i18n="ib.support.privacy">No me mandes capturas con tus saldos reales si no quieres: tapa los números, la mayoría de problemas se entienden igual. Tus datos financieros viven solo en tu iPhone y yo no tengo forma de verlos.</p>
-    </div>
-  </section>
-
-  <section class="ib-final">
-    <img src="{{ site.url }}/assets/images/instantbalance/icon.png" alt="InstantBalance" />
-    <h2 data-i18n="ib.f.title">Antes de gastar, mira en qué estás parado</h2>
-    <p data-i18n="ib.f.p">InstantBalance llega pronto al App Store, gratis en su lanzamiento.</p>
-    <div class="ib-links">
-      <span class="ib-soon" data-i18n="common.soon">Próximamente en App Store</span>
-      <a href="{{ site.url }}/apps/instantbalance/privacidad" data-i18n="ib.privacyBtn">Política de privacidad</a>
-    </div>
-  </section>
-
-  <p class="ib-legal" data-i18n="ib.legal">Pantallas de la app con datos de ejemplo; los avisos son ilustraciones. Diseñada y desarrollada por Hans Quiroz. Apple Pay, iPhone, Wallet y App Store son marcas comerciales de Apple Inc.</p>
-  <p class="ib-foot">
-    <a href="{{ site.url }}/apps/instantbalance/guias" data-i18n="ibx.f.1">Guías y artículos</a>
-    <a href="{{ site.url }}/apps/instantbalance/privacidad" data-i18n="ib.privacyBtn">Política de privacidad</a>
-    <a href="#soporte" data-i18n="ib.support.title">Soporte</a>
-  </p>
+<div class="cover">
+<header class="wrap"><a class="brand" href="#inicio"><img src="{{ img }}/icon.png" alt="" width="39" height="39">InstantBalance</a>
+<nav aria-label="Secciones"><a href="#registro">Cómo se activa</a>{% if page.ib_mcp %}<a href="#asistente">IA con MCP</a>{% endif %}<a href="#modos">Tu Inicio</a><a href="#funciones">Funciones</a><a href="#preguntas">Preguntas</a></nav>
+<button id="theme" aria-label="Cambiar color de portada" aria-pressed="true">◐</button><a class="outline" href="/apps/instantbalance/activar/">Ver guía <span>↗</span></a></header>
+<main class="wrap hero" id="contenido">
+<div class="copy">
+<p class="label kicker">App de control de gastos para iPhone</p>
+<h1>Pagas y queda<br><em>anotado.</em></h1>
+<p>InstantBalance registra tus compras desde los avisos del banco o Apple Pay y estima cuánto te quedará a fin de mes. Sin conectar tu banco.</p>
+<div class="actions"><button id="buy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l15 9-15 9Z" fill="currentColor" stroke-linejoin="round" stroke="currentColor"/></svg>Simular compra</button><a href="#registro">Cómo se activa ↓</a></div>
+<small>Próximamente en App Store · Gratis en el lanzamiento</small>
+<div class="sr" role="status" id="result"></div>
 </div>
+<div class="stage" role="img" aria-label="Ejemplo de la pantalla de inicio: al simular una compra bajan el saldo y la proyección, y el movimiento aparece en la lista">
+<div class="device" id="home" aria-hidden="true">
+<div class="status">9:41 <i></i><svg viewBox="0 0 58 14" fill="white"><path d="M0 12V9h3v3zm5 0V7h3v5zm5 0V4h3v8zm5 0V1h3v11zM21 5Q29-2 37 5L29 13Z"/><rect x="40" y="3" width="16" height="9" rx="2"/></svg></div>
+<div class="top">Inicio <span data-icon="settings"></span></div>
+<div class="summary"><div class="line">Dinero actual <span data-icon="eye"></span></div>
+<strong id="balance">S/ 7,775.60</strong>
+<svg viewBox="0 0 252 72" class="chart">
+<defs><linearGradient id="fade" x2="0" y2="1"><stop stop-color="#ffc107" stop-opacity=".3"/><stop offset="1" stop-color="#ffc107" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 46L17 37 29 40 41 33 53 38 70 35 79 43 92 41 107 13 123 16 131 11 151 20 162 18 181 26V72H0" fill="url(#fade)"/>
+<path d="M0 46L17 37 29 40 41 33 53 38 70 35 79 43 92 41 107 13 123 16 131 11 151 20 162 18 181 26" fill="none" stroke="#ffc107" stroke-width="3" stroke-linejoin="round"/>
+<path d="M181 26L194 31 207 29 219 43 231 40 251 49" stroke="#ffc107" fill="none" stroke-dasharray="4 4" stroke-width="2"/>
+<circle cx="181" cy="26" r="9" fill="#ffc10733"/><circle cx="181" cy="26" r="4" fill="#ffc107"/></svg>
+<div class="line">A fin de mes <b id="forecast">≈ S/ 6,695</b></div></div>
+<div class="recent">Últimos movimientos</div><div id="list"></div>
+<div class="bar"><span data-icon="home">Inicio</span><span data-icon="list">Movimientos</span><span data-icon="wallet">Cuentas</span><span data-icon="pie">Presupuesto</span><span data-icon="graph">Análisis</span></div>
+</div>
+<div class="ticket" aria-hidden="true"><div class="paper"><div id="symbol" data-icon="coffee"></div><b id="shop">Café Central</b><div class="dash"></div><div id="price">S/ 12.50</div><div class="barcode"></div></div></div>
+<svg class="marks" aria-hidden="true" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"><path d="M12 41Q12 23 16 7M30 49L58 17M41 65L73 54"/></svg>
+<div class="toast" aria-hidden="true"><span data-icon="check"></span><div><b id="notice">Compra registrada</b><small id="detail">Café Central · S/ 12.50</small></div></div>
+</div></main></div>
+
+<section class="wrap split" id="registro">
+<div><div class="label">REGISTRO AUTOMÁTICO</div>
+<h2>Del pago a tus<br>movimientos.</h2>
+<p>Pagas con Apple Pay o recibes un aviso de tu banco. InstantBalance toma el importe y el comercio. Si falta algún dato, te pide que lo confirmes.</p>
+<ul class="ticks">
+<li><b>Cada tarjeta, en su cuenta.</b> Eliges una vez a qué cuenta pertenece cada tarjeta y la app lo recuerda.</li>
+<li><b>Un pago, un movimiento.</b> Si la misma compra llega por Apple Pay y por el aviso de tu banco, se anota una sola vez.</li>
+<li><b>Lo dudoso pregunta antes.</b> Códigos de verificación, pagos rechazados y promociones se ignoran.</li>
+</ul>
+<a class="activate" href="/apps/instantbalance/activar/">Cómo activar el registro <span>→</span></a></div>
+<div class="payDemo">
+<div class="payNotice"><span data-icon="wallet"></span><div><small>Pago aprobado · Ahora</small><b id="payFrom"></b></div></div>
+<div class="payPath" aria-hidden="true">↓</div>
+<div class="payEntry"><div><img src="{{ img }}/icon.png" alt="" width="26" height="26">InstantBalance <small>✓ Registrado</small></div><div id="payTo" aria-live="polite"></div></div>
+<button id="another">↻ Simular otro pago</button>
+<small class="demoNote">Demostración con datos de ejemplo.</small></div></section>
+
+<section class="wrap why" id="por-que" aria-labelledby="why-t">
+<div class="label">POR QUÉ INSTANTBALANCE</div>
+<h2 id="why-t">Automático, sin entregar<br>las llaves de tu banco.</h2>
+<div class="trio">
+<div><small>Anotar a mano</small><h3>Funciona hasta el día que se te olvida</h3><p>Un gasto sin anotar y el saldo deja de cuadrar. Cuando el número ya no es confiable, dejas de mirarlo.</p></div>
+<div><small>Conectar tu banco</small><h3>Cómodo, a cambio de dar acceso a tus cuentas</h3><p>Un tercero ve tus movimientos, y solo sirve si tu banco está en su lista.</p></div>
+<div class="own"><small>InstantBalance</small><h3>Usa lo que tu iPhone ya recibe</h3><p>El pago con Apple Pay y el aviso de tu banco llegan a tu teléfono de todos modos. La app los lee ahí mismo y nadie más los ve.</p></div>
+</div></section>
+
+{% if page.ib_mcp %}<section id="asistente"><div class="wrap split"><div class="leadAI">
+<div class="label">MCP · EN EVALUACIÓN · AÚN NO DISPONIBLE</div>
+<h2>Pregúntale a<br><em>tus números.</em></h2>
+<p>¿Llegas a tu meta si compras esos audífonos? La idea es que puedas pedirle a un asistente compatible con MCP que revise tus gastos y tu proyección mensual.</p>
+<small>Prueba una pregunta con datos de ejemplo. La app que se publica todavía no incluye esta conexión con ChatGPT ni con Claude.</small></div>
+<div class="example"><div class="assistantHead"><img src="{{ img }}/icon.png" alt="" width="37" height="37"><b>InstantBalance</b><span>Demo MCP</span></div>
+<div id="ask"><button aria-pressed="true">¿En qué gasté más?</button><button aria-pressed="false">¿Llegaré a mi meta?</button><button aria-pressed="false">¿Y si gasto S/ 180?</button></div>
+<div id="demoAnswer" aria-live="polite"></div><small>Simulación local · No se envían datos a ningún asistente.</small></div></div></section>{% endif %}
+
+<section id="modos"><div class="wrap depth">
+<div><div class="label">DOS VISTAS · LOS MISMOS DATOS</div>
+<h2>Tu Inicio,<br><em>a tu manera.</em></h2>
+<div class="switch" id="levels"><button data-level="simple" aria-pressed="true">Simple</button><button data-level="complete" aria-pressed="false">Completa</button></div>
+<div aria-live="polite"><h3 id="depthTitle">Lo que tienes y lo que gastas.</h3>
+<p id="depthCopy">Empieza con tu saldo y tus últimas compras. Toca Personalizar para elegir qué mostrar y en qué orden. Las demás pestañas conservan todas sus funciones.</p></div>
+<div id="jumpApp"><button data-section="0">Inicio</button><button data-section="1">Movimientos</button><button data-section="2">Cuentas</button><button data-section="3">Presupuestos</button><button data-section="4">Estadísticas</button></div>
+</div>
+<div class="sim"><iframe id="interactive" title="Prototipo navegable con datos de ejemplo" loading="lazy" src="/apps/instantbalance/prototipo/?os=ios&amp;mode=simple&amp;preview"></iframe><small>Prototipo interactivo en el navegador · Datos de ejemplo</small></div>
+</div></section>
+
+<section id="funciones" class="wrap guide">
+<div class="intro">
+<div class="label">DENTRO DE LA APP · IPHONE</div>
+<h2 id="featTitle">¿Y si compro<br>esos audífonos?</h2>
+<div id="features" role="group" aria-label="Funciones de la app">
+<button aria-pressed="true" data-page="y-si-compro">Simular una compra</button>
+<button aria-pressed="false" data-page="inicio">Saldo y proyección</button>
+<button aria-pressed="false" data-page="presupuestos">Ver presupuestos</button>
+<button aria-pressed="false" data-page="recurrentes">Pagos fijos y cuotas</button>
+<button aria-pressed="false" data-page="estadisticas-analisis">Estadísticas e informes</button>
+<button aria-pressed="false" data-page="cuentas">Cuentas y monedas</button>
+<button aria-pressed="false" data-page="widgets-inicio">Widgets</button>
+</div>
+<div id="panels" aria-live="polite">
+<article data-page="y-si-compro" data-title="¿Y si compro esos audífonos?" data-alt="Simulación de una compra de audífonos en InstantBalance">
+<h3>¿Y si compro…? Pruébalo antes de pagar</h3>
+<p>Si gastas S/ 180, tu proyección baja de S/ 6,695 a S/ 6,515. Antes de pagar, ya sabes si superarías tu presupuesto de compras.</p>
+<ul><li><b>Una respuesta clara.</b> «Puedes permitírtelo», «Puedes permitírtelo, pero…» o «No puedes permitírtelo este mes».</li><li><b>Presupuestos impactados.</b> Ves cuál se pasaría y por cuánto, antes de que ocurra.</li><li><b>Sin romper tu meta.</b> Te avisa si con ese plan dejarías de cumplir tu meta de ahorro del mes.</li></ul>
+</article>
+<article data-page="inicio" data-title="¿Cuánto me va a quedar?" data-alt="Pantalla de inicio de InstantBalance con el dinero actual y la proyección a fin de mes">
+<h3>Cuánto tienes hoy y cuánto te va a quedar</h3>
+<p>Dos números distintos, sin mezclarlos: el dinero que tienes ahora y aquel con el que terminarías el mes.</p>
+<ul><li><b>Dinero actual, sin futuros.</b> Suma todas tus cuentas, resta lo que debes en tarjetas y no cuenta movimientos con fecha futura.</li><li><b>Proyección con la cuenta a la vista.</b> Lo que hay, menos lo programado, menos lo que sueles gastar. Tocas el número y ves de dónde sale cada parte.</li><li><b>«Si no gasto nada más».</b> Un interruptor quita el gasto estimado y te muestra el mejor escenario del mes.</li></ul>
+</article>
+<article data-page="presupuestos" data-title="¿Cuánto puedo gastar todavía?" data-alt="Presupuestos por categoría en InstantBalance">
+<h3>Presupuestos que avisan antes de que te pases</h3>
+<p>Pon un límite por categoría y mira cuánto llevas, cuánto falta y hacia dónde va el periodo antes de decidir.</p>
+<ul><li><b>El periodo que quieras.</b> Semanal, mensual, trimestral, semestral o anual, con subpresupuestos dentro de una carpeta.</li><li><b>Tu ritmo, no solo el total.</b> Una marca muestra dónde deberías ir hoy, y la app calcula en cuánto cerrarías si sigues igual.</li><li><b>Avisos al 80 % y al 100 %.</b> Te enteras cuando te acercas al límite, no cuando ya lo pasaste.</li></ul>
+</article>
+<article data-page="recurrentes" data-title="¿Qué pagos vienen?" data-alt="Pagos recurrentes programados en InstantBalance">
+<h3>Lo que viene, antes de que te sorprenda</h3>
+<p>Alquiler, suscripciones, sueldo y compras en cuotas se agregan una vez y se registran solos en su día.</p>
+<ul><li><b>Recurrentes que se anotan solos.</b> Gastos e ingresos fijos, cada uno con su fecha. Cuentan en tu proyección desde antes de ocurrir.</li><li><b>Compras en cuotas.</b> Divides una compra al guardarla y cada cuota cae en su mes.</li><li><b>Lo comprometido, a la vista.</b> Inicio muestra los próximos 7 días y, si activas los recordatorios, te avisa el día anterior a cada pago fijo.</li></ul>
+</article>
+<article data-page="estadisticas-analisis" data-title="¿A dónde se fue el mes?" data-alt="Estadísticas de gasto por categoría en InstantBalance">
+<h3>A dónde se fue el mes, sin abrir una hoja de cálculo</h3>
+<p>La app resume lo que pasó hoy, lo que va del mes y lo que conviene ajustar para el siguiente.</p>
+<ul><li><b>Análisis y tendencia.</b> Gasto por categoría, tu ritmo de gasto y, con dos meses de historial, la comparación de ingresos, gastos y ahorro.</li><li><b>Reporte diario.</b> Si lo activas, cada noche ves lo que gastaste hoy, qué presupuestos están cerca del límite y cuál es tu próximo pago fijo.</li><li><b>Cierre de mes.</b> Al terminar el mes, un resumen de cómo cerró y si cumpliste tu meta de ahorro.</li></ul>
+</article>
+<article data-page="cuentas" data-title="¿Cuánto tengo en total?" data-alt="Cuentas en varias monedas en InstantBalance">
+<h3>Todas tus cuentas, en la moneda que sea</h3>
+<p>Efectivo, cuentas, tarjetas y ahorros en monedas distintas, sumados en tu moneda principal después de restar lo que debes.</p>
+<ul><li><b>La tasa del día, guardada.</b> Cada movimiento conserva la tasa del día en que ocurrió. Tu historial no cambia cuando el tipo de cambio se mueve.</li><li><b>Carpetas y cuentas que eliges sumar.</b> Agrupa tus cuentas en carpetas y decide cuáles entran en el total.</li><li><b>Hoy, fin de mes, tres o seis meses.</b> Mira cada saldo más adelante, contando solo los pagos fijos que registraste.</li></ul>
+</article>
+<article data-page="widgets-inicio" data-title="¿Y sin abrir la app?" data-alt="Widgets de InstantBalance en la pantalla de inicio del iPhone">
+<h3>Tu saldo, sin abrir la app</h3>
+<p>Widgets para la pantalla de inicio y la de bloqueo, y accesos rápidos para anotar.</p>
+<ul><li><b>Saldo disponible y presupuesto restante.</b> Elige qué presupuestos ver. Si no eliges, muestra los que están más cerca del límite.</li><li><b>Gasto de hoy.</b> Un anillo en la pantalla de bloqueo con lo que llevas gastado en el día.</li><li><b>Agregar rápido.</b> Un toque en el widget, o mantener pulsado el ícono de la app, y ya estás anotando.</li></ul>
+</article>
+</div>
+</div>
+<img id="shot" width="804" height="1748" loading="lazy" src="{{ img }}/y-si-compro-es.webp" alt="Simulación de una compra de audífonos en InstantBalance">
+</section>
+
+<section class="wrap more" id="ademas" aria-labelledby="more-t">
+<div class="label">ADEMÁS</div>
+<h2 id="more-t">Lo que hace falta<br>para el día a día.</h2>
+<ul class="grid">
+<li><b>A mano, cuando haga falta</b>Lo que no pasa por tu teléfono se anota en segundos, con un teclado que suma y multiplica por ti.</li>
+<li><b>Metas de ahorro</b>Fija cuánto quieres guardar este mes y sigue el avance.</li>
+<li><b>Reglas de categoría</b>Enséñale una vez a qué categoría va cada comercio.</li>
+<li><b>Foto del recibo</b>Adjunta la foto a cualquier movimiento.</li>
+<li><b>En tu idioma</b>Español, inglés, francés, alemán y portugués.</li>
+<li><b>Transferencias</b>Mueve dinero entre tus cuentas, también entre monedas distintas.</li>
+<li><b>Cuentas archivadas</b>Guarda una cuenta que ya no usas sin perder su historial.</li>
+<li><b>Letra grande</b>Respeta el tamaño de texto que elegiste en tu iPhone.</li>
+</ul></section>
+
+<section class="dark" id="privacidad"><div class="wrap split"><h2>Tu dinero.<br><em>Tu teléfono.</em></h2><div><p>Tus movimientos se guardan en tu teléfono. InstantBalance no te pide claves bancarias ni que crees una cuenta.</p>
+<ul class="facts">
+<li><b>Sin registro.</b> Abres la app y la usas. No pide correo ni contraseña.</li>
+<li><b>Sin anuncios ni rastreo.</b> La app no lleva analítica, publicidad ni venta de datos.</li>
+<li><b>Nunca ve el número de tu tarjeta.</b> De cada pago recibe el monto, el comercio y el nombre de la tarjeta. No puede hacer pagos.</li>
+<li><b>Montos ocultos con un toque.</b> El ojo esconde tus saldos cuando hay alguien mirando.</li>
+<li><b>Tu copia, cuando quieras.</b> Una copia completa que puedes volver a importar, o tus movimientos en CSV.</li>
+<li><b>Borrado total.</b> Un botón borra todo de tu teléfono. No queda copia en otro lado.</li>
+</ul>
+<p>Lo único que sale de tu iPhone es la consulta diaria del tipo de cambio, y puedes apagarla. En la versión de Android, que está en pruebas, el permiso de notificaciones abarca todas las apps: InstantBalance descarta los avisos de las que no elijas antes de leer su contenido.</p><a href="/apps/instantbalance/privacidad/">Leer la política de privacidad ↗</a></div></div></section>
+
+<section class="wrap docs" id="guias" aria-labelledby="docs-t">
+<div class="label">GUÍAS Y ARTÍCULOS</div>
+<h2 id="docs-t">Déjala lista y<br>sácale provecho.</h2>
+<div class="cards">
+<a href="/apps/instantbalance/activar/"><small>Guía con capturas</small><b>Activa el registro automático paso a paso</b><span>Cada pantalla de Atajos con la marca de dónde tocar: avisos del banco y Apple Pay.</span></a>
+{% assign docs = site.pages | where_exp: "d", "d.ib_doc" | sort: "order" %}{% for d in docs %}<a href="{{ d.url }}"><small>{% if d.ib_doc == "guia" %}Guía paso a paso{% else %}Artículo{% endif %}</small><b>{{ d.card_title }}</b><span>{{ d.card_desc }}</span></a>
+{% endfor %}</div></section>
+
+<section class="wrap split" id="preguntas"><h2>Preguntas<br>frecuentes.</h2><div>
+{% for f in site.data.ib_faq %}{% if f.mcp and page.ib_mcp != true %}{% continue %}{% endif %}<details><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+{% endfor %}</div></section>
+
+<section class="dark final"><div class="wrap">
+<h2>Antes de gastar, mira<br><em>en qué estás parado.</em></h2>
+<p>InstantBalance llega pronto al App Store, gratis en su lanzamiento.</p>
+<a class="activate" href="/apps/instantbalance/activar/">Ver cómo se activa <span>→</span></a>
+</div></section>
+
+{% include ib-pie.html %}
+<script src="/assets/instantbalance/demo.js?v={{ site.time | date: '%s' }}"></script>

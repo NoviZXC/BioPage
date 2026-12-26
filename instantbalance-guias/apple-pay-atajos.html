@@ -2,31 +2,28 @@
 title: "Guía Apple Pay · InstantBalance"
 seo_title: "Cómo registrar automáticamente tus gastos de Apple Pay en iPhone | InstantBalance"
 permalink: "/apps/instantbalance/guias/apple-pay-atajos/"
-description: "Guía paso a paso para crear en Atajos la automatización de Transacción (Wallet) y que cada compra con Apple Pay quede anotada sola en InstantBalance, sin conectar tu banco."
+description: "Guía con capturas para crear en Atajos la automatización de Wallet y que cada compra con Apple Pay quede anotada sola en InstantBalance, sin conectar tu banco."
 ib_doc: "guia"
 order: 1
 card_title: "Cómo registrar automáticamente tus gastos de Apple Pay en iPhone"
-card_desc: "La automatización de Transacción en Atajos, en seis pasos. Con cómo asignar cada tarjeta a su cuenta y cómo probar sin comprar nada."
+card_desc: "La automatización de Wallet en Atajos, pantalla por pantalla. Con cómo asignar cada tarjeta a su cuenta y qué revisar si algo falla."
 locale: "es"
-layout: "page"
-wide: true
-lang_fixed: "es"
+layout: "ib-doc"
 image: "/assets/images/instantbalance/compartir.png"
 in_sitemap: true
 ---
-{% include ib-doc-style.html %}
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Cómo registrar automáticamente tus gastos de Apple Pay en iPhone", "description": "Guía paso a paso para crear en Atajos la automatización de Transacción (Wallet) y que cada compra con Apple Pay quede anotada sola en InstantBalance, sin conectar tu banco.", "inLanguage": "es", "url": "https://hansquiroz.com/apps/instantbalance/guias/apple-pay-atajos/", "tool": [{"@type": "HowToTool", "name": "iPhone"}, {"@type": "HowToTool", "name": "App Atajos"}, {"@type": "HowToTool", "name": "InstantBalance"}], "step": [{"@type": "HowToStep", "position": 1, "text": "Abre Atajos, toca Automatización y luego +."}, {"@type": "HowToStep", "position": 2, "text": "Elige Transacción (en algunas versiones de iOS se llama Wallet) y selecciona las tarjetas con las que pagas."}, {"@type": "HowToStep", "position": 3, "text": "Elige Ejecutar inmediatamente y toca Siguiente."}, {"@type": "HowToStep", "position": 4, "text": "Crea una automatización en blanco, busca InstantBalance y agrega Registrar gasto en InstantBalance."}, {"@type": "HowToStep", "position": 5, "text": "Completa la acción con la Entrada del atajo: su Importe en Monto, su Comerciante en Comercio y su Tarjeta o pase en Cuenta."}, {"@type": "HowToStep", "position": 6, "text": "Toca Listo. Tu próxima compra con esas tarjetas aparecerá en la app."}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": {{ page.card_title | jsonify }}, "description": {{ page.description | jsonify }}, "inLanguage": "es", "url": "{{ site.url }}{{ page.url }}", "tool": [{"@type": "HowToTool", "name": "iPhone"}, {"@type": "HowToTool", "name": "App Atajos"}, {"@type": "HowToTool", "name": "InstantBalance"}], "step": [{% for s in site.data.ib_guia.pay %}{"@type": "HowToStep", "position": {{ forloop.index }}, "name": {{ s.title | jsonify }}, "text": {{ s.text | jsonify }}, "image": "{{ site.url }}/assets/images/instantbalance/guia/{{ s.img }}.webp"}{% unless forloop.last %}, {% endunless %}{% endfor %}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InstantBalance", "item": "https://hansquiroz.com/apps/instantbalance/"}, {"@type": "ListItem", "position": 2, "name": "Guías", "item": "https://hansquiroz.com/apps/instantbalance/guias/"}, {"@type": "ListItem", "position": 3, "name": "Apple Pay", "item": "https://hansquiroz.com/apps/instantbalance/guias/apple-pay-atajos/"}]}</script>
 
 <div class="ig">
-  <p class="ig-crumbs"><a href="{{ site.url }}/apps/instantbalance">InstantBalance</a> › <a href="{{ site.url }}/apps/instantbalance/guias">Guías</a> › Apple Pay</p>
+  <p class="ig-crumbs"><a href="{{ site.url }}/apps/instantbalance/">InstantBalance</a> › <a href="{{ site.url }}/apps/instantbalance/guias/">Guías</a> › Apple Pay</p>
   <header class="ig-head">
-    <span class="ig-chip">Guía paso a paso · unos 2 minutos</span>
+    <span class="ig-chip">Guía paso a paso · con capturas</span>
     <h1>Cómo registrar automáticamente tus gastos de Apple Pay en iPhone</h1>
     <p>Se configura una sola vez en la app Atajos de tu iPhone. Desde entonces pagas acercando el teléfono y el gasto aparece en InstantBalance con su monto, su comercio y su cuenta. No hace falta conectar tu banco ni dar tu clave.</p>
     <div class="ig-jump">
-      <a href="#pasos"><b>Los seis pasos</b><span>Crear la automatización en Atajos.</span></a>
-      <a href="#probar"><b>Probar sin pagar</b><span>Un atajo de prueba con 9.50.</span></a>
+      <a href="#pasos"><b>Los {{ site.data.ib_guia.pay.size }} pasos</b><span>Crear la automatización en Atajos.</span></a>
+      <a href="#probar"><b>Comprueba que funciona</b><span>Qué mirar tras tu primer pago.</span></a>
       <a href="#problemas"><b>Si algo no funciona</b><span>Qué revisar, caso por caso.</span></a>
     </div>
   </header>
@@ -41,21 +38,19 @@ in_sitemap: true
     </ul>
 
     <h3>Crea la automatización</h3>
-    <ol class="ig-steps">
-      <li><span>Abre Atajos, toca <strong>Automatización</strong> y luego <strong>+</strong>.</span></li>
-      <li><span>Elige <strong>Transacción</strong> (en algunas versiones de iOS se llama <strong>Wallet</strong>) y selecciona las tarjetas con las que pagas.</span></li>
-      <li><span>Elige <strong>Ejecutar inmediatamente</strong> y toca <strong>Siguiente</strong>.</span></li>
-      <li><span>Crea una automatización en blanco, busca <strong>InstantBalance</strong> y agrega <strong>Registrar gasto en InstantBalance</strong>.</span></li>
-      <li><span>Completa la acción con la <strong>Entrada del atajo</strong>: su <strong>Importe</strong> en Monto, su <strong>Comerciante</strong> en Comercio y su <strong>Tarjeta o pase</strong> en Cuenta.</span></li>
-      <li><span>Toca <strong>Listo</strong>. Tu próxima compra con esas tarjetas aparecerá en la app.</span></li>
+    <p class="ig-p">La marca amarilla señala dónde tocar. Toca una captura para abrir ese paso en la <a href="{{ site.url }}/apps/instantbalance/activar/?os=pay">guía interactiva</a>.</p>
+    <ol class="ig-shots">
+      {% for s in site.data.ib_guia.pay %}<li><a href="{{ site.url }}/apps/instantbalance/activar/?os=pay&amp;paso={{ forloop.index }}" aria-label="Ver el paso {{ forloop.index }} en la guía interactiva"><img src="/assets/images/instantbalance/guia/{{ s.img }}.webp" width="804" height="1748" loading="lazy" alt="{{ s.title }} · Atajos en iPhone"><i style="left:{{ s.x | divided_by: 2.3 }}%;top:{{ s.y | divided_by: 5.0 }}%"></i></a><b>{{ s.title }}</b><span>{{ s.text }}</span></li>
+      {% endfor %}
     </ol>
+    <p class="ig-warn">Capturas del simulador de iPhone con iOS 27.3. En otras versiones de iOS los nombres pueden cambiar: el activador puede llamarse Transacción en lugar de Wallet.</p>
 
     <h3>Asigna cada tarjeta a su cuenta</h3>
     <p class="ig-p">Después del primer pago, entra a Ajustes › Apple Pay en InstantBalance. En <strong>Tus tarjetas</strong> eliges a qué cuenta pertenece cada una. Mientras no lo hagas, sus compras van a tu cuenta predeterminada.</p>
 
     <h3 id="probar">Comprueba que funciona</h3>
-    <p class="ig-p">Esa misma pantalla te dice el estado: <strong>Funciona</strong> cuando ya llegó un pago completo, o qué dato faltó en el último.</p>
-    <p class="ig-p">Para probar sin comprar nada, crea en Atajos un atajo normal con la acción <strong>Registrar gasto en InstantBalance</strong>, escribe 9.50 en Monto y «Café» en Comercio, y ejecútalo. El gasto debe aparecer en Inicio.</p>
+    <p class="ig-p">La comprobación que vale es tu primer pago real: paga con Apple Pay y revisa que el movimiento aparezca en InstantBalance con el mismo importe, el comercio y la cuenta correcta.</p>
+    <p class="ig-p">Ejecutar la acción a mano desde Atajos no prueba la automatización: crea un gasto de verdad que cambia tu saldo y no dice si el activador de Wallet está bien configurado. Si lo haces, borra después ese movimiento.</p>
 
     <h3>Conviene saber</h3>
     <ul class="ig-notes">
@@ -68,18 +63,18 @@ in_sitemap: true
   <section class="ig-sec" id="problemas">
     <p class="ig-eyebrow">Si algo no funciona</p>
     <h2>La automatización de Apple Pay no registra el gasto</h2>
-    <div class="ig-fix"><div><h3>No encuentro «Transacción» en Atajos</h3><p>En algunas versiones de iOS esa automatización se llama Wallet. Necesitas tener al menos una tarjeta agregada en Wallet.</p></div><div><h3>El iPhone me pide confirmar cada vez</h3><p>Edita la automatización y elige Ejecutar inmediatamente, como en el paso 3.</p></div><div><h3>El pago llegó sin monto</h3><p>Revisa el paso 5: Monto debe ser el Importe de la Entrada del atajo. La app te avisa cuando esto pasa para que agregues ese gasto a mano.</p></div><div><h3>El gasto llegó sin el nombre de la tienda</h3><p>Revisa el paso 5: Comercio debe ser el Comerciante de la Entrada del atajo.</p></div><div><h3>La compra cayó en otra cuenta</h3><p>En Ajustes › Apple Pay, en Tus tarjetas, elige la cuenta de esa tarjeta. Las siguientes compras irán ahí.</p></div><div><h3>Pagué por internet y no se registró</h3><p>Es lo esperado con Apple Pay: se registra al pagar acercando el iPhone. Para lo demás sirve la lectura de avisos del banco.</p></div><div><h3>Sigo sin resolverlo</h3><p>Escríbeme a <a href="mailto:nquiroz@gmail.com">nquiroz@gmail.com</a> con el texto del aviso, sin tus datos personales, y tu versión de iOS.</p></div></div>
+    <div class="ig-fix"><div><h3>No encuentro «Wallet» entre los activadores</h3><p>Deslízate hasta la sección Apps de la lista. En algunas versiones de iOS se llama Transacción. Necesitas tener al menos una tarjeta agregada en Wallet.</p></div><div><h3>El iPhone me pide confirmar cada vez</h3><p>Abre la automatización y revisa que Activación esté encendida, como en el paso «Busca InstantBalance».</p></div><div><h3>El pago llegó sin monto</h3><p>Monto debe llevar la variable Transacción con el dato Cantidad. La app te avisa cuando esto pasa para que agregues ese gasto a mano.</p></div><div><h3>El gasto llegó sin el nombre de la tienda</h3><p>Comercio debe llevar la variable Transacción con el dato Comercio.</p></div><div><h3>La compra cayó en otra cuenta</h3><p>En Ajustes › Apple Pay, en Tus tarjetas, elige la cuenta de esa tarjeta. Las siguientes compras irán ahí.</p></div><div><h3>Pagué por internet y no se registró</h3><p>Es lo esperado con Apple Pay: se registra al pagar acercando el iPhone. Para lo demás sirve la lectura de avisos del banco.</p></div><div><h3>Sigo sin resolverlo</h3><p>Escríbeme a <a href="mailto:nquiroz@gmail.com">nquiroz@gmail.com</a> con lo que pasó, sin tus datos personales, y tu versión de iOS.</p></div></div>
   </section>
   <section class="ig-sec">
     <p class="ig-eyebrow">Siguiente paso</p>
     <h2>¿Y las compras por internet o las transferencias?</h2>
     <p class="ig-lead">Apple Pay solo avisa cuando pagas acercando el iPhone. Para lo demás, con iOS 27 puedes hacer que InstantBalance lea los avisos de tu banco.</p>
-    <div class="ig-cards"><a href="{{ site.url }}/apps/instantbalance/guias/notificaciones-banco-ios-27/"><i>Guía</i><b>Registrar desde las notificaciones de tu banco</b><span>La automatización de Notificación de Atajos, en siete pasos.</span></a></div>
+    <div class="ig-cards"><a href="{{ site.url }}/apps/instantbalance/guias/notificaciones-banco-ios-27/"><i>Guía</i><b>Registrar desde las notificaciones de tu banco</b><span>La automatización de Notificación de Atajos, pantalla por pantalla.</span></a></div>
   </section>
   <section class="ig-end">
     <h2>Listo. Ahora paga como siempre.</h2>
     <p>El movimiento aparece en la app con su monto, su comercio y su cuenta, y tu saldo se actualiza.</p>
-    <a href="{{ site.url }}/apps/instantbalance">Conoce InstantBalance</a>
-    <a class="alt" href="{{ site.url }}/apps/instantbalance/guias">Todas las guías</a>
+    <a href="{{ site.url }}/apps/instantbalance/">Conoce InstantBalance</a>
+    <a class="alt" href="{{ site.url }}/apps/instantbalance/guias/">Todas las guías</a>
   </section>
 </div>

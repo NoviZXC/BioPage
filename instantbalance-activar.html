@@ -1,0 +1,42 @@
+---
+title: "Guía de activación · InstantBalance"
+seo_title: "Activar el registro automático de gastos en iPhone: Apple Pay y avisos del banco | InstantBalance"
+permalink: /apps/instantbalance/activar/
+description: "Guía con capturas de cada pantalla para activar el registro automático de InstantBalance en iPhone: la automatización de Atajos para Apple Pay y la de notificaciones del banco en iOS 27."
+locale: es
+layout: ib
+body_class: tutorial
+image: /assets/images/instantbalance/compartir.png
+in_sitemap: true
+---
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "InstantBalance", "item": "https://hansquiroz.com/apps/instantbalance/"}, {"@type": "ListItem", "position": 2, "name": "Guía de activación", "item": "https://hansquiroz.com/apps/instantbalance/activar/"}]}</script>
+<header class="wrap"><a class="brand" href="/apps/instantbalance/"><img src="/assets/images/instantbalance/icon.png" alt="" width="39" height="39">InstantBalance</a><a href="/apps/instantbalance/#registro">← Volver</a></header>
+<main id="contenido"><section class="wrap guide" id="activar">
+<div class="intro"><div class="label">GUÍA DE ACTIVACIÓN</div>
+<h1 class="h2">Activa el registro automático.</h1>
+<p>Sigue la marca amarilla. Toca la captura para ampliarla.</p>
+<div class="switch"><button id="ios" aria-pressed="true">iPhone</button><button id="android" aria-pressed="false">Android · En pruebas</button></div>
+<div id="routes"><button id="bank" aria-pressed="true">Avisos del banco</button><button id="pay" aria-pressed="false">Apple Pay</button></div>
+<p id="context"></p>
+</div>
+<div class="walk">
+<div class="panel"><button id="zoom" aria-label="Ampliar captura"><img id="capture" alt="" width="804" height="1748"><i id="pointer"></i></button><small id="source"></small></div>
+<div id="screen">
+<div class="line"><span id="platform"></span><span id="counter"></span></div>
+<div id="phase"></div><div id="steps" aria-hidden="true"></div><div aria-live="polite"><h2 class="h3" id="title"></h2><p id="instructions"></p></div>
+<div class="controls"><button id="prev" aria-label="Paso anterior">←</button><button id="next"></button></div>
+<select id="jump" aria-label="Ir a un paso"></select></div></div>
+<dialog id="viewer" aria-label="Captura ampliada"><button aria-label="Cerrar captura">×</button><img id="full" alt=""></dialog>
+</section>
+<section class="wrap readable" aria-labelledby="leer-t">
+<h2 class="h3" id="leer-t">¿Prefieres leer todos los pasos de corrido?</h2>
+<div class="cards">
+<a href="/apps/instantbalance/guias/notificaciones-banco-ios-27/"><small>Guía paso a paso</small><b>Avisos del banco en iPhone (iOS 27)</b><span>Los 17 pasos en una sola página, con qué revisar si algo falla.</span></a>
+<a href="/apps/instantbalance/guias/apple-pay-atajos/"><small>Guía paso a paso</small><b>Apple Pay con Atajos</b><span>Los 18 pasos en una sola página, con qué revisar si algo falla.</span></a>
+</div>
+<p class="fine">Capturas tomadas en el simulador de iPhone con iOS 27.3, con News en lugar de una app de banco. Los nombres pueden variar según tu versión de iOS.</p>
+</section>
+</main>
+{% include ib-pie.html %}
+<script type="application/json" id="pasos-datos">{{ site.data.ib_guia | jsonify }}</script>
+<script src="/assets/instantbalance/activar.js?v={{ site.time | date: '%s' }}"></script>
