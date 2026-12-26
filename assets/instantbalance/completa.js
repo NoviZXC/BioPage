@@ -55,7 +55,7 @@ function assistantPanel(choice=0){
  'Proyectas ahorrar '+money(projectedSavings())+'. '+(delta>=0?'Superarías la meta por ':'Te faltarían ')+money(Math.abs(delta))+'.',
  'Tu saldo de fin de mes bajaría a '+money(forecast()-180)+'. El ahorro estimado sería '+money(projectedSavings()-180)+'.'
  ]
- openSheet('Consulta de ejemplo',`<small>MCP · Propuesta para iOS y Android</small><p>Simulación con datos ficticios. No hay ningún asistente conectado.</p>
+ openSheet('Consulta de ejemplo',`<small>MCP · En evaluación · Aún no disponible</small><p>Simulación con datos ficticios. No hay ningún asistente conectado.</p>
  <div class="prompts">${questions.map((q,i)=>`<button data-question="${i}" aria-pressed="${i===choice}">${q}</button>`).join('')}</div>
  <p class="reply" aria-live="polite">${answers[choice]}</p>
  <small>Respuesta calculada en esta página. No se envían datos ni se modifican tus movimientos. La conexión con ChatGPT o Claude está por validar.</small>`)
