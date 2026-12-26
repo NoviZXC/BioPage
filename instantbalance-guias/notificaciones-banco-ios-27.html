@@ -23,7 +23,7 @@ in_sitemap: true
     <p>Desde iOS 27, Atajos puede ejecutar una acción cuando llega una notificación de la app que elijas. InstantBalance la usa para leer el aviso de tu banco o de tu billetera en tu iPhone y anotar el pago o el ingreso, sin conectarse a tu banco.</p>
     <div class="ig-jump">
       <a href="#pasos"><b>Los {{ site.data.ib_guia.bank.size }} pasos</b><span>Una vez por cada app.</span></a>
-      <a href="#probar"><b>Prueba un aviso</b><span>Mira qué leería la app.</span></a>
+      <a href="#probar"><b>Prueba un aviso</b><span>Mira qué leería la app de tu banco.</span></a>
       <a href="#problemas"><b>Si algo no funciona</b><span>Qué revisar, caso por caso.</span></a>
     </div>
   </header>
@@ -36,10 +36,13 @@ in_sitemap: true
     <h3>Crea la automatización</h3>
     <p class="ig-p">La marca amarilla señala dónde tocar. Toca una captura para abrir ese paso en la <a href="{{ site.url }}/apps/instantbalance/activar/">guía interactiva</a>. Repite la automatización por cada app de banco o billetera que quieras seguir.</p>
     <ol class="ig-shots">
-      {% for s in site.data.ib_guia.bank %}<li><a href="{{ site.url }}/apps/instantbalance/activar/?paso={{ forloop.index }}" aria-label="Ver el paso {{ forloop.index }} en la guía interactiva"><img src="/assets/images/instantbalance/guia/{{ s.img }}.webp" width="804" height="1748" loading="lazy" alt="{{ s.title }} · Atajos en iPhone"><i style="left:{{ s.x | divided_by: 2.3 }}%;top:{{ s.y | divided_by: 5.0 }}%"></i></a><b>{{ s.title }}</b><span>{{ s.text }}</span></li>
+      {% for s in site.data.ib_guia.bank %}<li><a href="{{ site.url }}/apps/instantbalance/activar/?paso={{ forloop.index }}" aria-label="Ver el paso {{ forloop.index }} en la guía interactiva"><img src="/assets/images/instantbalance/guia/{{ s.img }}.webp" width="804" height="1748" loading="lazy" alt="{{ s.title }} · iPhone"><i style="left:{{ s.x | divided_by: 2.3 }}%;top:{{ s.y | divided_by: 5.0 }}%"></i></a><b>{{ s.title }}</b><span>{{ s.text }}</span></li>
       {% endfor %}
     </ol>
     <p class="ig-warn">Capturas del simulador de iPhone con iOS 27.3. El simulador no tiene apps bancarias, así que en las imágenes aparece News donde tú elegirás tu banco.</p>
+
+    <h3>Comprueba la conexión</h3>
+    <p class="ig-p">Los dos últimos pasos usan la prueba de la app: InstantBalance se envía un aviso a sí misma y, si la automatización lo recibe, muestra «La conexión funciona». No registra ningún movimiento. Para que funcione, InstantBalance debe estar entre las apps de la automatización, como en el paso 6.</p>
 
     <h3 id="probar">Prueba un aviso antes de confiar</h3>
     <p class="ig-p">En Ajustes › Notificaciones del banco hay un cuadro de prueba. Pegas o escribes el texto de un aviso y la app te dice si lo registraría como gasto o como ingreso, por cuánto, o por qué lo ignoraría. Nada de lo que escribas ahí se guarda.</p>
@@ -56,7 +59,7 @@ in_sitemap: true
   <section class="ig-sec" id="problemas">
     <p class="ig-eyebrow">Si algo no funciona</p>
     <h2>La notificación del banco no se registra</h2>
-    <div class="ig-fix"><div><h3>No encuentro «Notificación» en Atajos</h3><p>Esa automatización existe desde iOS 27. Con una versión anterior solo está disponible la de Apple Pay.</p></div><div><h3>El iPhone me pide confirmar cada vez</h3><p>Abre la automatización y revisa que Activación esté encendida, como en el último paso.</p></div><div><h3>Un aviso del banco no se registró</h3><p>Ajustes › Notificaciones del banco muestra el motivo del último que se ignoró: era un código, un pago rechazado, una solicitud de pago, una promoción, un recordatorio, o no traía un monto. Si dice que llegó vacío, revisa que Título, Subtítulo y Mensaje lleven la variable Notificación.</p></div><div><h3>El aviso tenía un monto, pero no quedó anotado</h3><p>Si el texto no dice si pagaste o recibiste, la app no adivina. Pega ese aviso en el cuadro de prueba para ver qué entiende.</p></div><div><h3>Sigo sin resolverlo</h3><p>Escríbeme a <a href="mailto:nquiroz@gmail.com">nquiroz@gmail.com</a> con el texto del aviso, sin tus datos personales, y tu versión de iOS.</p></div></div>
+    <div class="ig-fix"><div><h3>No encuentro «Notificación» en Atajos</h3><p>Esa automatización existe desde iOS 27. Con una versión anterior solo está disponible la de Apple Pay.</p></div><div><h3>El iPhone me pide confirmar cada vez</h3><p>Abre la automatización y revisa que Activación esté encendida.</p></div><div><h3>Un aviso del banco no se registró</h3><p>Ajustes › Notificaciones del banco muestra el motivo del último que se ignoró: era un código, un pago rechazado, una solicitud de pago, una promoción, un recordatorio, o no traía un monto. Si dice que llegó vacío, revisa que Mensaje lleve la variable Notificación.</p></div><div><h3>El aviso tenía un monto, pero no quedó anotado</h3><p>Si el texto no dice si pagaste o recibiste, la app no adivina. Pega ese aviso en el cuadro de prueba para ver qué entiende.</p></div><div><h3>Sigo sin resolverlo</h3><p>Escríbeme a <a href="mailto:nquiroz@gmail.com">nquiroz@gmail.com</a> con el texto del aviso, sin tus datos personales, y tu versión de iOS.</p></div></div>
   </section>
   <section class="ig-sec">
     <p class="ig-eyebrow">También</p>

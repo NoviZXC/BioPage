@@ -40,7 +40,7 @@ in_sitemap: true
     <h3>Crea la automatización</h3>
     <p class="ig-p">La marca amarilla señala dónde tocar. Toca una captura para abrir ese paso en la <a href="{{ site.url }}/apps/instantbalance/activar/?os=pay">guía interactiva</a>.</p>
     <ol class="ig-shots">
-      {% for s in site.data.ib_guia.pay %}<li><a href="{{ site.url }}/apps/instantbalance/activar/?os=pay&amp;paso={{ forloop.index }}" aria-label="Ver el paso {{ forloop.index }} en la guía interactiva"><img src="/assets/images/instantbalance/guia/{{ s.img }}.webp" width="804" height="1748" loading="lazy" alt="{{ s.title }} · Atajos en iPhone"><i style="left:{{ s.x | divided_by: 2.3 }}%;top:{{ s.y | divided_by: 5.0 }}%"></i></a><b>{{ s.title }}</b><span>{{ s.text }}</span></li>
+      {% for s in site.data.ib_guia.pay %}<li><a href="{{ site.url }}/apps/instantbalance/activar/?os=pay&amp;paso={{ forloop.index }}" aria-label="Ver el paso {{ forloop.index }} en la guía interactiva"><img src="/assets/images/instantbalance/guia/{{ s.img }}.webp" width="804" height="1748" loading="lazy" alt="{{ s.title }} · iPhone"><i style="left:{{ s.x | divided_by: 2.3 }}%;top:{{ s.y | divided_by: 5.0 }}%"></i></a><b>{{ s.title }}</b><span>{{ s.text }}</span></li>
       {% endfor %}
     </ol>
     <p class="ig-warn">Capturas del simulador de iPhone con iOS 27.3. En otras versiones de iOS los nombres pueden cambiar: el activador puede llamarse Transacción en lugar de Wallet.</p>

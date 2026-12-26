@@ -1,53 +1,32 @@
 {
  "bank": [
   {
-   "img": "home",
-   "x": 89,
-   "y": 70,
-   "title": "Encuentra Atajos",
-   "text": "Abre la app Atajos de Apple. Si no ves el icono, desliza hacia abajo en la pantalla de inicio y busca Atajos."
-  },
-  {
    "img": "todos",
-   "x": 22,
-   "y": 51,
-   "title": "Vuelve a Biblioteca",
-   "text": "Si estás en Todos los atajos, toca la flecha de arriba a la izquierda. Si ya estás en Biblioteca, continúa."
-  },
-  {
-   "img": "atajos",
-   "x": 75,
-   "y": 231,
-   "title": "Abre Atajos",
-   "text": "Busca Atajos en el iPhone. Si ves Todos los atajos, vuelve con la flecha superior izquierda. En Biblioteca, toca Automatización."
-  },
-  {
-   "img": "automatizacion",
-   "x": 115,
-   "y": 462,
-   "title": "Crea una automatización",
-   "text": "Toca el botón + de abajo. Si ya ves una automatización, déjala como está."
+   "x": 114,
+   "y": 456,
+   "title": "Abre Atajos y toca +",
+   "text": "Abre la app Atajos de Apple y toca el botón + de abajo. Si no ves el icono de Atajos, desliza hacia abajo en la pantalla de inicio y búscalo."
   },
   {
    "img": "nueva",
    "x": 194,
    "y": 47,
-   "title": "Abre el editor",
+   "title": "Toca Editar",
    "text": "Si aparece Nuevo atajo con una vista para describirlo, toca Editar arriba a la derecha. Si ya ves el buscador de acciones, continúa."
   },
   {
    "img": "editar",
    "x": 57,
    "y": 301,
-   "title": "Busca el activador",
-   "text": "Toca Automatización, justo debajo del campo Buscar. Si el panel está plegado, deslízalo hacia arriba."
+   "title": "Toca Automatización",
+   "text": "Está justo debajo del campo Buscar. Si el panel está plegado, deslízalo hacia arriba."
   },
   {
    "img": "notificaciones",
    "x": 68,
    "y": 106,
    "title": "Elige Notificación",
-   "text": "Desliza hacia arriba hasta encontrar Notificación, antes de Energía. Tócala para iniciar el atajo al recibir un aviso."
+   "text": "Desliza hasta encontrar Notificación y tócala para iniciar el atajo al recibir un aviso."
   },
   {
    "img": "notificacion",
@@ -60,64 +39,57 @@
    "img": "elegirapp",
    "x": 72,
    "y": 471,
-   "title": "Busca tu banco",
-   "text": "Escribe el nombre de tu banco o billetera y selecciónalo. En las siguientes imágenes usamos News como ejemplo porque el simulador no tiene apps bancarias."
+   "title": "Elige tu banco y agrega InstantBalance",
+   "text": "Escribe el nombre de tu banco o billetera y selecciónalo. Después toca el + que aparece al lado y agrega también InstantBalance: la prueba del final lo necesita. En las imágenes aparece News porque el simulador no tiene apps bancarias."
   },
   {
    "img": "buscarb",
    "x": 96,
    "y": 220,
-   "title": "Añade InstantBalance",
-   "text": "En Buscar, abajo, escribe InstantBalance. Toca Registrar desde una notificación."
+   "title": "Añade la acción de InstantBalance",
+   "text": "En Buscar, abajo, escribe InstantBalance y elige Registrar desde una notificación."
   },
   {
    "img": "accionb",
-   "x": 35,
+   "x": 145,
    "y": 199,
-   "title": "Prepara el título",
-   "text": "Toca Título en la acción Registrar notificación. La flecha azul de la derecha permite ver Cuenta y otras opciones."
+   "title": "Toca Mensaje",
+   "text": "En la acción Registrar notificación, toca el campo Mensaje. Título y Subtítulo se quedan vacíos."
   },
   {
    "img": "titulob",
    "x": 65,
    "y": 290,
-   "title": "Usa una variable",
-   "text": "Toca Seleccionar variable encima del teclado. Deja el campo sin texto escrito a mano."
+   "title": "Toca Seleccionar variable",
+   "text": "Aparece encima del teclado. No escribas texto a mano en el campo."
   },
   {
    "img": "variableb",
    "x": 111,
    "y": 190,
    "title": "Elige Notificación",
-   "text": "Selecciona la etiqueta azul Notificación entre los dos bloques. Es el aviso que activó el atajo."
+   "text": "Selecciona la etiqueta azul Notificación: es el aviso completo que activó el atajo. Si quieres que vaya a una cuenta específica, abre la flecha de la acción y escribe su nombre en Cuenta. Vacía usa tu cuenta predeterminada."
   },
   {
-   "img": "camposb",
-   "x": 43,
-   "y": 398,
-   "title": "Vincula el título",
-   "text": "Toca la etiqueta Notificación que acabas de insertar en Título. En Obtener, selecciona Título y pulsa Regresar."
-  },
-  {
-   "img": "subtitulo",
-   "x": 48,
-   "y": 427,
-   "title": "Vincula el subtítulo",
-   "text": "Repite en Subtítulo. Elige Seleccionar variable → Notificación, toca la variable insertada y selecciona Subtítulo."
-  },
-  {
-   "img": "cuerpo",
-   "x": 46,
-   "y": 456,
-   "title": "Vincula el mensaje",
-   "text": "Repite en Mensaje y elige Cuerpo. Si quieres indicar una cuenta, despliega la flecha de la acción y escribe el nombre. Si la dejas vacía se usará la predeterminada."
-  },
-  {
-   "img": "listob",
+   "img": "accionb",
    "x": 23,
    "y": 48,
-   "title": "Comprueba y vuelve",
-   "text": "Revisa que aparezcan Título, Subtítulo y Cuerpo, con Activación encendida y tu banco en lugar de News. Vuelve con la flecha. Verifica el primer aviso real en InstantBalance."
+   "title": "Vuelve con la flecha",
+   "text": "Toca la flecha de arriba a la izquierda. La automatización se guarda sola."
+  },
+  {
+   "img": "app-prueba",
+   "x": 119,
+   "y": 344,
+   "title": "Envía una notificación de prueba",
+   "text": "En InstantBalance, abre Ajustes › Notificaciones del banco y toca Enviar notificación de prueba. La app se envía un aviso a sí misma. No se registra ningún movimiento."
+  },
+  {
+   "img": "app-funciona",
+   "x": 78,
+   "y": 283,
+   "title": "Comprueba «La conexión funciona»",
+   "text": "Si aparece ese mensaje, la automatización recibió el aviso. La prueba no confirma cómo redacta los avisos tu banco: revisa tu primer aviso real. Repite los pasos por cada app de banco que quieras seguir."
   }
  ],
  "pay": [

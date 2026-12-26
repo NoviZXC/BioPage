@@ -7,7 +7,7 @@
 - q: "¿Funciona con mi banco?"
   a: "Con Apple Pay funciona con cualquier tarjeta que tengas en Wallet. Con los avisos depende de cómo los redacte tu banco: la app trae una prueba donde pegas un aviso y ves qué leería antes de activarlo."
 - q: "¿Cómo sé si funciona?"
-  a: "Después de tu primer pago, compara el movimiento que aparece en InstantBalance con tu compra: importe, comercio y cuenta. El formato de los avisos varía según el banco, así que conviene revisar los primeros."
+  a: "Para los avisos del banco, la app tiene una prueba: Enviar notificación de prueba confirma «La conexión funciona» sin registrar nada. Después de tu primer pago, compara el movimiento que aparece en InstantBalance con tu compra: importe, comercio y cuenta. El formato de los avisos varía según el banco, así que conviene revisar los primeros."
 - q: "¿Registra también el dinero que recibo?"
   a: "Sí. Con la lectura de avisos, que requiere iOS 27, una transferencia recibida entra como ingreso. El sueldo y otros ingresos fijos puedes dejarlos como recurrentes."
 - q: "¿Registra las compras por internet?"

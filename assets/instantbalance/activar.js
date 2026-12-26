@@ -16,7 +16,7 @@ function show(){
  for(const key of ['ios','android','pay','bank'])$(key).setAttribute('aria-pressed',String(key==='ios'?!android:key===route))
  $('context').textContent=context[route]
  $('platform').textContent=android?'Captura automática':route==='pay'?'Apple Pay':'Notificaciones del banco'
- const phases=android?[[0,'Abrir la configuración'],[3,'Dar acceso'],[7,'Elegir bancos'],[9,'Comprobar la captura']]:[[0,'Entrar en Atajos'],[6,'Elegir el activador'],[9,'Conectar los campos'],[steps.length-1,'Verificar la configuración']]
+ const phases=android?[[0,'Abrir la configuración'],[3,'Dar acceso'],[7,'Elegir bancos'],[9,'Comprobar la captura']]:route==='bank'?[[0,'Entrar en Atajos'],[2,'Elegir el activador'],[6,'Conectar la acción'],[11,'Probar la conexión']]:[[0,'Entrar en Atajos'],[6,'Elegir el activador'],[9,'Conectar los campos'],[steps.length-1,'Verificar la configuración']]
  const phase=phases.filter(([start])=>start<=index).length-1
  $('phase').textContent='Parte '+(phase+1)+' de 4 · '+phases[phase][1]
  $('counter').textContent=(index+1)+' de '+steps.length
@@ -25,12 +25,12 @@ function show(){
  $('instructions').textContent=copy
  const img=$('capture')
  img.src='/assets/images/instantbalance/guia/'+file+'.webp'
- img.alt=title+' · '+(android?'Android':'Atajos en iPhone')
+ img.alt=title+' · '+(android?'Android':file.startsWith('app-')?'InstantBalance en iPhone':'Atajos en iPhone')
  $('pointer').style.left=x/2.3+'%'
  $('pointer').style.top=y/(android?5.11:5)+'%'
  $('jump').innerHTML=steps.map((s,i)=>'<option value="'+i+'">'+(i+1)+'. '+s.title+'</option>').join('')
  $('jump').value=index
- $('source').textContent=android?'Emulador Android · Datos de prueba':'Simulador de iPhone · iOS 27.3'
+ $('source').textContent=android?'Emulador Android · Datos de prueba':file.startsWith('app-')?'InstantBalance en el simulador de iPhone':'Simulador de iPhone · iOS 27.3'
  $('prev').disabled=index===0
  $('next').textContent=index===steps.length-1?'Volver al inicio de la guía':'Siguiente →'
 }
