@@ -11,13 +11,13 @@
    "img": "nueva",
    "x": 194,
    "y": 47,
-   "title": "Toca Editar",
-   "text": "Si aparece Nuevo atajo con una vista para describirlo, toca Editar arriba a la derecha. Si ya ves el buscador de acciones, continúa."
+   "title": "Toca Editor",
+   "text": "Si te pide describir un atajo, toca Editor, arriba a la derecha. En algunas versiones el botón dice Editar. Si ya ves el buscador de acciones, continúa."
   },
   {
-   "img": "editar",
-   "x": 57,
-   "y": 301,
+   "img": "a01",
+   "x": 69,
+   "y": 302,
    "title": "Toca Automatización",
    "text": "Está justo debajo del campo Buscar. Si el panel está plegado, deslízalo hacia arriba."
   },
@@ -29,7 +29,7 @@
    "text": "Desliza hasta encontrar Notificación y tócala para iniciar el atajo al recibir un aviso."
   },
   {
-   "img": "notificacion",
+   "img": "a02",
    "x": 33,
    "y": 134,
    "title": "Toca App",
@@ -39,43 +39,57 @@
    "img": "elegirapp",
    "x": 72,
    "y": 471,
-   "title": "Elige tu banco y agrega InstantBalance",
-   "text": "Escribe el nombre de tu banco o billetera y selecciónalo. Después toca el + que aparece al lado y agrega también InstantBalance: la prueba del final lo necesita. En las imágenes aparece News porque el simulador no tiene apps bancarias."
+   "title": "Elige tu banco",
+   "text": "Escribe el nombre de tu banco o billetera y selecciónalo. El simulador no tiene apps bancarias: en las imágenes que siguen aparece Mensajes donde tú verás tu banco."
+  },
+  {
+   "img": "a03",
+   "x": 100,
+   "y": 109,
+   "title": "Agrega también InstantBalance",
+   "text": "Toca el + que aparece junto a la app elegida y agrega InstantBalance. La prueba del final lo necesita."
+  },
+  {
+   "img": "a04",
+   "x": 62,
+   "y": 440,
+   "title": "Busca InstantBalance",
+   "text": "Con las dos apps en el bloque, toca Buscar, abajo, y escribe InstantBalance. Al escribir, el campo sube a la parte superior."
   },
   {
    "img": "buscarb",
    "x": 96,
    "y": 220,
-   "title": "Añade la acción de InstantBalance",
-   "text": "En Buscar, abajo, escribe InstantBalance y elige Registrar desde una notificación."
+   "title": "Añade la acción",
+   "text": "Elige Registrar desde una notificación. Dentro del atajo, la tarjeta se titula Registrar notificación."
   },
   {
-   "img": "accionb",
-   "x": 145,
-   "y": 199,
+   "img": "a05",
+   "x": 144,
+   "y": 218,
    "title": "Toca Mensaje",
-   "text": "En la acción Registrar notificación, toca el campo Mensaje. Título y Subtítulo se quedan vacíos."
+   "text": "En la tarjeta Registrar notificación, toca el campo Mensaje. Título y Subtítulo se quedan vacíos."
   },
   {
-   "img": "titulob",
-   "x": 65,
+   "img": "a06",
+   "x": 62,
    "y": 290,
    "title": "Toca Seleccionar variable",
    "text": "Aparece encima del teclado. No escribas texto a mano en el campo."
   },
   {
-   "img": "variableb",
-   "x": 111,
-   "y": 190,
+   "img": "a07",
+   "x": 121,
+   "y": 209,
    "title": "Elige Notificación",
-   "text": "Selecciona la etiqueta azul Notificación: es el aviso completo que activó el atajo. Si quieres que vaya a una cuenta específica, abre la flecha de la acción y escribe su nombre en Cuenta. Vacía usa tu cuenta predeterminada."
+   "text": "Selecciona la etiqueta azul Notificación: es el aviso completo que activó el atajo."
   },
   {
-   "img": "accionb",
-   "x": 23,
+   "img": "a08",
+   "x": 22,
    "y": 48,
-   "title": "Vuelve con la flecha",
-   "text": "Toca la flecha de arriba a la izquierda. La automatización se guarda sola."
+   "title": "Revisa y vuelve",
+   "text": "Mensaje debe mostrar la variable Notificación. Si quieres que vaya a una cuenta específica, abre la flecha de la acción y escribe su nombre en Cuenta; vacía usa tu cuenta predeterminada. Vuelve con la flecha de arriba: se guarda sola."
   },
   {
    "img": "app-prueba",

@@ -39,10 +39,10 @@ in_sitemap: true
       {% for s in site.data.ib_guia.bank %}<li><a href="{{ site.url }}/apps/instantbalance/activar/?paso={{ forloop.index }}" aria-label="Ver el paso {{ forloop.index }} en la guía interactiva"><img src="/assets/images/instantbalance/guia/{{ s.img }}.webp" width="804" height="1748" loading="lazy" alt="{{ s.title }} · iPhone"><i style="left:{{ s.x | divided_by: 2.3 }}%;top:{{ s.y | divided_by: 5.0 }}%"></i></a><b>{{ s.title }}</b><span>{{ s.text }}</span></li>
       {% endfor %}
     </ol>
-    <p class="ig-warn">Capturas del simulador de iPhone con iOS 27.3. El simulador no tiene apps bancarias, así que en las imágenes aparece News donde tú elegirás tu banco.</p>
+    <p class="ig-warn">Capturas del simulador de iPhone con iOS 27.3. El simulador no tiene apps bancarias, así que en las imágenes aparece Mensajes (o News) donde tú elegirás tu banco. Los nombres corresponden al español de Latinoamérica y pueden variar en otras regiones.</p>
 
     <h3>Comprueba la conexión</h3>
-    <p class="ig-p">Los dos últimos pasos usan la prueba de la app: InstantBalance se envía un aviso a sí misma y, si la automatización lo recibe, muestra «La conexión funciona». No registra ningún movimiento. Para que funcione, InstantBalance debe estar entre las apps de la automatización, como en el paso 6.</p>
+    <p class="ig-p">Los dos últimos pasos usan la prueba de la app: InstantBalance se envía un aviso a sí misma y, si la automatización lo recibe, muestra «La conexión funciona». No registra ningún movimiento. Para que funcione, InstantBalance debe estar entre las apps de la automatización, como en el paso 7.</p>
 
     <h3 id="probar">Prueba un aviso antes de confiar</h3>
     <p class="ig-p">En Ajustes › Notificaciones del banco hay un cuadro de prueba. Pegas o escribes el texto de un aviso y la app te dice si lo registraría como gasto o como ingreso, por cuánto, o por qué lo ignoraría. Nada de lo que escribas ahí se guarda.</p>

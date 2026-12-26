@@ -16,7 +16,7 @@ function show(){
  for(const key of ['ios','android','pay','bank'])$(key).setAttribute('aria-pressed',String(key==='ios'?!android:key===route))
  $('context').textContent=context[route]
  $('platform').textContent=android?'Captura automática':route==='pay'?'Apple Pay':'Notificaciones del banco'
- const phases=android?[[0,'Abrir la configuración'],[3,'Dar acceso'],[7,'Elegir bancos'],[9,'Comprobar la captura']]:route==='bank'?[[0,'Entrar en Atajos'],[2,'Elegir el activador'],[6,'Conectar la acción'],[11,'Probar la conexión']]:[[0,'Entrar en Atajos'],[6,'Elegir el activador'],[9,'Conectar los campos'],[steps.length-1,'Verificar la configuración']]
+ const phases=android?[[0,'Abrir la configuración'],[3,'Dar acceso'],[7,'Elegir bancos'],[9,'Comprobar la captura']]:route==='bank'?[[0,'Entrar en Atajos'],[2,'Elegir el activador'],[7,'Conectar la acción'],[13,'Probar la conexión']]:[[0,'Entrar en Atajos'],[6,'Elegir el activador'],[9,'Conectar los campos'],[steps.length-1,'Verificar la configuración']]
  const phase=phases.filter(([start])=>start<=index).length-1
  $('phase').textContent='Parte '+(phase+1)+' de 4 · '+phases[phase][1]
  $('counter').textContent=(index+1)+' de '+steps.length
