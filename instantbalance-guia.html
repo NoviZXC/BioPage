@@ -1,0 +1,165 @@
+---
+title: Guía · InstantBalance
+layout: page
+wide: true
+permalink: /apps/instantbalance/guia/
+description: "Cómo activar el registro automático de InstantBalance en iPhone: la automatización de Apple Pay en Atajos, la lectura de avisos del banco con iOS 27 y qué revisar si algo no funciona."
+image: /assets/images/instantbalance/compartir.png
+---
+<style>
+  .wrapper-wide { width: 92%; max-width: 860px; margin: 0 auto; }
+  .ig { color: #1d1d1f; --gold: #FFC107; --gold-ink: #7a5800; }
+  .ig *, .ig *::before, .ig *::after { box-sizing: border-box; }
+  .ig p { margin: 0; letter-spacing: 0; }
+  .ig ul, .ig ol { margin: 0; padding: 0; list-style: none; }
+  .ig li { line-height: inherit; color: inherit; }
+  .ig h1, .ig h2, .ig h3 { margin: 0; }
+  .ig-back { display: inline-block; color: #6b6b70; font-size: 1.3rem; text-decoration: none; margin-bottom: 1.6rem; }
+  .ig-back:hover { color: var(--gold-ink); }
+  .ig-head { background: radial-gradient(90% 80% at 85% 0%, #2a2208 0%, #0c0c0d 52%, #000 100%); color: #fff; border-radius: 32px; padding: 48px 44px; }
+  .ig-chip { display: inline-block; font-size: 1.2rem; font-weight: 600; color: var(--gold); background: rgba(255,193,7,.12); border: 1px solid rgba(255,193,7,.3); border-radius: 999px; padding: 5px 12px; }
+  .ig-head h1 { font-size: clamp(3rem, 4.4vw, 4.6rem); line-height: 1.06; letter-spacing: -.03em; font-weight: 600; color: #fff; margin: 16px 0 14px; text-wrap: balance; }
+  .ig-head p { font-size: 1.7rem; line-height: 1.6; color: #b9b9bf; max-width: 34em; }
+  .ig-jump { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-top: 28px !important; }
+  .ig-jump a { display: block; text-decoration: none; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); border-radius: 16px; padding: 14px 16px; }
+  .ig-jump a:hover { border-color: var(--gold); }
+  .ig-jump b { display: block; font-size: 1.45rem; font-weight: 600; color: #fff; margin-bottom: 3px; }
+  .ig-jump span { display: block; font-size: 1.25rem; line-height: 1.45; color: #b9b9bf; }
+  .ig-sec { padding: 72px 4px 0; scroll-margin-top: 20px; }
+  .ig-eyebrow { font-size: 1.3rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--gold-ink); }
+  .ig h2 { font-size: clamp(2.6rem, 3.2vw, 3.4rem); line-height: 1.12; letter-spacing: -.03em; font-weight: 600; margin: 10px 0 14px; text-wrap: balance; }
+  .ig-lead { font-size: 1.65rem; line-height: 1.6; color: #4b4b50; max-width: 38em; }
+  .ig h3 { font-size: 1.9rem; font-weight: 600; letter-spacing: -.01em; margin: 40px 0 14px; }
+  .ig-need { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px !important; }
+  .ig-need li { background: #f0eee8; border-radius: 18px; padding: 16px 18px; font-size: 1.4rem; line-height: 1.5; color: #4b4b50; }
+  .ig-need b { display: block; font-size: 1.45rem; color: #1d1d1f; margin-bottom: 3px; }
+  .ig-steps { counter-reset: paso; display: grid; gap: 10px; }
+  .ig-steps li { counter-increment: paso; display: flex; gap: 16px; align-items: flex-start; background: #fff; border: 1px solid #e8e6e0; border-radius: 18px; padding: 16px 18px; font-size: 1.55rem; line-height: 1.55; color: #33333a; }
+  .ig-steps li::before { content: counter(paso); flex: none; display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 50%; background: #1d1d1f; color: var(--gold); font-size: 1.35rem; font-weight: 600; }
+  .ig-steps strong { color: #1d1d1f; }
+  .ig-notes { display: grid; gap: 8px; }
+  .ig-notes li { position: relative; padding-inline-start: 20px; font-size: 1.5rem; line-height: 1.6; color: #4b4b50; }
+  .ig-notes li::before { content: ""; position: absolute; inset-inline-start: 2px; top: .7em; width: 7px; height: 7px; border-radius: 50%; background: var(--gold); }
+  .ig-p { font-size: 1.5rem; line-height: 1.65; color: #4b4b50; max-width: 40em; }
+  .ig-p + .ig-p { margin-top: 10px; }
+  .ig-warn { margin-top: 20px; background: #fff7df; border: 1px solid #f0dc9c; border-radius: 16px; padding: 14px 18px; font-size: 1.45rem; line-height: 1.55; color: #5a4300; }
+  .ig-fix { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 24px; }
+  .ig-fix div { background: #fff; border: 1px solid #e8e6e0; border-radius: 20px; padding: 20px 22px; }
+  .ig-fix h3 { font-size: 1.55rem; line-height: 1.3; margin: 0 0 6px; }
+  .ig-fix p { font-size: 1.4rem; line-height: 1.6; color: #4b4b50; }
+  .ig-end { margin-top: 72px; text-align: center; background: linear-gradient(160deg, #fff1c4 0%, #f3ecd9 100%); border-radius: 32px; padding: 48px 24px; }
+  .ig-end h2 { margin: 0 auto 10px; max-width: 16em; }
+  .ig-end p { font-size: 1.55rem; line-height: 1.6; color: #4b4b50; max-width: 32em; margin: 0 auto 22px; }
+  .ig-end a { display: inline-block; text-decoration: none; font-size: 1.4rem; font-weight: 600; border-radius: 999px; padding: 12px 22px; background: #1d1d1f; color: var(--gold); margin: 4px; }
+  .ig-end a.alt { background: rgba(255,255,255,.75); color: #1d1d1f; }
+  @media (max-width: 720px) {
+    .ig-head { padding: 34px 24px; border-radius: 26px; }
+    .ig-jump, .ig-need, .ig-fix { grid-template-columns: 1fr; }
+    .ig-sec { padding-top: 56px; }
+  }
+</style>
+
+<div class="ig">
+  <a class="ig-back" href="{{ site.url }}/apps/instantbalance" data-i18n="back.ib">‹ InstantBalance</a>
+
+  <header class="ig-head">
+    <span class="ig-chip" data-i18n="ibg.chip">Guía paso a paso</span>
+    <h1 data-i18n="ibg.title">Cómo activar el registro automático</h1>
+    <p data-i18n="ibg.lede">Se configura una vez, en la app Atajos de tu iPhone. Desde entonces tus pagos con Apple Pay, y con iOS 27 también los avisos de tu banco, se anotan solos en InstantBalance.</p>
+    <div class="ig-jump">
+      <a href="#apple-pay"><b data-i18n="ibg.j1t">Apple Pay</b><span data-i18n="ibg.j1d">Seis pasos, unos dos minutos.</span></a>
+      <a href="#avisos"><b data-i18n="ibg.j2t">Avisos del banco</b><span data-i18n="ibg.j2d">Con iOS 27. Una vez por cada app.</span></a>
+      <a href="#problemas"><b data-i18n="ibg.j3t">Si algo no funciona</b><span data-i18n="ibg.j3d">Qué revisar, caso por caso.</span></a>
+    </div>
+  </header>
+
+  <section class="ig-sec" id="apple-pay">
+    <p class="ig-eyebrow" data-i18n="ibg.a.eye">Parte 1 · Apple Pay</p>
+    <h2 data-i18n="ibg.a.title">Registra tus compras con Apple Pay</h2>
+    <p class="ig-lead" data-i18n="ibg.a.lead">Pagas en una tienda acercando el iPhone y el gasto aparece en la app con su monto, su comercio y su cuenta.</p>
+    <ul class="ig-need">
+      <li><b data-i18n="ibg.a.n1t">Una tarjeta en Wallet</b><span data-i18n="ibg.a.n1d">La que usas para pagar con Apple Pay.</span></li>
+      <li><b data-i18n="ibg.a.n2t">Una cuenta en la app</b><span data-i18n="ibg.a.n2d">Crea al menos una en InstantBalance antes de empezar.</span></li>
+      <li><b data-i18n="ibg.a.n3t">La app Atajos</b><span data-i18n="ibg.a.n3d">Viene instalada en tu iPhone.</span></li>
+    </ul>
+
+    <h3 data-i18n="ibg.a.h1">Crea la automatización</h3>
+    <ol class="ig-steps">
+      <li><span data-i18n="ibg.a.s1">Abre Atajos, toca <strong>Automatización</strong> y luego <strong>+</strong>.</span></li>
+      <li><span data-i18n="ibg.a.s2">Elige <strong>Transacción</strong> (en algunas versiones de iOS se llama <strong>Wallet</strong>) y selecciona las tarjetas con las que pagas.</span></li>
+      <li><span data-i18n="ibg.a.s3">Elige <strong>Ejecutar inmediatamente</strong> y toca <strong>Siguiente</strong>.</span></li>
+      <li><span data-i18n="ibg.a.s4">Crea una automatización en blanco, busca <strong>InstantBalance</strong> y agrega <strong>Registrar gasto en InstantBalance</strong>.</span></li>
+      <li><span data-i18n="ibg.a.s5">Completa la acción con la <strong>Entrada del atajo</strong>: su <strong>Importe</strong> en Monto, su <strong>Comerciante</strong> en Comercio y su <strong>Tarjeta o pase</strong> en Cuenta.</span></li>
+      <li><span data-i18n="ibg.a.s6">Toca <strong>Listo</strong>. Tu próxima compra con esas tarjetas aparecerá en la app.</span></li>
+    </ol>
+
+    <h3 data-i18n="ibg.a.h2">Asigna cada tarjeta a su cuenta</h3>
+    <p class="ig-p" data-i18n="ibg.a.p2">Después del primer pago, entra a Ajustes › Apple Pay en InstantBalance. En <strong>Tus tarjetas</strong> eliges a qué cuenta pertenece cada una. Mientras no lo hagas, sus compras van a tu cuenta predeterminada.</p>
+
+    <h3 data-i18n="ibg.a.h3">Comprueba que funciona</h3>
+    <p class="ig-p" data-i18n="ibg.a.p3">Esa misma pantalla te dice el estado: <strong>Funciona</strong> cuando ya llegó un pago completo, o qué dato faltó en el último.</p>
+    <p class="ig-p" data-i18n="ibg.a.p4">Para probar sin comprar nada, crea en Atajos un atajo normal con la acción <strong>Registrar gasto en InstantBalance</strong>, escribe 9.50 en Monto y «Café» en Comercio, y ejecútalo. El gasto debe aparecer en Inicio.</p>
+
+    <h3 data-i18n="ibg.a.h4">Conviene saber</h3>
+    <ul class="ig-notes">
+      <li data-i18n="ibg.a.k1">Funciona cuando pagas acercando el iPhone. Las compras en línea y dentro de apps normalmente no la activan.</li>
+      <li data-i18n="ibg.a.k2">Empieza desde que la configuras; las compras anteriores no se importan.</li>
+      <li data-i18n="ibg.a.k3">Si un pago es rechazado o te lo devuelven, borra o ajusta el gasto a mano.</li>
+      <li data-i18n="ibg.a.k4">Todo ocurre en tu iPhone. InstantBalance nunca ve el número de tu tarjeta.</li>
+    </ul>
+  </section>
+
+  <section class="ig-sec" id="avisos">
+    <p class="ig-eyebrow" data-i18n="ibg.n.eye">Parte 2 · Avisos del banco</p>
+    <h2 data-i18n="ibg.n.title">Registra desde las notificaciones de tu banco</h2>
+    <p class="ig-lead" data-i18n="ibg.n.lead">Cuando la app de tu banco o de tu billetera te avisa de un pago o de dinero recibido, el movimiento se anota solo. Se configura una vez por cada app.</p>
+    <p class="ig-warn" data-i18n="ibg.n.warn">Necesita iOS 27 o posterior. En versiones anteriores, Atajos no ofrece la automatización de Notificación.</p>
+
+    <h3 data-i18n="ibg.n.h1">Crea la automatización</h3>
+    <ol class="ig-steps">
+      <li><span data-i18n="ibg.a.s1">Abre Atajos, toca <strong>Automatización</strong> y luego <strong>+</strong>.</span></li>
+      <li><span data-i18n="ibg.n.s2">Elige <strong>Notificación</strong> y selecciona la app de tu banco o billetera.</span></li>
+      <li><span data-i18n="ibg.a.s3">Elige <strong>Ejecutar inmediatamente</strong> y toca <strong>Siguiente</strong>.</span></li>
+      <li><span data-i18n="ibg.n.s4">Crea una automatización en blanco, busca <strong>InstantBalance</strong> y agrega <strong>Registrar desde una notificación</strong>.</span></li>
+      <li><span data-i18n="ibg.n.s5">Completa la acción con la <strong>Entrada del atajo</strong>: su <strong>Título</strong> en Título, su <strong>Subtítulo</strong> en Subtítulo y su <strong>Cuerpo</strong> en Mensaje.</span></li>
+      <li><span data-i18n="ibg.n.s6">En <strong>Cuenta</strong>, escribe el nombre de la cuenta cuyo dinero mueve esa app. Déjalo vacío para usar tu cuenta predeterminada.</span></li>
+      <li><span data-i18n="ibg.n.s7">Toca <strong>Listo</strong>. Repite estos pasos por cada app que quieras seguir.</span></li>
+    </ol>
+
+    <h3 data-i18n="ibg.n.h2">Prueba un aviso antes de confiar</h3>
+    <p class="ig-p" data-i18n="ibg.n.p2">En Ajustes › Notificaciones del banco hay un cuadro de prueba. Pegas o escribes el texto de un aviso y la app te dice si lo registraría como gasto o como ingreso, por cuánto, o por qué lo ignoraría. Nada de lo que escribas ahí se guarda.</p>
+
+    <h3 data-i18n="ibg.a.h4">Conviene saber</h3>
+    <ul class="ig-notes">
+      <li data-i18n="ibg.n.k1">Registra también el dinero que recibes, no solo lo que gastas.</li>
+      <li data-i18n="ibg.n.k2">Los códigos de verificación, los pagos rechazados, las promociones y los recordatorios se ignoran.</li>
+      <li data-i18n="ibg.n.k3">Si una compra llega por Apple Pay y también por el aviso de tu banco, se registra una sola vez.</li>
+      <li data-i18n="ibg.n.k4">Cuando el texto no es claro, el movimiento espera en Inicio a que lo confirmes.</li>
+      <li data-i18n="ibg.n.k5">El texto se lee en tu iPhone y no se guarda. Solo se guarda el movimiento.</li>
+    </ul>
+  </section>
+
+  <section class="ig-sec" id="problemas">
+    <p class="ig-eyebrow" data-i18n="ibg.f.eye">Si algo no funciona</p>
+    <h2 data-i18n="ibg.f.title">Qué revisar, caso por caso</h2>
+    <div class="ig-fix">
+      <div><h3 data-i18n="ibg.f.1q">No encuentro «Transacción» en Atajos</h3><p data-i18n="ibg.f.1a">En algunas versiones de iOS esa automatización se llama Wallet. Necesitas tener al menos una tarjeta agregada en Wallet.</p></div>
+      <div><h3 data-i18n="ibg.f.2q">El iPhone me pide confirmar cada vez</h3><p data-i18n="ibg.f.2a">Edita la automatización y elige Ejecutar inmediatamente, como en el paso 3.</p></div>
+      <div><h3 data-i18n="ibg.f.3q">El pago llegó sin monto</h3><p data-i18n="ibg.f.3a">Revisa el paso 5: Monto debe ser el Importe de la Entrada del atajo. La app te avisa cuando esto pasa para que agregues ese gasto a mano.</p></div>
+      <div><h3 data-i18n="ibg.f.4q">El gasto llegó sin el nombre de la tienda</h3><p data-i18n="ibg.f.4a">Revisa el paso 5: Comercio debe ser el Comerciante de la Entrada del atajo.</p></div>
+      <div><h3 data-i18n="ibg.f.5q">La compra cayó en otra cuenta</h3><p data-i18n="ibg.f.5a">En Ajustes › Apple Pay, en Tus tarjetas, elige la cuenta de esa tarjeta. Las siguientes compras irán ahí.</p></div>
+      <div><h3 data-i18n="ibg.f.6q">Pagué por internet y no se registró</h3><p data-i18n="ibg.f.6a">Es lo esperado con Apple Pay: se registra al pagar acercando el iPhone. Para lo demás sirve la lectura de avisos del banco.</p></div>
+      <div><h3 data-i18n="ibg.f.7q">No encuentro «Notificación» en Atajos</h3><p data-i18n="ibg.f.7a">Esa automatización existe desde iOS 27. Con una versión anterior solo está disponible la de Apple Pay.</p></div>
+      <div><h3 data-i18n="ibg.f.8q">Un aviso del banco no se registró</h3><p data-i18n="ibg.f.8a">Ajustes › Notificaciones del banco muestra el motivo del último que se ignoró: era un código, un pago rechazado, una solicitud de pago, una promoción, un recordatorio, o no traía un monto. Si dice que llegó vacío, revisa el paso 5.</p></div>
+      <div><h3 data-i18n="ibg.f.9q">El aviso tenía un monto, pero no quedó anotado</h3><p data-i18n="ibg.f.9a">Si el texto no dice si pagaste o recibiste, la app no adivina. Pega ese aviso en el cuadro de prueba para ver qué entiende.</p></div>
+      <div><h3 data-i18n="ibg.f.10q">Sigo sin resolverlo</h3><p data-i18n="ibg.f.10a">Escríbeme a <a href="mailto:nquiroz@gmail.com">nquiroz@gmail.com</a> con el texto del aviso, sin tus datos personales, y tu versión de iOS.</p></div>
+    </div>
+  </section>
+
+  <section class="ig-end">
+    <h2 data-i18n="ibg.e.title">Listo. Ahora paga como siempre.</h2>
+    <p data-i18n="ibg.e.p">El movimiento aparece en la app con su monto, su comercio y su cuenta, y tu saldo se actualiza.</p>
+    <a href="{{ site.url }}/apps/instantbalance" data-i18n="ibg.e.b1">Volver a InstantBalance</a>
+    <a class="alt" href="{{ site.url }}/apps/instantbalance/privacidad" data-i18n="ib.privacyBtn">Política de privacidad</a>
+  </section>
+</div>
